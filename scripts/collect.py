@@ -44,6 +44,12 @@ def parse_date(s):
     return None
 
 
+def fix_press(press, aliases):
+    """구글 뉴스가 매체명 대신 도메인을 줄 때 이름으로 바꾼다."""
+    key = press.lower().removeprefix("www.")
+    return aliases.get(key, press)
+
+
 def parse_feed(raw, default_press):
     root = ET.fromstring(raw)
     out = []
@@ -114,6 +120,9 @@ def main():
     slot = args.slot or slot_for(now)
     date = args.date or now.strftime("%Y-%m-%d")
     name = f"{date}-{slot}"
+    if os.path.exists(os.path.join(args.data_dir, "briefings", f"{name}.json")):
+        print(f"{name} 은 이미 발행됨: 수집 건너뜀")
+        return 0
     start = coverage_start(args.data_dir, now, cfg)
 
     # 1) 수집
@@ -123,6 +132,8 @@ def main():
         try:
             st, raw = http_get(f["url"])
             items = parse_feed(raw, f["press"])
+            for a in items:
+                a["press"] = fix_press(a["press"], cfg.get("press_aliases", {}))
             feed_status.append({"feed": label, "url": f["url"], "ok": True, "items": len(items)})
             for a in items:
                 if a["published"] is None:
@@ -192,8 +203,9 @@ def main():
                  "published": x["published"].isoformat(), "desc": x["desc"][:300]} for x in c["arts"]]
         full["clusters"].append({"k": k, "articles": arts})
         flags = ",".join(sorted({x["flag"] for x in c["arts"] if x["flag"]}))
-        presses = ",".join(dict.fromkeys(x["press"] for x in c["arts"]))
-        desc = next((x["desc"] for x in c["arts"] if x["desc"]), "")[:110]
+        plist = list(dict.fromkeys(x["press"] for x in c["arts"]))
+        presses = ",".join(plist[:3]) + (f"+{len(plist) - 3}" if len(plist) > 3 else "")
+        desc = next((x["desc"] for x in c["arts"] if x["desc"]), "")[:80]
         lines.append(f"{k}|{flags}|{presses}|{c['arts'][0]['title']}|{desc}")
 
     if status == "ok":

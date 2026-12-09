@@ -22,7 +22,7 @@ def now_kst():
 def http_get(url, timeout=20):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.status, r.read(5_000_000)
+        return r.status, r.read(40_000_000)
 
 
 def clean_text(s):
