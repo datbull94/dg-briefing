@@ -1,0 +1,66 @@
+name: 브리핑 발행
+
+# Claude 예약 작업이 drafts/*.json 을 푸시하면 실행된다.
+# 이 워크플로가 푸시하는 briefings/ 는 GITHUB_TOKEN 으로 푸시되므로 다시 실행되지 않는다.
+on:
+  push:
+    branches: [data]
+    paths: ["drafts/**"]
+  workflow_dispatch:
+    inputs:
+      draft:
+        description: "다시 발행할 초안 (예: drafts/2026-12-09-pm.json)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-branch
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: data
+          fetch-depth: 0
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: app
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 바뀐 초안 찾기
+        id: drafts
+        run: |
+          if [ -n "${{ inputs.draft }}" ]; then
+            files="${{ inputs.draft }}"
+          elif [ "${{ github.event.before }}" = "0000000000000000000000000000000000000000" ]; then
+            files=$(ls drafts/*.json 2>/dev/null || true)
+          else
+            files=$(git diff --name-only --diff-filter=AM ${{ github.event.before }} ${{ github.sha }} -- 'drafts/*.json')
+          fi
+          echo "files=$(echo $files)" >> "$GITHUB_OUTPUT"
+          echo "대상: $files"
+      - name: 발행
+        if: steps.drafts.outputs.files != ''
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_IDS: ${{ secrets.TELEGRAM_CHAT_IDS }}
+          TELEGRAM_ADMIN_ID: ${{ secrets.TELEGRAM_ADMIN_ID }}
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: python app/scripts/publish.py --data-dir . ${{ steps.drafts.outputs.files }}
+      - name: 커밋
+        if: always() && steps.drafts.outputs.files != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add briefings
+          git diff --cached --quiet && exit 0
+          git commit -m "발행: ${{ steps.drafts.outputs.files }}"
+          for i in 1 2 3; do git pull --rebase -q origin data && git push origin HEAD:data && break; sleep 5; done
