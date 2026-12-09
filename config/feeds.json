@@ -1,0 +1,29 @@
+{
+  "feeds": [
+    { "press": "매일신문", "url": "https://www.imaeil.com/rss" },
+    { "press": "대구일보", "url": "https://cdn.idaegu.com/rss/gns_allArticle.xml" },
+    { "press": "경북일보", "url": "https://cdn.kyongbuk.co.kr/rss/gns_allArticle.xml" },
+    { "press": "경북일보", "url": "https://cdn.kyongbuk.co.kr/rss/gns_S1N1.xml" },
+    { "press": "대구신문", "url": "https://cdn.idaegu.co.kr/rss/gn_rss_allArticle.xml" },
+    { "press": "경북도민일보", "url": "https://cdn.hidomin.com/rss/gn_rss_allArticle.xml" },
+    { "press": null, "url": "https://news.google.com/rss/search?q=%EB%8C%80%EA%B5%AC&hl=ko&gl=KR&ceid=KR:ko" },
+    { "press": null, "url": "https://news.google.com/rss/search?q=%EA%B2%BD%EB%B6%81&hl=ko&gl=KR&ceid=KR:ko" },
+    { "press": null, "url": "https://news.google.com/rss/search?q=%ED%8F%AC%ED%95%AD+OR+%EA%B5%AC%EB%AF%B8+OR+%EA%B2%BD%EC%A3%BC+OR+%EC%95%88%EB%8F%99&hl=ko&gl=KR&ceid=KR:ko" }
+  ],
+  "region_keywords": [
+    "대구", "경북", "경상북도", "TK", "수성구", "달서구", "달성", "군위",
+    "포항", "경주", "김천", "안동", "구미", "영주", "영천", "상주", "문경", "경산",
+    "의성", "청송", "영양", "영덕", "청도", "고령", "성주", "칠곡", "예천", "봉화",
+    "울진", "울릉", "독도", "DGIST", "경북대", "계명대", "영남대", "신공항"
+  ],
+  "exclude_title_patterns": [
+    "\\[포토", "\\[사진", "\\[부고", "부고\\]", "\\[인사", "인사\\]", "운세", "\\[광고",
+    "\\[알림", "\\[사설", "\\[칼럼", "\\[기고", "\\[시론", "매일희평", "\\[독자", "\\[오피니언",
+    "\\[화촉", "\\[모임", "\\[게시판", "\\[날씨\\]", "오늘의 날씨", "\\[영상\\]"
+  ],
+  "flag_patterns": ["단독", "특종", "속보"],
+  "max_clusters": 60,
+  "min_ok_feeds": 3,
+  "max_window_hours": 24,
+  "default_window_hours": 12
+}

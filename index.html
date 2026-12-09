@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>대구경북 브리핑</title>
+<meta name="description" content="대구·경북 지역 뉴스를 하루 두 번 모아 요약한 개인 브리핑">
+<meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16181b" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root {
+    --bg: #f6f4ef; --panel: #ffffff; --ink: #1d1f22; --muted: #6b6f76; --line: #e4e0d6;
+    --accent: #b4442e; --accent-soft: #f4e3dd; --chip: #efece5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16181b; --panel: #1f2226; --ink: #eceae6; --muted: #9a9ea6; --line: #2e3238;
+      --accent: #e0795f; --accent-soft: #3a2621; --chip: #2a2d32;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "Pretendard Variable", Pretendard, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    font-size: 16px; line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px calc(32px + env(safe-area-inset-bottom)); }
+  header { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 14px 0 10px; border-bottom: 1px solid var(--line); }
+  .brand { font-size: 13px; font-weight: 700; letter-spacing: .08em; color: var(--accent); }
+  .daterow { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 2px; }
+  h1 { font-size: 22px; line-height: 1.3; margin: 0; font-weight: 800; }
+  .nav { display: flex; gap: 6px; }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  .icon-btn { width: 36px; height: 36px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); font-size: 18px; line-height: 1; }
+  .icon-btn:disabled { opacity: .35; cursor: default; }
+  .tabs { display: flex; gap: 6px; margin-top: 10px; }
+  .tab { flex: 1; padding: 8px 0; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); font-weight: 600; font-size: 15px; }
+  .tab[aria-selected="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .tab:disabled { opacity: .4; cursor: default; }
+  .filters { display: flex; gap: 6px; overflow-x: auto; padding: 10px 0 2px; scrollbar-width: none; }
+  .filters::-webkit-scrollbar { display: none; }
+  .chip { flex: none; padding: 5px 12px; border-radius: 999px; border: 1px solid transparent; background: var(--chip); font-size: 14px; }
+  .chip[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); font-weight: 600; }
+  .headline { margin: 18px 0 6px; font-size: 17px; font-weight: 700; }
+  .coverage { color: var(--muted); font-size: 13px; margin-bottom: 14px; }
+  .section-title { font-size: 13px; font-weight: 700; color: var(--muted); letter-spacing: .06em; margin: 22px 0 8px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin-bottom: 10px; }
+  .tags { display: flex; gap: 6px; margin-bottom: 6px; flex-wrap: wrap; }
+  .tag { font-size: 12px; padding: 1px 8px; border-radius: 6px; background: var(--chip); color: var(--muted); font-weight: 600; }
+  .tag.cat { background: var(--accent-soft); color: var(--accent); }
+  .card h2 { font-size: 17px; line-height: 1.45; margin: 0 0 6px; }
+  .card p { margin: 0 0 10px; }
+  .sources { display: flex; flex-wrap: wrap; gap: 6px; }
+  .sources a { font-size: 13px; padding: 4px 10px; border-radius: 8px; border: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+  .sources a::after { content: " ↗"; color: var(--muted); }
+  .briefs { list-style: none; margin: 0; padding: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; }
+  .briefs li { border-top: 1px solid var(--line); }
+  .briefs li:first-child { border-top: 0; }
+  .briefs a { display: block; padding: 11px 16px; color: var(--ink); text-decoration: none; }
+  .briefs .meta { font-size: 12px; color: var(--muted); }
+  .notice { text-align: center; color: var(--muted); padding: 48px 16px; }
+  .notice b { display: block; color: var(--ink); font-size: 17px; margin-bottom: 6px; }
+  .retry { margin-top: 14px; padding: 8px 16px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); }
+  footer { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; line-height: 1.7; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">대구경북 브리핑</div>
+    <div class="daterow">
+      <h1 id="date">불러오는 중…</h1>
+      <div class="nav">
+        <button class="icon-btn" id="prev" aria-label="이전 날짜" disabled>‹</button>
+        <button class="icon-btn" id="next" aria-label="다음 날짜" disabled>›</button>
+      </div>
+    </div>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" data-slot="am" aria-selected="false" disabled>오전</button>
+      <button class="tab" role="tab" data-slot="pm" aria-selected="false" disabled>오후</button>
+    </div>
+    <div class="filters" id="filters" aria-label="분야 필터"></div>
+  </header>
+  <main id="main"></main>
+  <footer>
+    요약은 AI가 기사 제목과 소개글을 바탕으로 작성했으며 틀릴 수 있습니다. 중요한 내용은 원문을 확인하세요.<br>
+    기사 저작권은 각 언론사에 있습니다. 개인 열람용입니다.<br>
+    <span id="generated"></span>
+  </footer>
+</div>
+<script>
+const DATA = "https://raw.githubusercontent.com/datbull94/dg-briefing/data/briefings/";
+const CATS = ["행정·정치", "경제·산업", "부동산·개발", "교통", "사건·사고", "교육", "문화·생활"];
+const WD = "일월화수목금토";
+const $ = (s) => document.querySelector(s);
+const state = { index: [], dates: [], date: null, slot: null, cat: "전체", cache: {} };
+
+function esc(s) {
+  return String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+function safeUrl(u) { return /^https?:\/\//i.test(u || "") ? u : "#"; }
+function fmtDate(d) {
+  const [y, m, day] = d.split("-").map(Number);
+  return `${m}월 ${day}일 (${WD[new Date(y, m - 1, day).getDay()]})`;
+}
+function fmtTime(iso) {
+  const d = new Date(iso);
+  if (isNaN(d)) return "";
+  return d.toLocaleString("ko-KR", { timeZone: "Asia/Seoul", month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" });
+}
+async function getJSON(name) {
+  const r = await fetch(DATA + name + "?t=" + Math.floor(Date.now() / 60000), { cache: "no-store" });
+  if (!r.ok) throw new Error(r.status);
+  return r.json();
+}
+function notice(title, body, retry) {
+  $("#main").innerHTML = `<div class="notice"><b>${esc(title)}</b>${esc(body)}${retry ? '<br><button class="retry" onclick="init()">다시 시도</button>' : ""}</div>`;
+}
+
+function renderFilters() {
+  $("#filters").innerHTML = ["전체", ...CATS].map((c) =>
+    `<button class="chip" aria-pressed="${c === state.cat}" data-cat="${esc(c)}">${esc(c)}</button>`).join("");
+}
+function renderHeader() {
+  $("#date").textContent = fmtDate(state.date);
+  const i = state.dates.indexOf(state.date);
+  $("#prev").disabled = i >= state.dates.length - 1;
+  $("#next").disabled = i <= 0;
+  document.querySelectorAll(".tab").forEach((t) => {
+    const has = state.index.some((e) => e.date === state.date && e.slot === t.dataset.slot);
+    t.disabled = !has;
+    t.setAttribute("aria-selected", String(t.dataset.slot === state.slot));
+  });
+}
+async function show() {
+  renderHeader();
+  renderFilters();
+  location.hash = `${state.date}-${state.slot}`;
+  const entry = state.index.find((e) => e.date === state.date && e.slot === state.slot);
+  if (!entry) return notice("이 회차 브리핑이 없습니다", "수집할 기사가 없었거나 아직 만들어지지 않았습니다.");
+  let b = state.cache[entry.file];
+  if (!b) {
+    $("#main").innerHTML = '<div class="notice">불러오는 중…</div>';
+    try { b = state.cache[entry.file] = await getJSON(entry.file); }
+    catch (e) { return notice("브리핑을 불러오지 못했습니다", "잠시 후 다시 시도해 주세요.", true); }
+  }
+  const pass = (x) => state.cat === "전체" || x.category === state.cat;
+  const top = (b.top || []).filter(pass), briefs = (b.briefs || []).filter(pass);
+  let h = `<div class="headline">${esc(b.headline)}</div>`;
+  if (b.coverage) h += `<div class="coverage">${esc(fmtTime(b.coverage.from))} ~ ${esc(fmtTime(b.coverage.to))} 기사</div>`;
+  if (top.length) {
+    h += '<div class="section-title">주요 기사</div>';
+    h += top.map((t) => `<article class="card">
+      <div class="tags"><span class="tag cat">${esc(t.category)}</span><span class="tag">${esc(t.region)}</span></div>
+      <h2>${esc(t.title)}</h2>${t.summary ? `<p>${esc(t.summary)}</p>` : ""}
+      <div class="sources">${(t.sources || []).map((s) =>
+        `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer" title="${esc(s.title)}">${esc(s.press)}</a>`).join("")}</div>
+    </article>`).join("");
+  }
+  if (briefs.length) {
+    h += '<div class="section-title">단신</div><ul class="briefs">';
+    h += briefs.map((x) => `<li><a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener noreferrer">
+      ${esc(x.title)}<div class="meta">${esc(x.press)} · ${esc(x.category)} · ${esc(x.region)}</div></a></li>`).join("");
+    h += "</ul>";
+  }
+  if (!top.length && !briefs.length) h += `<div class="notice">'${esc(state.cat)}' 분야 기사가 이 회차에는 없습니다.</div>`;
+  $("#main").innerHTML = h;
+  $("#generated").textContent = b.generatedAt ? `생성 시각 ${fmtTime(b.generatedAt)}` : "";
+}
+
+function pickSlot(date, prefer) {
+  const slots = state.index.filter((e) => e.date === date).map((e) => e.slot);
+  if (prefer && slots.includes(prefer)) return prefer;
+  return slots.includes("pm") ? "pm" : slots[0] || "am";
+}
+function go(delta) {
+  const i = state.dates.indexOf(state.date) + delta;
+  if (i < 0 || i >= state.dates.length) return;
+  state.date = state.dates[i];
+  state.slot = pickSlot(state.date, state.slot);
+  show();
+}
+
+$("#prev").onclick = () => go(1);
+$("#next").onclick = () => go(-1);
+document.querySelectorAll(".tab").forEach((t) => (t.onclick = () => { state.slot = t.dataset.slot; show(); }));
+$("#filters").onclick = (e) => { const c = e.target.closest(".chip"); if (c) { state.cat = c.dataset.cat; show(); } };
+
+async function init() {
+  notice("불러오는 중…", "");
+  try { state.index = await getJSON("index.json"); }
+  catch (e) { $("#date").textContent = "대구경북 브리핑"; return notice("브리핑 목록을 불러오지 못했습니다", "인터넷 연결을 확인하거나 잠시 후 다시 시도해 주세요.", true); }
+  if (!Array.isArray(state.index) || !state.index.length) { $("#date").textContent = "대구경북 브리핑"; return notice("아직 발행된 브리핑이 없습니다", "첫 회차가 만들어지면 여기에 표시됩니다."); }
+  state.dates = [...new Set(state.index.map((e) => e.date))].sort().reverse();
+  const m = location.hash.match(/(\d{4}-\d{2}-\d{2})-(am|pm)/);
+  if (m && state.index.some((e) => e.date === m[1] && e.slot === m[2])) { state.date = m[1]; state.slot = m[2]; }
+  else { state.date = state.index[0].date; state.slot = state.index[0].slot; }
+  show();
+}
+init();
+</script>
+</body>
+</html>

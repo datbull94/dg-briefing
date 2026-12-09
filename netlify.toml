@@ -1,0 +1,11 @@
+[build]
+  publish = "."
+  command = ""
+  # index.html 이나 이 파일이 바뀌지 않은 커밋(스크립트 수정 등)은 배포를 건너뛰어 크레딧을 아낀다.
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- index.html netlify.toml"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "no-referrer"

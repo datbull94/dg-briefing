@@ -1,0 +1,50 @@
+name: 기사 수집
+
+on:
+  schedule:
+    - cron: "47 21 * * *"   # 매일 06:47 KST (오전 회차용)
+    - cron: "47 7 * * *"    # 매일 16:47 KST (오후 회차용)
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "회차 (비우면 현재 시각으로 결정)"
+        required: false
+        type: choice
+        options: ["", "am", "pm"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-branch
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: data
+          path: data
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 수집
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_IDS: ${{ secrets.TELEGRAM_CHAT_IDS }}
+          TELEGRAM_ADMIN_ID: ${{ secrets.TELEGRAM_ADMIN_ID }}
+        run: |
+          python scripts/collect.py --data-dir data ${{ inputs.slot && format('--slot {0}', inputs.slot) || '' }}
+      - name: data 브랜치에 커밋
+        working-directory: data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add inbox
+          git diff --cached --quiet && exit 0
+          git commit -m "수집: $(python3 -c 'import json;d=json.load(open("inbox/LATEST.json"));print(d["name"], d["status"], d["clusters"])')"
+          for i in 1 2 3; do git pull --rebase -q origin data && git push origin HEAD:data && break; sleep 5; done
