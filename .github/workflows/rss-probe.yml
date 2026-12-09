@@ -1,0 +1,23 @@
+name: RSS 접근 시험
+
+on:
+  workflow_dispatch:   # Actions 탭에서 "Run workflow" 버튼으로 수동 실행
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: RSS 시험
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_IDS: ${{ secrets.TELEGRAM_CHAT_IDS }}
+        run: python scripts/probe_rss.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: probe-result
+          path: probe_result.json
