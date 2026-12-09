@@ -2,8 +2,9 @@ name: 기사 수집
 
 on:
   schedule:
-    - cron: "47 21 * * *"   # 매일 06:47 KST (오전 회차용)
-    - cron: "47 7 * * *"    # 매일 16:47 KST (오후 회차용)
+    # GitHub 예약 실행은 정각 근처에 몰려 크게 늦어질 수 있어, Claude 실행(07:25/17:25)보다 70분 이상 앞에 둔다.
+    - cron: "13 21 * * *"   # 매일 06:13 KST (오전 회차용)
+    - cron: "13 7 * * *"    # 매일 16:13 KST (오후 회차용)
   workflow_dispatch:
     inputs:
       slot:
@@ -11,6 +12,11 @@ on:
         required: false
         type: choice
         options: ["", "am", "pm"]
+      force:
+        description: "같은 회차 수집본이 있어도 다시 수집"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -38,7 +44,7 @@ jobs:
           TELEGRAM_CHAT_IDS: ${{ secrets.TELEGRAM_CHAT_IDS }}
           TELEGRAM_ADMIN_ID: ${{ secrets.TELEGRAM_ADMIN_ID }}
         run: |
-          python scripts/collect.py --data-dir data ${{ inputs.slot && format('--slot {0}', inputs.slot) || '' }}
+          python scripts/collect.py --data-dir data ${{ inputs.slot && format('--slot {0}', inputs.slot) || '' }} ${{ inputs.force && '--force' || '' }}
       - name: data 브랜치에 커밋
         working-directory: data
         run: |

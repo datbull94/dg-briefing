@@ -1,0 +1,27 @@
+name: 발행 감시
+
+on:
+  schedule:
+    - cron: "13 23 * * *"   # 매일 08:13 KST (오전 회차 확인)
+    - cron: "13 9 * * *"    # 매일 18:13 KST (오후 회차 확인)
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: data
+          path: data
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 발행 여부 확인
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_IDS: ${{ secrets.TELEGRAM_CHAT_IDS }}
+          TELEGRAM_ADMIN_ID: ${{ secrets.TELEGRAM_ADMIN_ID }}
+        run: python scripts/watchdog.py --data-dir data

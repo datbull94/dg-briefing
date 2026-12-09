@@ -90,6 +90,24 @@ def jaccard(a, b):
     return len(a & b) / max(1, len(a | b))
 
 
+def previous_keys(data_dir):
+    """직전 회차에 실린 기사의 URL과 제목 특징. 같은 소식을 다시 싣지 않기 위해 쓴다."""
+    index = read_json(os.path.join(data_dir, "briefings", "index.json"), [])
+    if not index:
+        return set(), []
+    b = read_json(os.path.join(data_dir, "briefings", index[0]["file"]), {})
+    urls, titles = set(), []
+    for t in b.get("top", []):
+        titles.append(t.get("title", ""))
+        for s in t.get("sources", []):
+            urls.add(s.get("url"))
+            titles.append(s.get("title", ""))
+    for x in b.get("briefs", []):
+        urls.add(x.get("url"))
+        titles.append(x.get("title", ""))
+    return urls, [bigrams(norm(t)) for t in titles if t]
+
+
 def slot_for(now):
     return "am" if now.hour < 12 else "pm"
 
@@ -113,6 +131,7 @@ def main():
     ap.add_argument("--data-dir", default="data")
     ap.add_argument("--slot", choices=["am", "pm"])
     ap.add_argument("--date")
+    ap.add_argument("--force", action="store_true", help="같은 회차 수집본이 있어도 다시 수집")
     args = ap.parse_args()
 
     cfg = read_json(os.path.join(ROOT, "config", "feeds.json"))
@@ -122,6 +141,9 @@ def main():
     name = f"{date}-{slot}"
     if os.path.exists(os.path.join(args.data_dir, "briefings", f"{name}.json")):
         print(f"{name} 은 이미 발행됨: 수집 건너뜀")
+        return 0
+    if not args.force and os.path.exists(os.path.join(args.data_dir, "inbox", f"{name}.json")):
+        print(f"{name} 수집본이 이미 있음: 건너뜀 (다시 하려면 --force)")
         return 0
     start = coverage_start(args.data_dir, now, cfg)
 
@@ -150,9 +172,13 @@ def main():
     excl = re.compile("|".join(cfg["exclude_title_patterns"]))
     region = re.compile("|".join(map(re.escape, cfg["region_keywords"])))
     flagre = re.compile("|".join(cfg["flag_patterns"]))
-    seen, kept = set(), []
+    prev_urls, prev_keys = previous_keys(args.data_dir)
+    seen, kept, repeated = set(), [], 0
     for a in articles:
         if not a["title"] or not a["url"] or a["url"] in seen:
+            continue
+        if a["url"] in prev_urls or any(jaccard(bigrams(norm(a["title"])), k) >= 0.5 for k in prev_keys):
+            repeated += 1
             continue
         if a["published"] is None or not (start < a["published"] <= now + timedelta(minutes=10)):
             continue
@@ -215,7 +241,7 @@ def main():
     write_json(os.path.join(args.data_dir, "inbox", "LATEST.json"),
                {"name": name, "status": status, "clusters": len(clusters),
                 "okFeeds": ok_feeds, "totalFeeds": len(feed_status), "collectedAt": now.isoformat()})
-    print(f"결과: {name} {status}, 묶음 {len(clusters)}개 (기사 {len(kept)}건)")
+    print(f"결과: {name} {status}, 묶음 {len(clusters)}개 (기사 {len(kept)}건, 직전 회차와 겹쳐 제외 {repeated}건)")
 
     if status == "failed":
         bad = ", ".join(s["feed"] for s in feed_status if not s["ok"])
