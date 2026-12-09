@@ -1,0 +1,33 @@
+name: 텔레그램 연결 시험
+
+on:
+  workflow_dispatch:   # 수신처를 바꾼 뒤 Actions 탭에서 수동 실행
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 시험 메시지 발송
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_IDS: ${{ secrets.TELEGRAM_CHAT_IDS }}
+          TELEGRAM_ADMIN_ID: ${{ secrets.TELEGRAM_ADMIN_ID }}
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: |
+          python - <<'EOF'
+          import os, sys
+          sys.path.insert(0, "scripts")
+          from common import chat_ids, admin_chat_id, telegram_send
+          site = os.environ.get("SITE_URL", "").strip()
+          ids = chat_ids()
+          print(f"브리핑 수신처 {len(ids)}곳, 관리자 설정 {'있음' if os.environ.get('TELEGRAM_ADMIN_ID') else '없음'}, SITE_URL {'있음' if site else '없음'}")
+          ok = [telegram_send(c, "✅ 대구경북 브리핑 연결 시험입니다.\n매일 오전 7시 반, 오후 5시 반쯤 이곳으로 브리핑이 옵니다."
+                              + (f"\n사이트: {site}" if site else "")) for c in ids]
+          ok.append(telegram_send(admin_chat_id(), "🔧 관리자 알림 시험입니다. 수집·발행 문제는 여기로만 옵니다."))
+          sys.exit(0 if all(ok) else 1)
+          EOF
