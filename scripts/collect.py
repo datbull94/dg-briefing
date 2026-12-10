@@ -194,6 +194,7 @@ def main():
             items = parse_feed(raw, f["press"])
             for a in items:
                 a["press"] = fix_press(a["press"], cfg.get("press_aliases", {}))
+                a["national"] = bool(f.get("national"))
             feed_status.append({"feed": label, "url": f["url"], "ok": True, "items": len(items)})
             for a in items:
                 if a["published"] is None:
@@ -211,7 +212,9 @@ def main():
 
     # 2) 거르기: 기간, 지역, 제외 패턴, 중복 URL
     excl = re.compile("|".join(cfg["exclude_title_patterns"]))
-    region = re.compile("|".join(map(re.escape, cfg["region_keywords"])))
+    # 일반 단어와 겹치는 지명(고령화, 달성했다 등)은 정해진 형태로만 인정한다.
+    region = re.compile("|".join(list(map(re.escape, cfg["region_keywords"])) + cfg.get("region_patterns", [])))
+    head_n = cfg.get("national_feed_head_chars", 45)
     flagre = re.compile("|".join(cfg["flag_patterns"]))
     prev_urls, prev_keys = previous_keys(args.data_dir)
     seen, kept, repeated = set(), [], 0
@@ -235,7 +238,9 @@ def main():
         if excl.search(a["title"]):
             if tr: trace("제외 패턴에 걸림")
             continue
-        if not region.search(a["title"] + " " + a["desc"]):
+        # 전국 통신사·구글 뉴스는 본문이 길어 우연히 지명이 걸리므로 제목과 첫머리(발신지)만 본다.
+        region_text = a["title"] + " " + (a["desc"][:head_n] if a.get("national") else a["desc"])
+        if not region.search(region_text):
             if tr: trace("지역 키워드 없음")
             continue
         if tr: trace("필터 통과")

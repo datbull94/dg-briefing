@@ -26,23 +26,28 @@
     },
     {
       "press": null,
-      "url": "https://news.google.com/rss/search?q=%EB%8C%80%EA%B5%AC&hl=ko&gl=KR&ceid=KR:ko"
+      "url": "https://news.google.com/rss/search?q=%EB%8C%80%EA%B5%AC&hl=ko&gl=KR&ceid=KR:ko",
+      "national": true
     },
     {
       "press": null,
-      "url": "https://news.google.com/rss/search?q=%EA%B2%BD%EB%B6%81&hl=ko&gl=KR&ceid=KR:ko"
+      "url": "https://news.google.com/rss/search?q=%EA%B2%BD%EB%B6%81&hl=ko&gl=KR&ceid=KR:ko",
+      "national": true
     },
     {
       "press": null,
-      "url": "https://news.google.com/rss/search?q=%ED%8F%AC%ED%95%AD+OR+%EA%B5%AC%EB%AF%B8+OR+%EA%B2%BD%EC%A3%BC+OR+%EC%95%88%EB%8F%99&hl=ko&gl=KR&ceid=KR:ko"
+      "url": "https://news.google.com/rss/search?q=%ED%8F%AC%ED%95%AD+OR+%EA%B5%AC%EB%AF%B8+OR+%EA%B2%BD%EC%A3%BC+OR+%EC%95%88%EB%8F%99&hl=ko&gl=KR&ceid=KR:ko",
+      "national": true
     },
     {
       "press": "연합뉴스",
-      "url": "https://www.yna.co.kr/rss/news.xml"
+      "url": "https://www.yna.co.kr/rss/news.xml",
+      "national": true
     },
     {
       "press": null,
-      "url": "https://news.google.com/rss/search?q=site:yna.co.kr+%EB%8C%80%EA%B5%AC+OR+%EA%B2%BD%EB%B6%81&hl=ko&gl=KR&ceid=KR:ko"
+      "url": "https://news.google.com/rss/search?q=site:yna.co.kr+%EB%8C%80%EA%B5%AC+OR+%EA%B2%BD%EB%B6%81&hl=ko&gl=KR&ceid=KR:ko",
+      "national": true
     },
     {
       "press": "경북신문",
@@ -62,7 +67,8 @@
     },
     {
       "press": "뉴시스",
-      "url": "https://www.newsis.com/RSS/sokbo.xml"
+      "url": "https://www.newsis.com/RSS/sokbo.xml",
+      "national": true
     },
     {
       "press": "브레이크뉴스",
@@ -76,36 +82,24 @@
     "TK",
     "수성구",
     "달서구",
-    "달성",
-    "군위",
     "포항",
     "경주",
     "김천",
     "안동",
-    "구미",
     "영주",
     "영천",
-    "상주",
-    "문경",
     "경산",
-    "의성",
     "청송",
-    "영양",
     "영덕",
-    "청도",
-    "고령",
-    "성주",
     "칠곡",
     "예천",
-    "봉화",
     "울진",
     "울릉",
     "독도",
     "DGIST",
     "경북대",
     "계명대",
-    "영남대",
-    "신공항"
+    "영남대"
   ],
   "exclude_title_patterns": [
     "\\[포토",
@@ -453,5 +447,20 @@
       "id": "ENTERTAINMENT"
     }
   ],
-  "national_per_topic": 3
+  "national_per_topic": 3,
+  "region_patterns": [
+    "고령(?:군|[\\s,·…'\"‘’“”)]|$)",
+    "달성군",
+    "상주(?:시|곶감|[\\s,·…'\"‘’“”)]|$)",
+    "영양군",
+    "성주(?:군|참외|[\\s,·…'\"‘’“”)]|$)",
+    "청도(?:군|[\\s,·…'\"‘’“”)]|$)",
+    "의성(?:군|마늘|[\\s,·…'\"‘’“”)]|$)",
+    "봉화(?:군|[\\s,·…'\"‘’“”)]|$)",
+    "군위(?:군|[\\s,·…'\"‘’“”)]|$)",
+    "구미(?:시|[\\s,·…'\"‘’“”)]|공단|산단|$)",
+    "문경(?:시|새재|[\\s,·…'\"‘’“”)]|$)",
+    "(?:대구경북|TK|대구)\\s?신공항"
+  ],
+  "national_feed_head_chars": 45
 }
