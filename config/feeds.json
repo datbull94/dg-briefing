@@ -113,7 +113,7 @@
     "특종",
     "속보"
   ],
-  "max_clusters": 60,
+  "max_clusters": 500,
   "min_ok_feeds": 3,
   "max_window_hours": 24,
   "default_window_hours": 12,
@@ -214,5 +214,6 @@
     "워크숍",
     "동정",
     "인사말"
-  ]
+  ],
+  "full_clusters": 60
 }

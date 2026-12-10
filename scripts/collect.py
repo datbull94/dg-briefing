@@ -262,7 +262,8 @@ def main():
     full = {"name": name, "date": date, "slot": slot, "collectedAt": now.isoformat(),
             "coverage": coverage, "status": status, "feeds": feed_status, "clusters": []}
     lines = [f"# {name} 후보 {len(clusters)}묶음 (기간 {start:%m-%d %H:%M}~{now:%m-%d %H:%M})",
-             "# 형식: 번호|표시|매체들|제목|설명(앞부분)"]
+             f"# 1~{cfg.get('full_clusters', 60)}번 형식: 번호|표시|매체들|제목|설명(앞부분)",
+             f"# {cfg.get('full_clusters', 60) + 1}번부터 형식: 번호|제목 (점수가 낮은 후보. 중요해 보이면 골라도 됨)"]
     for k, c in enumerate(clusters, 1):
         arts = [{"press": x["press"], "title": x["title"], "url": x["url"],
                  "published": x["published"].isoformat(), "desc": x["desc"][:300]} for x in c["arts"]]
@@ -271,7 +272,10 @@ def main():
         plist = list(dict.fromkeys(x["press"] for x in c["arts"]))
         presses = ",".join(plist[:3]) + (f"+{len(plist) - 3}" if len(plist) > 3 else "")
         desc = next((x["desc"] for x in c["arts"] if x["desc"]), "")[:80]
-        lines.append(f"{k}|{flags}|{presses}|{c['arts'][0]['title']}|{desc}")
+        if k <= cfg.get("full_clusters", 60):
+            lines.append(f"{k}|{flags}|{presses}|{c['arts'][0]['title']}|{desc}")
+        else:
+            lines.append(f"{k}|{c['arts'][0]['title']}")
 
     if status == "ok":
         write_json(os.path.join(args.data_dir, "inbox", f"{name}.json"), full, compact=True)
