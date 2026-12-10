@@ -172,6 +172,9 @@ def main():
         except Exception as e:  # 피드 하나가 죽어도 나머지는 계속
             feed_status.append({"feed": label, "url": f["url"], "ok": False, "error": f"{type(e).__name__}: {e}"[:200]})
     ok_feeds = sum(1 for s in feed_status if s["ok"])
+    if args.trace:
+        for fs in feed_status:
+            print(f"  피드 {fs['feed']}: {'정상 ' + str(fs.get('items')) + '건' if fs['ok'] else '실패 ' + fs.get('error', '')} {fs['url'][:70]}")
     print(f"피드 {ok_feeds}/{len(feed_status)} 정상, 기사 {len(articles)}건, 날짜 해석 실패 {len(unparsed)}건")
     if unparsed:
         print("날짜 해석 실패 예:", unparsed[:3])
@@ -223,11 +226,18 @@ def main():
         else:
             clusters.append({"key": a["key"], "arts": [a]})
 
+    boost = re.compile("|".join(map(re.escape, cfg.get("boost_patterns", []))) or "(?!)")
+    demote = re.compile("|".join(map(re.escape, cfg.get("demote_patterns", []))) or "(?!)")
+
     def score(c):
+        """여러 매체 보도, 단독·속보, 생활 영향 단어는 올리고 홍보성 단어는 내린다."""
         presses = {x["press"] for x in c["arts"]}
-        return (len(presses) * 3 + (4 if any(x["flag"] for x in c["arts"]) else 0)
-                + (1 if c["arts"][0]["desc"] else 0),
-                max(x["published"] for x in c["arts"]))
+        head = c["arts"][0]
+        text = head["title"] + " " + head["desc"][:120]
+        pts = (len(presses) * 3 + (4 if any(x["flag"] for x in c["arts"]) else 0)
+               + (1 if head["desc"] else 0)
+               + (2 if boost.search(text) else 0) - (3 if demote.search(head["title"]) else 0))
+        return (pts, max(x["published"] for x in c["arts"]))
 
     clusters.sort(key=score, reverse=True)
     if args.trace:
