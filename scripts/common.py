@@ -67,7 +67,8 @@ def telegram_send(chat_id, text, parse_html=False):
     if not token or not chat_id:
         print("텔레그램 설정 없음: 발송 건너뜀")
         return False
-    data = {"chat_id": chat_id, "text": text[:4096], "disable_web_page_preview": "true"}
+    # HTML 모드는 태그가 잘리지 않게 자르지 않는다 (텔레그램 한도는 태그를 뺀 글자 수 기준).
+    data = {"chat_id": chat_id, "text": text if parse_html else text[:4096], "disable_web_page_preview": "true"}
     if parse_html:
         data["parse_mode"] = "HTML"
     req = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage",

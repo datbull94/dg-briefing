@@ -32,7 +32,8 @@
   .daterow { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 2px; }
   h1 { font-size: 22px; line-height: 1.3; margin: 0; font-weight: 800; }
   .nav { display: flex; gap: 6px; }
-  button { font: inherit; color: inherit; cursor: pointer; }
+  button, input, select { font: inherit; color: inherit; }
+  button { cursor: pointer; }
   .icon-btn { width: 36px; height: 36px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); font-size: 18px; line-height: 1; }
   .icon-btn:disabled { opacity: .35; cursor: default; }
   .tabs { display: flex; gap: 6px; margin-top: 10px; }
@@ -45,26 +46,43 @@
   .chip[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); font-weight: 600; }
   .headline { margin: 18px 0 6px; font-size: 17px; font-weight: 700; }
   .coverage { color: var(--muted); font-size: 13px; margin-bottom: 14px; }
-  .section-title { font-size: 13px; font-weight: 700; color: var(--muted); letter-spacing: .06em; margin: 22px 0 8px; }
+  .section-title { display: flex; justify-content: space-between; align-items: baseline; font-size: 13px; font-weight: 700; color: var(--muted); letter-spacing: .06em; margin: 26px 0 8px; }
+  .section-title small { font-weight: 500; letter-spacing: 0; }
   .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin-bottom: 10px; }
   .tags { display: flex; gap: 6px; margin-bottom: 6px; flex-wrap: wrap; }
   .tag { font-size: 12px; padding: 1px 8px; border-radius: 6px; background: var(--chip); color: var(--muted); font-weight: 600; }
   .tag.cat { background: var(--accent-soft); color: var(--accent); }
+  .tag.flag { background: var(--accent); color: var(--panel); }
   .card h2 { font-size: 17px; line-height: 1.45; margin: 0 0 6px; }
   .card p { margin: 0 0 10px; }
   .sources { display: flex; flex-wrap: wrap; gap: 6px; }
   .sources a { font-size: 13px; padding: 4px 10px; border-radius: 8px; border: 1px solid var(--line); color: var(--ink); text-decoration: none; }
   .sources a::after { content: " ↗"; color: var(--muted); }
-  .briefs { list-style: none; margin: 0; padding: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; }
-  .briefs li { border-top: 1px solid var(--line); }
-  .briefs li:first-child { border-top: 0; }
-  .briefs a { display: block; padding: 11px 16px; color: var(--ink); text-decoration: none; }
-  .briefs .meta { font-size: 12px; color: var(--muted); }
+  .list { list-style: none; margin: 0; padding: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+  .list li { border-top: 1px solid var(--line); }
+  .list li:first-child { border-top: 0; }
+  .list a { display: block; padding: 11px 16px; color: var(--ink); text-decoration: none; }
+  .list .meta { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .list .meta .flag { color: var(--accent); font-weight: 700; }
+  .national .topic { padding: 9px 16px 0; font-size: 12px; font-weight: 700; color: var(--accent); }
+  .national li:not(.topic) a { padding-top: 6px; padding-bottom: 9px; }
+  .national li.topic { border-top: 1px solid var(--line); }
+  .national li.topic:first-child { border-top: 0; }
+  .national li.topic + li { border-top: 0; }
+  details > summary { list-style: none; cursor: pointer; }
+  details > summary::-webkit-details-marker { display: none; }
+  details > summary .arrow { display: inline-block; transition: transform .15s; }
+  details[open] > summary .arrow { transform: rotate(90deg); }
+  .toolbar { display: flex; gap: 6px; margin-bottom: 8px; flex-wrap: wrap; }
+  .toolbar input { flex: 1 1 100%; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); font-size: 15px; }
+  .toolbar select { flex: 1; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); font-size: 14px; }
+  .more { display: block; width: 100%; margin-top: 8px; padding: 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); font-weight: 600; }
+  .empty { padding: 20px 16px; color: var(--muted); text-align: center; }
   .notice { text-align: center; color: var(--muted); padding: 48px 16px; }
   .notice b { display: block; color: var(--ink); font-size: 17px; margin-bottom: 6px; }
   .retry { margin-top: 14px; padding: 8px 16px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); }
   footer { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; line-height: 1.7; }
-  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 </style>
 </head>
 <body>
@@ -86,7 +104,8 @@
   </header>
   <main id="main"></main>
   <footer>
-    요약은 AI가 기사 제목과 소개글을 바탕으로 작성했으며 틀릴 수 있습니다. 중요한 내용은 원문을 확인하세요.<br>
+    주요 기사 요약은 AI가 기사 제목과 소개글을 바탕으로 작성했으며 틀릴 수 있습니다. 중요한 내용은 원문을 확인하세요.<br>
+    전체 기사 목록의 분야·지역은 제목의 단어로 자동 분류해 정확하지 않을 수 있습니다.<br>
     기사 저작권은 각 언론사에 있습니다. 개인 열람용입니다.<br>
     <span id="generated"></span>
   </footer>
@@ -95,8 +114,9 @@
 const DATA = "https://raw.githubusercontent.com/datbull94/dg-briefing/data/briefings/";
 const CATS = ["행정·정치", "경제·산업", "부동산·개발", "교통", "사건·사고", "교육", "문화·생활"];
 const WD = "일월화수목금토";
+const PAGE = 30;
 const $ = (s) => document.querySelector(s);
-const state = { index: [], dates: [], date: null, slot: null, cat: "전체", cache: {} };
+const state = { index: [], dates: [], date: null, slot: null, cat: "전체", q: "", area: "전체", sort: "score", limit: PAGE, cache: {}, b: null };
 
 function esc(s) {
   return String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -111,6 +131,11 @@ function fmtTime(iso) {
   if (isNaN(d)) return "";
   return d.toLocaleString("ko-KR", { timeZone: "Asia/Seoul", month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" });
 }
+function fmtClock(iso) {
+  const d = new Date(iso);
+  if (isNaN(d)) return "";
+  return d.toLocaleTimeString("ko-KR", { timeZone: "Asia/Seoul", hour: "2-digit", minute: "2-digit", hour12: false });
+}
 async function getJSON(name) {
   const r = await fetch(DATA + name + "?t=" + Math.floor(Date.now() / 60000), { cache: "no-store" });
   if (!r.ok) throw new Error(r.status);
@@ -118,6 +143,13 @@ async function getJSON(name) {
 }
 function notice(title, body, retry) {
   $("#main").innerHTML = `<div class="notice"><b>${esc(title)}</b>${esc(body)}${retry ? '<br><button class="retry" onclick="init()">다시 시도</button>' : ""}</div>`;
+}
+const passCat = (x) => state.cat === "전체" || x.category === state.cat;
+
+// 예전 회차(briefs만 있는 파일)도 같은 목록으로 보여 준다.
+function allItems(b) {
+  if (Array.isArray(b.all)) return b.all;
+  return (b.briefs || []).map((x) => ({ ...x, more: [], city: null }));
 }
 
 function renderFilters() {
@@ -135,10 +167,60 @@ function renderHeader() {
     t.setAttribute("aria-selected", String(t.dataset.slot === state.slot));
   });
 }
+
+function areaOptions(items) {
+  const count = {};
+  items.forEach((x) => { if (x.city) count[x.city] = (count[x.city] || 0) + 1; });
+  const cities = Object.keys(count).sort((a, b) => count[b] - count[a]);
+  const opts = ["전체", "대구", "경북", ...cities];
+  if (!opts.includes(state.area)) state.area = "전체";
+  return opts.map((o) => `<option value="${esc(o)}"${o === state.area ? " selected" : ""}>${o === "전체" ? "지역 전체" : esc(o) + (count[o] ? ` (${count[o]})` : "")}</option>`).join("");
+}
+
+function filteredAll() {
+  const terms = state.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  let items = allItems(state.b).filter(passCat).filter((x) => {
+    if (state.area === "대구" || state.area === "경북") { if (x.region !== state.area && x.region !== "대구·경북") return false; }
+    else if (state.area !== "전체" && x.city !== state.area) return false;
+    const hay = (x.title + " " + x.press + " " + (x.more || []).join(" ")).toLowerCase();
+    return terms.every((t) => hay.includes(t));
+  });
+  if (state.sort === "time") items = [...items].sort((a, b) => String(b.published || "").localeCompare(String(a.published || "")));
+  return items;
+}
+
+function renderAll() {
+  const items = filteredAll();
+  const shown = items.slice(0, state.limit);
+  $("#allCount").textContent = `${items.length}건`;
+  let h = "";
+  if (!items.length) h = `<div class="list"><div class="empty">조건에 맞는 기사가 없습니다.</div></div>`;
+  else {
+    h = '<ul class="list">' + shown.map((x) => {
+      const more = (x.more || []).length ? ` 외 ${x.more.length}곳` : "";
+      const place = x.city || x.region;
+      const time = x.published ? ` · ${fmtClock(x.published)}` : "";
+      return `<li><a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener noreferrer">${esc(x.title)}
+        <div class="meta">${x.flag ? `<span class="flag">${esc(x.flag)}</span> · ` : ""}${esc(x.press)}${esc(more)} · ${esc(place)} · ${esc(x.category)}${esc(time)}</div></a></li>`;
+    }).join("") + "</ul>";
+    if (items.length > shown.length) h += `<button class="more" id="moreBtn">더 보기 (${items.length - shown.length}건 남음)</button>`;
+  }
+  $("#allList").innerHTML = h;
+  const mb = $("#moreBtn");
+  if (mb) mb.onclick = () => { state.limit += PAGE; renderAll(); };
+}
+
+function renderNational(b) {
+  const groups = (b.national || []).filter((g) => g.items && g.items.length);
+  if (!groups.length) return "";
+  return `<details open><summary class="section-title"><span><span class="arrow">›</span> 전국 분야별 주요 뉴스</span><small>구글 뉴스 기준</small></summary>
+    <ul class="list national">${groups.map((g) => `<li class="topic">${esc(g.topic)}</li>` + g.items.map((x) =>
+      `<li><a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener noreferrer">${esc(x.title)}<div class="meta">${esc(x.press)}</div></a></li>`).join("")).join("")}</ul></details>`;
+}
+
 async function show() {
   renderHeader();
   renderFilters();
-  location.hash = `${state.date}-${state.slot}`;
   const entry = state.index.find((e) => e.date === state.date && e.slot === state.slot);
   if (!entry) return notice("이 회차 브리핑이 없습니다", "수집할 기사가 없었거나 아직 만들어지지 않았습니다.");
   let b = state.cache[entry.file];
@@ -147,27 +229,35 @@ async function show() {
     try { b = state.cache[entry.file] = await getJSON(entry.file); }
     catch (e) { return notice("브리핑을 불러오지 못했습니다", "잠시 후 다시 시도해 주세요.", true); }
   }
-  const pass = (x) => state.cat === "전체" || x.category === state.cat;
-  const top = (b.top || []).filter(pass), briefs = (b.briefs || []).filter(pass);
+  state.b = b;
+  state.limit = PAGE;
+  const top = (b.top || []).filter(passCat);
   let h = `<div class="headline">${esc(b.headline)}</div>`;
   if (b.coverage) h += `<div class="coverage">${esc(fmtTime(b.coverage.from))} ~ ${esc(fmtTime(b.coverage.to))} 기사</div>`;
-  if (top.length) {
-    h += '<div class="section-title">주요 기사</div>';
-    h += top.map((t) => `<article class="card">
+  h += '<div class="section-title">대구·경북 주요 기사</div>';
+  h += top.length ? top.map((t) => `<article class="card">
       <div class="tags"><span class="tag cat">${esc(t.category)}</span><span class="tag">${esc(t.region)}</span></div>
       <h2>${esc(t.title)}</h2>${t.summary ? `<p>${esc(t.summary)}</p>` : ""}
       <div class="sources">${(t.sources || []).map((s) =>
         `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer" title="${esc(s.title)}">${esc(s.press)}</a>`).join("")}</div>
-    </article>`).join("");
-  }
-  if (briefs.length) {
-    h += '<div class="section-title">단신</div><ul class="briefs">';
-    h += briefs.map((x) => `<li><a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener noreferrer">
-      ${esc(x.title)}<div class="meta">${esc(x.press)} · ${esc(x.category)} · ${esc(x.region)}</div></a></li>`).join("");
-    h += "</ul>";
-  }
-  if (!top.length && !briefs.length) h += `<div class="notice">'${esc(state.cat)}' 분야 기사가 이 회차에는 없습니다.</div>`;
+    </article>`).join("") : `<div class="list"><div class="empty">'${esc(state.cat)}' 분야 주요 기사가 이 회차에는 없습니다.</div></div>`;
+  if (state.cat === "전체") h += renderNational(b);
+  h += `<div class="section-title">대구·경북 전체 기사<small id="allCount"></small></div>
+    <div class="toolbar">
+      <input id="q" type="search" placeholder="제목·매체 검색 (예: 수성구 학교)" value="${esc(state.q)}" autocomplete="off">
+      <select id="area" aria-label="지역">${areaOptions(allItems(b))}</select>
+      <select id="sort" aria-label="정렬">
+        <option value="score"${state.sort === "score" ? " selected" : ""}>중요도순</option>
+        <option value="time"${state.sort === "time" ? " selected" : ""}>최신순</option>
+      </select>
+    </div>
+    <div id="allList"></div>`;
   $("#main").innerHTML = h;
+  let t;
+  $("#q").oninput = (e) => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value; state.limit = PAGE; renderAll(); }, 150); };
+  $("#area").onchange = (e) => { state.area = e.target.value; state.limit = PAGE; renderAll(); };
+  $("#sort").onchange = (e) => { state.sort = e.target.value; state.limit = PAGE; renderAll(); };
+  renderAll();
   $("#generated").textContent = b.generatedAt ? `생성 시각 ${fmtTime(b.generatedAt)}` : "";
 }
 
@@ -195,9 +285,10 @@ async function init() {
   catch (e) { $("#date").textContent = "대구경북 브리핑"; return notice("브리핑 목록을 불러오지 못했습니다", "인터넷 연결을 확인하거나 잠시 후 다시 시도해 주세요.", true); }
   if (!Array.isArray(state.index) || !state.index.length) { $("#date").textContent = "대구경북 브리핑"; return notice("아직 발행된 브리핑이 없습니다", "첫 회차가 만들어지면 여기에 표시됩니다."); }
   state.dates = [...new Set(state.index.map((e) => e.date))].sort().reverse();
-  const m = location.hash.match(/(\d{4}-\d{2}-\d{2})-(am|pm)/);
-  if (m && state.index.some((e) => e.date === m[1] && e.slot === m[2])) { state.date = m[1]; state.slot = m[2]; }
-  else { state.date = state.index[0].date; state.slot = state.index[0].slot; }
+  // 항상 최신 회차로 연다 (예전 주소의 #날짜는 무시)
+  if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+  state.date = state.index[0].date;
+  state.slot = state.index[0].slot;
   show();
 }
 init();

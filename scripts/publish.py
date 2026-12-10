@@ -84,14 +84,28 @@ def expand(draft, inbox):
                 sources.append({"press": a["press"], "title": a["title"], "url": a["url"]})
         top.append({"title": t["title"].strip(), "summary": t.get("summary", "").strip(),
                     "category": t["category"], "region": t["region"], "sources": sources})
-    briefs = []
-    for b in draft.get("briefs") or []:
+    briefs, used = [], set()
+    for t in draft["top"]:
+        used.update(t["k"] if isinstance(t["k"], list) else [t["k"]])
+    for b in draft.get("briefs") or []:  # 예전 방식 초안 호환
+        used.add(b["k"])
         a = ks[b["k"]]["articles"][0]
         briefs.append({"title": a["title"], "category": b["category"], "region": b["region"],
                        "press": a["press"], "url": a["url"]})
+    # 전체 기사: 주요 기사로 쓰지 않은 나머지 묶음 전부, 수집 점수(중요도) 순. 분야·지역은 자동 분류.
+    all_items = []
+    for c in inbox["clusters"]:
+        if c["k"] in used:
+            continue
+        a = c["articles"][0]
+        others = list(dict.fromkeys(x["press"] for x in c["articles"][1:] if x["press"] != a["press"]))
+        all_items.append({"title": a["title"], "press": a["press"], "url": a["url"], "more": others,
+                          "published": a.get("published"), "score": c.get("score", 0), "flag": c.get("flag"),
+                          "category": c.get("category", "문화·생활"), "region": c.get("region", "대구·경북"),
+                          "city": c.get("city")})
     return {"date": inbox["date"], "slot": inbox["slot"], "generatedAt": now_kst().isoformat(),
             "coverage": inbox["coverage"], "headline": draft["headline"].strip(),
-            "top": top, "briefs": briefs}
+            "top": top, "briefs": briefs, "all": all_items, "national": inbox.get("national", [])}
 
 
 def rebuild_index(data_dir):
@@ -118,8 +132,15 @@ def telegram_text(b):
             lines.append(e(t["summary"]))
         links = " · ".join(f'<a href="{e(s["url"], quote=True)}">{e(s["press"])}</a>' for s in t["sources"][:4])
         lines += [links, ""]
+    if b.get("national"):
+        lines.append("<b>🇰🇷 전국 분야별</b>")
+        for g in b["national"]:
+            if g["items"]:
+                x = g["items"][0]
+                lines.append(f'{e(g["topic"])} · <a href="{e(x["url"], quote=True)}">{e(x["title"])}</a>')
+        lines.append("")
     site = os.environ.get("SITE_URL", "").strip()
-    tail = f"단신 {len(b['briefs'])}건"
+    tail = f"대구·경북 기사 {len(b.get('all', [])) + len(b['briefs'])}건 더"
     if site:
         tail += f' · <a href="{e(site, quote=True)}">전체 보기</a>'
     lines.append(tail)

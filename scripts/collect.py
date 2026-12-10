@@ -108,6 +108,35 @@ def previous_keys(data_dir):
     return urls, [bigrams(norm(t)) for t in titles if t]
 
 
+def auto_tags(text, cfg):
+    """제목·소개글의 단어로 분야와 지역을 대략 붙인다 (전체 기사 목록의 필터용, 토큰 0)."""
+    cat = next((n for n, ws in cfg.get("auto_categories", []) if any(w in text for w in ws)), "문화·생활")
+    dg = [w for w in cfg.get("daegu_places", []) if w in text]
+    gb = [w for w in cfg.get("gyeongbuk_places", []) if w in text]
+    region = "대구·경북" if (dg and gb) or not (dg or gb) else ("대구" if dg else "경북")
+    cities = [w for w in gb if w not in ("경북", "경상북도")] + [w for w in dg if w != "대구"]
+    city = cities[0].replace("대구 ", "") if cities else None
+    if city in ("달성", "군위"):
+        city += "군"
+    return cat, region, city
+
+
+def fetch_national(cfg):
+    """구글 뉴스 분야별 주요 뉴스 상위 몇 건 (제목·매체·링크만)."""
+    out = []
+    for t in cfg.get("national_topics", []):
+        url = f"https://news.google.com/rss/headlines/section/topic/{t['id']}?hl=ko&gl=KR&ceid=KR:ko"
+        try:
+            items = parse_feed(http_get(url)[1], None)[: cfg.get("national_per_topic", 3)]
+        except Exception as e:
+            print(f"전국 뉴스 {t['name']} 실패: {e}")
+            continue
+        out.append({"topic": t["name"], "items": [
+            {"title": a["title"], "press": fix_press(a["press"], cfg.get("press_aliases", {})), "url": a["url"]}
+            for a in items]})
+    return out
+
+
 def slot_for(now):
     return "am" if now.hour < 12 else "pm"
 
@@ -134,6 +163,7 @@ def main():
     ap.add_argument("--force", action="store_true", help="같은 회차 수집본이 있어도 다시 수집")
     ap.add_argument("--trace", help="이 문자열이 URL에 든 기사가 어느 단계에서 빠지는지 출력 (파일은 쓰지 않음)")
     ap.add_argument("--window", help="추적용 기간 'ISO시작,ISO끝'")
+    ap.add_argument("--dump-dir", help="미리보기: 결과를 이 폴더에만 쓰고 data 는 건드리지 않음")
     args = ap.parse_args()
 
     cfg = read_json(os.path.join(ROOT, "config", "feeds.json"))
@@ -141,9 +171,9 @@ def main():
     slot = args.slot or slot_for(now)
     date = args.date or now.strftime("%Y-%m-%d")
     name = f"{date}-{slot}"
-    if args.trace:
+    if args.trace or args.dump_dir:
         args.force = True
-    if not args.trace and os.path.exists(os.path.join(args.data_dir, "briefings", f"{name}.json")):
+    if not (args.trace or args.dump_dir) and os.path.exists(os.path.join(args.data_dir, "briefings", f"{name}.json")):
         print(f"{name} 은 이미 발행됨: 수집 건너뜀")
         return 0
     if not args.force and os.path.exists(os.path.join(args.data_dir, "inbox", f"{name}.json")):
@@ -243,9 +273,11 @@ def main():
     if args.trace:
         for i, c in enumerate(clusters, 1):
             if any(args.trace in x["url"] for x in c["arts"]):
-                trace(f"묶음 순위 {i}/{len(clusters)}위, 점수 {score(c)[0]} (상한 {cfg['max_clusters']}위), 묶인 기사 {len(c['arts'])}건")
-        cut = clusters[cfg["max_clusters"] - 1] if len(clusters) >= cfg["max_clusters"] else None
-        if cut: trace(f"60위 묶음 점수 {score(cut)[0]}, 전체 묶음 {len(clusters)}개, 점수별 개수 " + str(__import__('collections').Counter(score(c)[0] for c in clusters).most_common()))
+                cat, reg, city = auto_tags(c["arts"][0]["title"] + " " + c["arts"][0]["desc"][:100], cfg)
+                trace(f"묶음 순위 {i}/{len(clusters)}위, 점수 {score(c)[0]} (Claude는 {cfg.get('full_clusters', 60)}위까지, 사이트 목록은 {cfg['max_clusters']}위까지), 자동 분류 {cat}/{reg}/{city}")
+        fc = cfg.get("full_clusters", 60)
+        cut = clusters[fc - 1] if len(clusters) >= fc else None
+        if cut: trace(f"{fc}위(Claude가 읽는 마지막) 묶음 점수 {score(cut)[0]}, 전체 묶음 {len(clusters)}개, 점수별 개수 " + str(__import__('collections').Counter(score(c)[0] for c in clusters).most_common()))
         return 0
     clusters = clusters[: cfg["max_clusters"]]
 
@@ -260,23 +292,35 @@ def main():
     os.makedirs(os.path.join(args.data_dir, "inbox"), exist_ok=True)
     coverage = {"from": start.isoformat(), "to": now.isoformat()}
     full = {"name": name, "date": date, "slot": slot, "collectedAt": now.isoformat(),
-            "coverage": coverage, "status": status, "feeds": feed_status, "clusters": []}
-    lines = [f"# {name} 후보 {len(clusters)}묶음 (기간 {start:%m-%d %H:%M}~{now:%m-%d %H:%M})",
-             f"# 1~{cfg.get('full_clusters', 60)}번 형식: 번호|표시|매체들|제목|설명(앞부분)",
-             f"# {cfg.get('full_clusters', 60) + 1}번부터 형식: 번호|제목 (점수가 낮은 후보. 중요해 보이면 골라도 됨)"]
+            "coverage": coverage, "status": status, "feeds": feed_status, "clusters": [],
+            "national": fetch_national(cfg) if status == "ok" else []}
+    fc = cfg.get("full_clusters", 60)
+    lines = [f"# {name} 중요도 상위 {min(fc, len(clusters))}묶음 (전체 {len(clusters)}묶음, 기간 {start:%m-%d %H:%M}~{now:%m-%d %H:%M})",
+             "# 형식: 번호|표시|매체들|제목|설명(앞부분)"]
     for k, c in enumerate(clusters, 1):
         arts = [{"press": x["press"], "title": x["title"], "url": x["url"],
                  "published": x["published"].isoformat(), "desc": x["desc"][:300]} for x in c["arts"]]
-        full["clusters"].append({"k": k, "articles": arts})
+        head = c["arts"][0]
+        cat, reg, city = auto_tags(head["title"] + " " + head["desc"][:100], cfg)
+        full["clusters"].append({"k": k, "score": score(c)[0], "flag": next((x["flag"] for x in c["arts"] if x["flag"]), None),
+                                 "category": cat, "region": reg, "city": city, "articles": arts})
         flags = ",".join(sorted({x["flag"] for x in c["arts"] if x["flag"]}))
         plist = list(dict.fromkeys(x["press"] for x in c["arts"]))
         presses = ",".join(plist[:3]) + (f"+{len(plist) - 3}" if len(plist) > 3 else "")
         desc = next((x["desc"] for x in c["arts"] if x["desc"]), "")[:80]
-        if k <= cfg.get("full_clusters", 60):
+        if k <= fc:
             lines.append(f"{k}|{flags}|{presses}|{c['arts'][0]['title']}|{desc}")
-        else:
-            lines.append(f"{k}|{c['arts'][0]['title']}")
 
+    if args.dump_dir:
+        write_json(os.path.join(args.dump_dir, "inbox.json"), full)
+        with open(os.path.join(args.dump_dir, "inbox.txt"), "w", encoding="utf-8") as fp:
+            fp.write("\n".join(lines) + "\n")
+        print(f"미리보기 저장: 묶음 {len(clusters)}개, 전국 {sum(len(g['items']) for g in full['national'])}건, 날짜 해석 실패 {len(unparsed)}건")
+        from collections import Counter
+        print("날짜 해석 실패 매체:", Counter(u.split(':')[0] for u in unparsed).most_common())
+        print("자동 분야:", Counter(c["category"] for c in full["clusters"]).most_common())
+        print("매체별 묶음 대표:", Counter(c["articles"][0]["press"] for c in full["clusters"]).most_common(20))
+        return 0
     if status == "ok":
         write_json(os.path.join(args.data_dir, "inbox", f"{name}.json"), full, compact=True)
         with open(os.path.join(args.data_dir, "inbox", f"{name}.txt"), "w", encoding="utf-8") as fp:
