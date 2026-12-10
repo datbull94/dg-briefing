@@ -132,6 +132,8 @@ def main():
     ap.add_argument("--slot", choices=["am", "pm"])
     ap.add_argument("--date")
     ap.add_argument("--force", action="store_true", help="같은 회차 수집본이 있어도 다시 수집")
+    ap.add_argument("--trace", help="이 문자열이 URL에 든 기사가 어느 단계에서 빠지는지 출력 (파일은 쓰지 않음)")
+    ap.add_argument("--window", help="추적용 기간 'ISO시작,ISO끝'")
     args = ap.parse_args()
 
     cfg = read_json(os.path.join(ROOT, "config", "feeds.json"))
@@ -139,13 +141,19 @@ def main():
     slot = args.slot or slot_for(now)
     date = args.date or now.strftime("%Y-%m-%d")
     name = f"{date}-{slot}"
-    if os.path.exists(os.path.join(args.data_dir, "briefings", f"{name}.json")):
+    if args.trace:
+        args.force = True
+    if not args.trace and os.path.exists(os.path.join(args.data_dir, "briefings", f"{name}.json")):
         print(f"{name} 은 이미 발행됨: 수집 건너뜀")
         return 0
     if not args.force and os.path.exists(os.path.join(args.data_dir, "inbox", f"{name}.json")):
         print(f"{name} 수집본이 이미 있음: 건너뜀 (다시 하려면 --force)")
         return 0
     start = coverage_start(args.data_dir, now, cfg)
+    if args.window:
+        a, b = args.window.split(",")
+        start, now = parse_date(a), parse_date(b)
+    trace = lambda msg: print(f"[추적] {msg}") if args.trace else None
 
     # 1) 수집
     articles, feed_status, unparsed = [], [], []
@@ -174,16 +182,30 @@ def main():
     flagre = re.compile("|".join(cfg["flag_patterns"]))
     prev_urls, prev_keys = previous_keys(args.data_dir)
     seen, kept, repeated = set(), [], 0
+    hits = [a for a in articles if args.trace and args.trace in a["url"]]
+    for a in hits:
+        trace(f"피드에서 발견: {a['press']} | {a['title']} | 날짜원문={a['date_raw']!r} → {a['published']}")
+    if args.trace and not hits:
+        trace("어느 피드에도 이 기사가 없음")
     for a in articles:
+        tr = args.trace and args.trace in a["url"]
         if not a["title"] or not a["url"] or a["url"] in seen:
+            if tr: trace("제목/URL 없음 또는 같은 URL 중복")
             continue
         if a["url"] in prev_urls or any(jaccard(bigrams(norm(a["title"])), k) >= 0.5 for k in prev_keys):
             repeated += 1
+            if tr: trace("직전 회차와 겹쳐 제외")
             continue
         if a["published"] is None or not (start < a["published"] <= now + timedelta(minutes=10)):
+            if tr: trace(f"기간 밖 ({start}~{now})")
             continue
-        if excl.search(a["title"]) or not region.search(a["title"] + " " + a["desc"]):
+        if excl.search(a["title"]):
+            if tr: trace("제외 패턴에 걸림")
             continue
+        if not region.search(a["title"] + " " + a["desc"]):
+            if tr: trace("지역 키워드 없음")
+            continue
+        if tr: trace("필터 통과")
         seen.add(a["url"])
         m = flagre.search(a["title"])
         a["flag"] = m.group(0) if m else None
@@ -208,6 +230,13 @@ def main():
                 max(x["published"] for x in c["arts"]))
 
     clusters.sort(key=score, reverse=True)
+    if args.trace:
+        for i, c in enumerate(clusters, 1):
+            if any(args.trace in x["url"] for x in c["arts"]):
+                trace(f"묶음 순위 {i}/{len(clusters)}위, 점수 {score(c)[0]} (상한 {cfg['max_clusters']}위), 묶인 기사 {len(c['arts'])}건")
+        cut = clusters[cfg["max_clusters"] - 1] if len(clusters) >= cfg["max_clusters"] else None
+        if cut: trace(f"60위 묶음 점수 {score(cut)[0]}, 전체 묶음 {len(clusters)}개, 점수별 개수 " + str(__import__('collections').Counter(score(c)[0] for c in clusters).most_common()))
+        return 0
     clusters = clusters[: cfg["max_clusters"]]
 
     # 4) 상태 판정

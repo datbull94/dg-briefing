@@ -1,0 +1,27 @@
+name: 수집 추적
+
+on:
+  workflow_dispatch:
+    inputs:
+      url_part:
+        description: "추적할 기사 URL 일부 (예: idxno=4093756)"
+        required: true
+      window:
+        description: "기간 'ISO시작,ISO끝' (비우면 다음 회차 기준)"
+        required: false
+
+jobs:
+  trace:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: data
+          path: data
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 추적
+        run: python scripts/collect.py --data-dir data --trace "${{ inputs.url_part }}" ${{ inputs.window && format('--window "{0}"', inputs.window) || '' }}
