@@ -1,0 +1,22 @@
+name: RSS 탐색
+
+on:
+  workflow_dispatch:
+    inputs:
+      outlets:
+        description: "시험할 매체 '이름=홈페이지주소' 쉼표로 구분"
+        required: true
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: RSS 탐색
+        env:
+          OUTLETS: ${{ inputs.outlets }}
+        run: python scripts/probe_rss.py
