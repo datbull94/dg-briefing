@@ -43,7 +43,7 @@ jobs:
           NAME: ${{ inputs.name }}
         run: |
           if [ "${{ github.event_name }}" = "push" ]; then
-            python scripts/benefits_cards.py --draft tests/benefits/draft.json --items tests/benefits/items.json
+            python scripts/benefits_cards.py --draft tests/benefits/draft.json --items tests/benefits/items.json --sample-calendar
           else
             python scripts/benefits_cards.py --draft "data/benefits/drafts/$NAME.json" --items data/benefits/items.json
           fi

@@ -15,6 +15,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import cards as news  # noqa: E402  (render, send 재사용. 수정하지 않음)
 from benefits_check import validate  # noqa: E402
 from common import KST, now_kst, read_json  # noqa: E402
+import benefits_calendar as cal  # noqa: E402
 
 BRAND = "대구경북 브리핑 · 혜택"
 SOURCE_NAMES = {"gov24": "보조금24", "youthcenter": "온통청년"}
@@ -34,7 +35,7 @@ body.dark{background:#0f3d2e;color:#fff}.dark .top{color:#f2c14e}.dark .foot{col
 .badge{background:#f2c14e;color:#0f3d2e;font-size:50px;font-weight:900;padding:12px 40px 18px;border-radius:60px}
 h1{font-size:100px;line-height:1.22;font-weight:900;letter-spacing:-3px}
 ol{list-style:none;margin-top:50px}li{display:flex;gap:28px;font-size:42px;line-height:1.4;font-weight:700;padding:26px 0;border-top:2px solid #2c6650}li b{color:#f2c14e;font-weight:900}
-p{font-size:44px;line-height:1.7;margin-top:46px;color:#d8eadf}"""
+p{font-size:44px;line-height:1.7;margin-top:46px;color:#d8eadf}""" + cal.CAL_CSS
 
 
 def page(body, foot, right, dark=False):
@@ -63,6 +64,9 @@ def build_pages(draft, items, today):
         src = SOURCE_NAMES.get(rec.get("source"), "")
         agency = rec.get("agency") or ""
         pages.append(page(body, f"출처: {e(src)}{' · ' + e(agency) if agency else ''} · {today.month}월 {today.day}일 확인", f"{i} / {n}"))
+    mc = cal.month_card(draft, items, today, page)
+    if mc:
+        pages.append(mc)
     pages.append(page("<div class=mid><h1>놓치기 전에<br>저장해 두세요</h1><p>신청 전에 반드시 공고 원문에서 대상과 기간을 다시 확인하세요.<br><br>"
                       "내용은 확인 시점 기준이며 바뀔 수 있습니다.</p></div>", "요약은 AI가 작성했습니다", date, True))
     return pages
@@ -91,12 +95,15 @@ def main():
     ap.add_argument("--items", required=True)
     ap.add_argument("--out", default="cards")
     ap.add_argument("--no-send", action="store_true")
+    ap.add_argument("--sample-calendar", action="store_true", help="달력 카드 샘플 2장만 만들어 보낸다")
     args = ap.parse_args()
     draft, items = read_json(args.draft), read_json(args.items)
     if not draft or not items:
         print("초안 또는 수집본 없음")
         return 1
     today = now_kst().date()
+    if args.sample_calendar:
+        return sample(draft, items, today, args)
     errs = validate(draft, items, today)
     if errs:
         msg = "혜택 초안 검사 실패:\n- " + "\n- ".join(errs[:10])
@@ -109,6 +116,30 @@ def main():
     if args.no_send:
         return 0
     return 0 if news.send(paths, [caption(draft, today), notice(draft, items)]) else 1
+
+
+def sample(draft, items, today, args):
+    """디자인 확인용. 연간 띠에는 '예시' 가상 일정 2개가 섞여 있어 게시용이 아니다."""
+    pages = []
+    mc = cal.month_card(draft, items, today, page)
+    if mc:
+        pages.append(mc)
+    ents = []
+    for c in draft["cards"]:
+        rec = items[c["key"]]
+        s, en = cal._period(rec)
+        if rec.get("type") == "기간" and s and en:
+            ents.append({"name": c["title"], "start": s, "end": en})
+        else:
+            ents.append({"name": c["title"], "always": True})
+    ents += [{"name": "(예시) 가상 혜택 A", "start": today.replace(month=3, day=1), "end": today.replace(month=4, day=15)},
+             {"name": "(예시) 가상 혜택 B", "start": today.replace(month=6, day=1), "end": today.replace(year=today.year + 1, month=1, day=20)}]
+    pages.append(cal.year_card(ents, today, page, "※ 샘플입니다. (예시) 두 줄은 모양을 보여 주기 위한 가상 일정입니다."))
+    paths = news.render(pages, args.out)
+    print(f"샘플 {len(paths)}장 생성")
+    if args.no_send:
+        return 0
+    return 0 if news.send(paths, ["[혜택] 달력 카드 샘플입니다. 1장: 월간 달력 / 2장: 연간 12개월 띠 (게시용 아님)"]) else 1
 
 
 def news_send_admin(text):
