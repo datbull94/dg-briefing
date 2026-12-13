@@ -121,13 +121,21 @@ def auto_tags(text, cfg):
     return cat, region, city
 
 
+def is_plain_weather(title, cfg):
+    """일반 날씨 예보 기사인지 판단. 특보·재난·피해를 다룬 제목은 남긴다."""
+    if not any(re.search(p, title) for p in cfg.get("weather_title_patterns", [])):
+        return False
+    return not any(w in title for w in cfg.get("weather_keep_words", []))
+
+
 def fetch_national(cfg):
     """구글 뉴스 분야별 주요 뉴스 상위 몇 건 (제목·매체·링크만)."""
     out = []
     for t in cfg.get("national_topics", []):
         url = f"https://news.google.com/rss/headlines/section/topic/{t['id']}?hl=ko&gl=KR&ceid=KR:ko"
         try:
-            items = parse_feed(http_get(url)[1], None)[: cfg.get("national_per_topic", 3)]
+            items = [a for a in parse_feed(http_get(url)[1], None)
+                     if not is_plain_weather(a["title"], cfg)][: cfg.get("national_per_topic", 3)]
         except Exception as e:
             print(f"전국 뉴스 {t['name']} 실패: {e}")
             continue
@@ -237,6 +245,9 @@ def main():
             continue
         if excl.search(a["title"]):
             if tr: trace("제외 패턴에 걸림")
+            continue
+        if is_plain_weather(a["title"], cfg):
+            if tr: trace("일반 날씨 기사라 제외")
             continue
         # 전국 통신사·구글 뉴스는 본문이 길어 우연히 지명이 걸리므로 제목과 첫머리(발신지)만 본다.
         region_text = a["title"] + " " + (a["desc"][:head_n] if a.get("national") else a["desc"])
