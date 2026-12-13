@@ -32,7 +32,15 @@ h2{font-size:76px;line-height:1.32;font-weight:900;letter-spacing:-1.5px}
 .tag{display:inline-block;background:#1d4e89;color:#fff;font-size:30px;font-weight:700;padding:10px 26px;border-radius:40px;margin-bottom:34px}
 p{font-size:44px;line-height:1.7;margin-top:52px;color:#344054}
 .dark p{color:#dbe4f0}
-ol{list-style:none;margin-top:70px}li{font-size:36px;line-height:1.45;padding:22px 0;border-top:2px solid #2e4a70;display:flex;gap:26px}li b{color:#ffc857}"""
+ol{list-style:none;margin-top:70px}li{font-size:36px;line-height:1.45;padding:22px 0;border-top:2px solid #2e4a70;display:flex;gap:26px}li b{color:#ffc857}
+body.cover{padding:128px 80px 80px}
+.cover .top{align-items:center;font-size:34px;color:inherit}
+.badge{font-size:50px;font-weight:900;padding:12px 40px 18px;border-radius:60px}
+.cover h1{font-size:100px;line-height:1.22;letter-spacing:-3px}
+.cover ol{margin-top:40px}.cover li{font-size:42px;line-height:1.4;font-weight:700;padding:26px 0;gap:28px}.cover li b{font-weight:900}
+.cover .foot{display:flex;justify-content:space-between;font-size:32px;font-weight:700}
+.pm{background:#122c4f;color:#fff}.pm .badge{background:#ffc857;color:#122c4f}.pm li b{color:#ffc857}.pm .foot{color:#b8c6da;border-color:#2e4a70}
+.am{background:#ffc857;color:#122c4f}.am .badge{background:#122c4f;color:#ffc857}.am li{border-color:rgba(18,44,79,.25)}.am li b{color:#c8401c}.am .foot{color:#3d4f6b;border-color:rgba(18,44,79,.25)}"""
 
 
 def presses(item):
@@ -50,14 +58,22 @@ def page(body, foot, right, dark=False):
             f"<div class=top><span>{BRAND}</span><span>{right}</span></div>{body}<div class=foot>{foot}</div></body>")
 
 
+def cover_page(b, date):
+    """첫 장: 아침(노랑)·저녁(남색) 표시와 뉴스 목록."""
+    am = b["slot"] == "am"
+    rows = "".join(f"<li><b>{i}</b><span>{html.escape(t['title'])}</span></li>" for i, t in enumerate(b["top"], 1))
+    return (f"<!doctype html><meta charset=utf-8><style>{CSS}</style><body class='cover {'am' if am else 'pm'}'>"
+            f"<div class=top><span class=badge>{'☀ 아침' if am else '☾ 저녁'}</span><span>{date}</span></div>"
+            f"<div class=mid><h1>대구·경북<br>뉴스 {len(b['top'])}</h1><ol>{rows}</ol></div>"
+            f"<div class=foot><span>{BRAND}</span><span>옆으로 넘겨 보기 →</span></div></body>")
+
+
 def build_pages(b):
     e = html.escape
     items = b["top"]
     day, wd = day_label(b)
     date = f"{day} ({wd})"
-    rows = "".join(f"<li><b>{i}</b><span>{e(t['title'])}</span></li>" for i, t in enumerate(items, 1))
-    pages = [page(f"<div class=mid><h1>오늘의<br>대구·경북<br>뉴스 {len(items)}</h1><ol>{rows}</ol></div>",
-                  "옆으로 넘겨 보기 →", date, True)]
+    pages = [cover_page(b, date)]
     for i, t in enumerate(items, 1):
         src = presses(t)
         summary = f"<p>{e(t['summary'])}</p>" if t.get("summary") else ""
