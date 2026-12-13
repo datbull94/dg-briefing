@@ -1,0 +1,64 @@
+name: 인스타 카드
+
+# '브리핑 발행'이 새 초안을 발행하면 카드를 만들어 관리자 본인 텔레그램으로만 보낸다.
+# 참여자 목록(TELEGRAM_CHAT_IDS)은 일부러 넘기지 않는다.
+on:
+  workflow_run:
+    workflows: ["브리핑 발행"]
+    types: [completed]
+    branches: [data]
+  workflow_dispatch:
+    inputs:
+      name:
+        description: "회차 (예: 2026-12-13-pm, 비우면 가장 최근)"
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  cards:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: data
+          path: data
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 대상 회차 찾기
+        id: target
+        env:
+          INPUT_NAME: ${{ inputs.name }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
+            echo "name=$INPUT_NAME" >> "$GITHUB_OUTPUT"
+            echo "run=yes" >> "$GITHUB_OUTPUT"
+          else
+            # 새로 추가된 초안만 대상. 이미 발행한 회차를 고친 경우에는 다시 보내지 않는다.
+            f=$(git -C data diff --name-only --diff-filter=A "$HEAD_SHA~1" "$HEAD_SHA" -- 'drafts/*.json' | tail -1)
+            if [ -n "$f" ]; then
+              echo "name=$(basename "$f" .json)" >> "$GITHUB_OUTPUT"
+              echo "run=yes" >> "$GITHUB_OUTPUT"
+            fi
+          fi
+      - name: 글꼴과 브라우저 설치
+        if: steps.target.outputs.run == 'yes'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk
+          pip install -q playwright==1.56.0 requests
+          playwright install --with-deps chromium
+      - name: 카드 생성과 발송
+        if: steps.target.outputs.run == 'yes'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_ADMIN_ID: ${{ secrets.TELEGRAM_ADMIN_ID }}
+          NAME: ${{ steps.target.outputs.name }}
+        run: python scripts/cards.py --data-dir data --name "$NAME"

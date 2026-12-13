@@ -1,0 +1,166 @@
+"""발행된 브리핑으로 인스타 카드(1080x1350)와 캡션을 만들어 관리자 본인 텔레그램으로만 보낸다. 토큰 0.
+
+참여자 목록(TELEGRAM_CHAT_IDS)은 쓰지 않는다. TELEGRAM_ADMIN_ID 가 없으면 아무에게도 보내지 않는다.
+
+사용: python scripts/cards.py --data-dir data [--name 2026-12-13-pm] [--out cards] [--no-send]
+"""
+import argparse
+import html
+import json
+import os
+import sys
+from datetime import datetime
+
+sys.path.insert(0, os.path.dirname(__file__))
+from common import read_json  # noqa: E402
+
+BRAND = "대구경북 브리핑"
+WEEKDAY = "월화수목금토일"
+PORTALS = {"네이트", "다음", "네이버", "v.daum.net", "news.nate.com"}
+CHECK_CATEGORIES = {"사건·사고", "행정·정치"}
+CHECK_WORDS = ["탄핵", "학생", "고교", "혐의", "논란", "의혹", "숨"]
+
+CSS = """*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;font-family:'Noto Sans CJK KR';word-break:keep-all;overflow-wrap:anywhere;background:#f6f3ec;color:#17202e;padding:96px 88px;display:flex;flex-direction:column}
+.top{display:flex;justify-content:space-between;font-size:30px;font-weight:700;color:#1d4e89}
+.foot{margin-top:auto;border-top:3px solid #d9d3c5;padding-top:32px;font-size:28px;color:#667085}
+.dark{background:#122c4f;color:#fff}.dark .top{color:#ffc857}.dark .foot{color:#b8c6da;border-color:#2e4a70}
+.mid{margin:auto 0;padding:40px 0}
+h1{font-size:104px;line-height:1.25;font-weight:900;letter-spacing:-2px}
+h2{font-size:76px;line-height:1.32;font-weight:900;letter-spacing:-1.5px}
+.num{font-size:150px;font-weight:900;color:#e4572e;line-height:1;margin-bottom:36px}
+.tag{display:inline-block;background:#1d4e89;color:#fff;font-size:30px;font-weight:700;padding:10px 26px;border-radius:40px;margin-bottom:34px}
+p{font-size:44px;line-height:1.7;margin-top:52px;color:#344054}
+.dark p{color:#dbe4f0}
+ol{list-style:none;margin-top:70px}li{font-size:36px;line-height:1.45;padding:22px 0;border-top:2px solid #2e4a70;display:flex;gap:26px}li b{color:#ffc857}"""
+
+
+def presses(item):
+    names = [s["press"] for s in item.get("sources", []) if s["press"] not in PORTALS]
+    return list(dict.fromkeys(names))[:3]
+
+
+def day_label(b):
+    d = datetime.strptime(b["date"], "%Y-%m-%d")
+    return f"{d.month}월 {d.day}일", WEEKDAY[d.weekday()]
+
+
+def page(body, foot, right, dark=False):
+    return (f"<!doctype html><meta charset=utf-8><style>{CSS}</style><body class='{'dark' if dark else ''}'>"
+            f"<div class=top><span>{BRAND}</span><span>{right}</span></div>{body}<div class=foot>{foot}</div></body>")
+
+
+def build_pages(b):
+    e = html.escape
+    items = b["top"]
+    day, wd = day_label(b)
+    date = f"{day} ({wd})"
+    rows = "".join(f"<li><b>{i}</b><span>{e(t['title'])}</span></li>" for i, t in enumerate(items, 1))
+    pages = [page(f"<div class=mid><h1>오늘의<br>대구·경북<br>뉴스 {len(items)}</h1><ol>{rows}</ol></div>",
+                  "옆으로 넘겨 보기 →", date, True)]
+    for i, t in enumerate(items, 1):
+        src = presses(t)
+        summary = f"<p>{e(t['summary'])}</p>" if t.get("summary") else ""
+        pages.append(page(
+            f"<div class=mid><div class=num>{i:02d}</div><span class=tag>{e(t['category'])} · {e(t['region'])}</span>"
+            f"<h2>{e(t['title'])}</h2>{summary}</div>",
+            f"출처: {e(', '.join(src))}" if src else "", f"{i} / {len(items)}"))
+    pages.append(page("<div class=mid><h1>도움이 됐다면<br>저장해 두세요</h1><p>우리 동네 소식을 놓치고 싶지 않다면 팔로우해 주세요."
+                      "<br><br>자세한 내용은 각 언론사 원문에서 확인할 수 있습니다.</p></div>",
+                      "요약은 AI가 작성했습니다", date, True))
+    return pages
+
+
+def caption(b):
+    day, _ = day_label(b)
+    slot = "오전" if b["slot"] == "am" else "오후"
+    lines = [f"{day} {slot} 대구·경북 뉴스 {len(b['top'])} 📰", ""]
+    lines += [f"{i}. {t['title']}" for i, t in enumerate(b["top"], 1)]
+    lines += ["", "자세한 내용은 각 언론사 원문을 확인해 주세요.", "#대구 #경북 #대구뉴스 #경북뉴스 #카드뉴스"]
+    return "\n".join(lines)
+
+
+def check_notice(b):
+    nums = [str(i) for i, t in enumerate(b["top"], 1)
+            if t["category"] in CHECK_CATEGORIES or any(w in t["title"] + t.get("summary", "") for w in CHECK_WORDS)]
+    if not nums:
+        return "⚠️ 요약은 AI가 작성했습니다. 게시 전에 한 번 읽어 보세요."
+    return f"⚠️ 게시 전 원문 확인: {', '.join(nums)}번 (민감할 수 있는 내용)"
+
+
+def source_links(b):
+    return "\n".join(f"{i}. {t['sources'][0]['url']}" for i, t in enumerate(b["top"], 1) if t.get("sources"))
+
+
+def render(pages, out):
+    from playwright.sync_api import sync_playwright
+    os.makedirs(out, exist_ok=True)
+    paths = []
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        tab = browser.new_page(viewport={"width": 1080, "height": 1350})
+        for i, content in enumerate(pages, 1):
+            tab.set_content(content)
+            tab.evaluate("document.fonts.ready")
+            # 글이 길어 넘치면 가운데 영역만 조금씩 줄인다.
+            tab.evaluate("""() => { const m = document.querySelector('.mid'); let z = 1;
+                while (document.body.scrollHeight > 1350 && z > 0.5) { z -= 0.03; m.style.zoom = z; } }""")
+            path = os.path.join(out, f"card_{i}.jpg")
+            tab.screenshot(path=path, type="jpeg", quality=92)
+            paths.append(path)
+        browser.close()
+    return paths
+
+
+def send(paths, texts):
+    """관리자 본인에게만 보낸다. 참여자 목록으로 대신 보내지 않는다."""
+    import requests
+    token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    admin = os.environ.get("TELEGRAM_ADMIN_ID", "").strip()
+    if not token or not admin:
+        print("TELEGRAM_BOT_TOKEN 또는 TELEGRAM_ADMIN_ID 없음: 아무에게도 보내지 않음")
+        return False
+    api = f"https://api.telegram.org/bot{token}/"
+    files = {f"f{i}": open(p, "rb") for i, p in enumerate(paths)}
+    media = [{"type": "photo", "media": f"attach://{k}"} for k in files]
+    # 오류 메시지에 토큰이 든 주소가 섞이지 않게 상태 코드만 출력한다.
+    try:
+        codes = [requests.post(api + "sendMediaGroup", data={"chat_id": admin, "media": json.dumps(media)},
+                               files=files, timeout=120).status_code]
+        for text in texts:
+            codes.append(requests.post(api + "sendMessage", timeout=30, data={
+                "chat_id": admin, "text": text[:4096], "disable_web_page_preview": "true"}).status_code)
+    except requests.RequestException as err:
+        print(f"텔레그램 발송 실패: {type(err).__name__}")
+        return False
+    print(f"텔레그램 발송 결과: {codes}")
+    return all(c == 200 for c in codes)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--data-dir", default="data")
+    ap.add_argument("--name", help="회차 이름 (비우면 가장 최근 발행분)")
+    ap.add_argument("--out", default="cards")
+    ap.add_argument("--no-send", action="store_true")
+    args = ap.parse_args()
+
+    bdir = os.path.join(args.data_dir, "briefings")
+    name = args.name
+    if not name:
+        index = read_json(os.path.join(bdir, "index.json"), [])
+        name = index[0]["file"].removesuffix(".json") if index else ""
+    b = read_json(os.path.join(bdir, f"{name}.json"))
+    if not b or not b.get("top"):
+        print(f"발행된 브리핑 없음: {name}")
+        return 1
+    paths = render(build_pages(b)[:10], args.out)
+    print(f"{name}: 카드 {len(paths)}장 생성")
+    if args.no_send:
+        return 0
+    texts = [caption(b), check_notice(b) + "\n\n원문 링크\n" + source_links(b)]
+    return 0 if send(paths, texts) else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
