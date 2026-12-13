@@ -1,0 +1,22 @@
+{
+  "agency_prefixes": {"대구광역시": "대구", "경상북도": "경북"},
+  "min_days_left": 3,
+  "gov24": {
+    "url": "https://api.odcloud.kr/api/gov24/v3/serviceList",
+    "per_page": [1000, 500, 100]
+  },
+  "bokjiro": {
+    "url": "https://apis.data.go.kr/B554287/LocalGovernmentWelfareInformations/LcgvWelfarelist",
+    "sido": ["대구광역시", "경상북도"]
+  },
+  "youthcenter": {
+    "url": "https://www.youthcenter.go.kr/go/ythip/getPlcy",
+    "zip_prefixes": ["27", "47"],
+    "page_size": 100
+  },
+  "daegu_rss": {
+    "url": "https://www.daegu.go.kr/icms/rss/feed.do?id=BBS_00029",
+    "retries": 3,
+    "timeout": 25
+  }
+}
