@@ -42,7 +42,8 @@ body.cover{padding:128px 80px 80px}
 .pm{background:#122c4f;color:#fff}.pm .badge{background:#ffc857;color:#122c4f}.pm li b{color:#ffc857}.pm .foot{color:#b8c6da;border-color:#2e4a70}
 .am{background:#ffc857;color:#122c4f}.am .badge{background:#122c4f;color:#ffc857}.am li{border-color:rgba(18,44,79,.25)}.am li b{color:#c8401c}.am .foot{color:#3d4f6b;border-color:rgba(18,44,79,.25)}
 .news-am{background:#ebe0cf;color:#2b231b}.news-am .top,.news-am .num{color:#9a4a2a}.news-am .tag{background:#6b4a34}.news-am p{color:#2b231b}.news-am .foot{color:#6a5a48;border-color:#cdbda4}
-.news-pm{background:#dde4ec;color:#152238}.news-pm .top,.news-pm .num{color:#1d4e89}.news-pm p{color:#152238}.news-pm .foot{color:#4d5b70;border-color:#b7c3d2}"""
+.news-pm{background:#dde4ec;color:#152238}.news-pm .top,.news-pm .num{color:#1d4e89}.news-pm p{color:#152238}.news-pm .foot{color:#4d5b70;border-color:#b7c3d2}
+.end-am{background:#ffc857;color:#122c4f}.end-am .top{color:#122c4f}.end-am p{color:#122c4f}.end-am .foot{color:#3d4f6b;border-color:rgba(18,44,79,.25)}"""
 
 
 def presses(item):
@@ -85,7 +86,7 @@ def build_pages(b):
             f"출처: {e(', '.join(src))}" if src else "", f"{i} / {len(items)}", f"news-{b['slot']}"))
     pages.append(page("<div class=mid><h1>도움이 됐다면<br>저장해 두세요</h1><p>우리 동네 소식을 놓치고 싶지 않다면 팔로우해 주세요."
                       "<br><br>자세한 내용은 각 언론사 원문에서 확인할 수 있습니다.</p></div>",
-                      "요약은 AI가 작성했습니다", date, "dark"))
+                      "요약은 AI가 작성했습니다", date, "end-am" if b["slot"] == "am" else "dark"))
     return pages
 
 
