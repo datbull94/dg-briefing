@@ -119,3 +119,4 @@ def year_card(entries, today, page, sample_note=""):
             f"<div class=now style='left:{nowx:.2f}%'></div><div class=nowl style='left:{nowx:.2f}%'>오늘</div>{lanes}</div>"
             f"<div class=note>{e(sample_note)}</div></div>")
     return page(body, "막대 = 신청 기간 · ◀ ▶ = 기간이 해를 넘어 이어짐", f"{y}년")
+# 샘플 발송 시험
