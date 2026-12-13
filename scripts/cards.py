@@ -21,7 +21,7 @@ CHECK_CATEGORIES = {"사건·사고", "행정·정치"}
 CHECK_WORDS = ["탄핵", "학생", "고교", "혐의", "논란", "의혹", "숨"]
 
 CSS = """*{margin:0;padding:0;box-sizing:border-box}
-body{width:1080px;height:1350px;font-family:'Noto Sans CJK KR';word-break:keep-all;overflow-wrap:anywhere;background:#f6f3ec;color:#17202e;padding:96px 88px;display:flex;flex-direction:column}
+body{width:1080px;height:1350px;font-family:'Noto Sans CJK KR';word-break:keep-all;overflow-wrap:anywhere;background:#f6f3ec;color:#17202e;padding:128px 88px 96px;display:flex;flex-direction:column}
 .top{display:flex;justify-content:space-between;font-size:30px;font-weight:700;color:#1d4e89}
 .foot{margin-top:auto;border-top:3px solid #d9d3c5;padding-top:32px;font-size:28px;color:#667085}
 .dark{background:#122c4f;color:#fff}.dark .top{color:#ffc857}.dark .foot{color:#b8c6da;border-color:#2e4a70}
