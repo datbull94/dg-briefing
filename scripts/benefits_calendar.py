@@ -46,15 +46,15 @@ def _period(rec):
     return _d(rec.get("start")), _d(rec.get("end"))
 
 
-def month_card(draft, items, today, page):
+def month_card(draft, items, today, page, month=None):
     """이번 달 달력: 신청 기간은 연한 색, 마감일은 진한 칸+번호. 기간이 달 밖으로 이어지면 ◀ ▶."""
-    y, m = today.year, today.month
+    y, m = (month or (today.year, today.month))
     first, last = date(y, m, 1), date(y, m, calendar.monthrange(y, m)[1])
     ents = []
     for c in draft["cards"]:
         rec = items[c["key"]]
         s, en = _period(rec)
-        if rec.get("type") == "기간" and en and en >= first and (s is None or s <= last):
+        if rec.get("type") == "기간" and en and first <= en <= last and (s is None or s <= last):
             ents.append((c, rec, s, en))
     if not ents:
         return None
@@ -89,6 +89,24 @@ def month_card(draft, items, today, page):
     return page(body, "● 진한 칸 = 마감일 · 연한 칸 = 신청 가능 기간 · 노란 테두리 = 오늘", f"{m}월")
 
 
+def auto_card(draft, items, today, page):
+    """마감월이 모두 같으면 그 달의 월간 달력, 여러 달이면 12개월 띠. 날짜 확정 항목이 없으면 None."""
+    dated, always = [], []
+    for c in draft["cards"]:
+        rec = items[c["key"]]
+        s, en = _period(rec)
+        if rec.get("type") == "기간" and en and en >= today:
+            dated.append({"name": c["title"], "start": s or en, "end": en})
+        elif rec.get("type") in ("상시", "예산소진"):
+            always.append({"name": c["title"], "always": True})
+    if not dated:
+        return None
+    months = {(it["end"].year, it["end"].month) for it in dated}
+    if len(months) == 1:
+        return month_card(draft, items, today, page, month=next(iter(months)))
+    return year_card((dated + always)[:6], today, page)
+
+
 def year_card(entries, today, page, sample_note=""):
     """연간 12개월 띠: entries = [{'name','start','end','always'}]. 해를 벗어나면 ◀ ▶."""
     y = today.year
@@ -119,4 +137,3 @@ def year_card(entries, today, page, sample_note=""):
             f"<div class=now style='left:{nowx:.2f}%'></div><div class=nowl style='left:{nowx:.2f}%'>오늘</div>{lanes}</div>"
             f"<div class=note>{e(sample_note)}</div></div>")
     return page(body, "막대 = 신청 기간 · ◀ ▶ = 기간이 해를 넘어 이어짐", f"{y}년")
-# 샘플 발송 시험

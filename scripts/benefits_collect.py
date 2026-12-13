@@ -144,7 +144,7 @@ def collect_gov24(key, since, report):
                     "content": r.get("지원내용", ""), "how": r.get("신청방법", ""),
                     "period_raw": r.get("신청기한", ""), "start": start, "end": end, "type": typ,
                     "period_type_api": r.get("신청기한유형", ""), "field": r.get("서비스분야", ""),
-                    "views": r.get("조회수", ""),
+                    "views": r.get("조회수", ""), "user_type": r.get("사용자구분", ""),
                     "phone": r.get("전화문의", ""), "receiver": r.get("접수기관", ""),
                     "url": r.get("상세조회URL", ""), "agency": agency, "dept": r.get("부서명", ""),
                     "region": reg, "modified": r.get("수정일시", ""), "registered": r.get("등록일시", "")})
@@ -303,7 +303,13 @@ def main():
     for it in new:
         key = f"{it['source']}:{it['id']}"
         it["fetched"] = stamp
-        store[key] = {**store.get(key, {}), **it}
+        prev = store.get(key, {})
+        it["first_seen"] = prev.get("first_seen") or stamp
+        hist = list(prev.get("history", []))
+        if prev and (prev.get("period_raw") != it.get("period_raw") or prev.get("end") != it.get("end")):
+            hist.append({"at": stamp, "period_raw": prev.get("period_raw"), "end": prev.get("end")})
+        it["history"] = hist[-10:]
+        store[key] = {**prev, **it}
     write_json(os.path.join(bdir, "items.json"), store, compact=True)
     write_json(os.path.join(bdir, "state.json"), {**state, "lastRun": stamp,
                "lastSummary": report[:6], "failed": failed})

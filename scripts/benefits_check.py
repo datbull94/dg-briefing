@@ -35,8 +35,8 @@ def validate(draft, items, today):
     if not str(draft.get("headline", "")).strip():
         errs.append("headline 없음")
     cards = draft.get("cards") or []
-    if not 1 <= len(cards) <= 3:
-        errs.append(f"카드 수 {len(cards)} (1~3)")
+    if not 1 <= len(cards) <= 5:
+        errs.append(f"카드 수 {len(cards)} (1~5)")
     for i, c in enumerate(cards, 1):
         rec = items.get(c.get("key"))
         if not rec:

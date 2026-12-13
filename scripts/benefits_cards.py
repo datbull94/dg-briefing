@@ -64,11 +64,19 @@ def build_pages(draft, items, today):
         src = SOURCE_NAMES.get(rec.get("source"), "")
         agency = rec.get("agency") or ""
         pages.append(page(body, f"출처: {e(src)}{' · ' + e(agency) if agency else ''} · {today.month}월 {today.day}일 확인", f"{i} / {n}"))
-    mc = cal.month_card(draft, items, today, page)
+    mc = cal.auto_card(draft, items, today, page)
     if mc:
         pages.append(mc)
+    ags = []
+    for c in cards:
+        a = items[c["key"]].get("agency")
+        if a and a not in ags:
+            ags.append(a)
+    srcs = sorted({SOURCE_NAMES.get(items[c["key"]].get("source"), "") for c in cards} - {""})
+    srcline = f"출처: {e(' · '.join(srcs))}<br>{e(' · '.join(ags))}<br>{today.month}월 {today.day}일 확인"
     pages.append(page("<div class=mid><h1>놓치기 전에<br>저장해 두세요</h1><p>신청 전에 반드시 공고 원문에서 대상과 기간을 다시 확인하세요.<br><br>"
-                      "내용은 확인 시점 기준이며 바뀔 수 있습니다.</p></div>", "요약은 AI가 작성했습니다", date, True))
+                      "내용은 확인 시점 기준이며 바뀔 수 있습니다.</p><p style='font-size:32px;color:#b6d4c4;margin-top:40px'>"
+                      + srcline + "</p></div>", "요약은 AI가 작성했습니다", date, True))
     return pages
 
 
