@@ -1,0 +1,49 @@
+name: 혜택 카드
+
+# 혜택 초안(data 브랜치 benefits/drafts/<이름>.json)으로 카드를 만들어 관리자 본인 텔레그램으로만 보낸다.
+# 참여자 목록(TELEGRAM_CHAT_IDS)은 넘기지 않는다.
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: "초안 이름 (예: 2026-12-16)"
+        required: true
+  push:
+    # 개발 중 시험용: tests/benefits/ 의 초안과 수집본으로 카드를 만든다. 합치기 전에 제거한다.
+    branches: [benefits]
+    paths: ["tests/benefits/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  cards:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        if: github.event_name == 'workflow_dispatch'
+        with:
+          ref: data
+          path: data
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 글꼴과 브라우저 설치
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk
+          pip install -q playwright==1.56.0 requests
+          playwright install --with-deps chromium
+      - name: 카드 생성과 발송
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_ADMIN_ID: ${{ secrets.TELEGRAM_ADMIN_ID }}
+          NAME: ${{ inputs.name }}
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            python scripts/benefits_cards.py --draft tests/benefits/draft.json --items tests/benefits/items.json
+          else
+            python scripts/benefits_cards.py --draft "data/benefits/drafts/$NAME.json" --items data/benefits/items.json
+          fi

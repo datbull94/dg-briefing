@@ -20,6 +20,7 @@ import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta
 
 sys.path.insert(0, os.path.dirname(__file__))
+from benefits_select import select, to_lines  # noqa: E402
 from common import KST, UA, notify_admin, now_kst, read_json, write_json  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -143,6 +144,7 @@ def collect_gov24(key, since, report):
                     "content": r.get("지원내용", ""), "how": r.get("신청방법", ""),
                     "period_raw": r.get("신청기한", ""), "start": start, "end": end, "type": typ,
                     "period_type_api": r.get("신청기한유형", ""), "field": r.get("서비스분야", ""),
+                    "views": r.get("조회수", ""),
                     "phone": r.get("전화문의", ""), "receiver": r.get("접수기관", ""),
                     "url": r.get("상세조회URL", ""), "agency": agency, "dept": r.get("부서명", ""),
                     "region": reg, "modified": r.get("수정일시", ""), "registered": r.get("등록일시", "")})
@@ -289,7 +291,12 @@ def main():
     for f in failed:
         print("실패:", f)
 
+    today = now_kst().date()
     if args.dry_run:
+        preview = {f"{it['source']}:{it['id']}": it for it in new}
+        cands = select(preview, today, min_days=CFG["min_days_left"])
+        print("후보: " + ", ".join(f"{k} {len(cands[k])}건" for k in ("deadline", "upcoming", "popular")))
+        print("CAND_JSON " + json.dumps(cands, ensure_ascii=False, separators=(",", ":")))
         print("--dry-run: 저장하지 않음")
         return 0 if ok else 1
     stamp = now_kst().isoformat()
@@ -300,7 +307,12 @@ def main():
     write_json(os.path.join(bdir, "items.json"), store, compact=True)
     write_json(os.path.join(bdir, "state.json"), {**state, "lastRun": stamp,
                "lastSummary": report[:6], "failed": failed})
-    print(f"저장: 이번에 {len(new)}건, 누적 {len(store)}건")
+    seen = set(read_json(os.path.join(bdir, "seen.json"), []))
+    cands = select(store, today, seen, CFG["min_days_left"])
+    write_json(os.path.join(bdir, "candidates.json"), cands)
+    with open(os.path.join(bdir, "candidates.txt"), "w", encoding="utf-8") as fp:
+        fp.write(to_lines(cands))
+    print(f"저장: 이번에 {len(new)}건, 누적 {len(store)}건, 후보 " + ", ".join(f"{k} {len(cands[k])}" for k in ("deadline", "upcoming", "popular")))
     if not ok:
         notify_admin("혜택 수집 실패: 모든 출처가 실패했습니다.\n" + "\n".join(failed)[:800])
         return 1
