@@ -37,7 +37,9 @@ def fetch(base, params=None, timeout=30, headers=None):
             return r.read(30_000_000)
     except urllib.error.HTTPError as e:
         raise FetchError(f"HTTP {e.code}") from None
-    except Exception as e:  # 시간 초과, 연결 실패 등
+    except urllib.error.URLError as e:  # 시간 초과, 연결 실패 등 (이유 종류만 적는다)
+        raise FetchError(f"URLError({type(e.reason).__name__})") from None
+    except Exception as e:
         raise FetchError(type(e).__name__) from None
 
 
@@ -78,6 +80,8 @@ def parse_period(text):
             return start.isoformat(), end.isoformat(), "기간"
         except ValueError:
             pass
+    if re.search(r"사업\s*종료|신청\s*종료|접수\s*마감|마감되었|마감됨", t):
+        return None, None, "마감"
     ds = _dates(t)
     if "소진" in t:
         return (ds[0].isoformat() if len(ds) > 1 else None, ds[-1].isoformat() if ds else None, "예산소진")
@@ -138,6 +142,8 @@ def collect_gov24(key, since, report):
                     "summary": r.get("서비스목적요약", ""), "target": r.get("지원대상", ""),
                     "content": r.get("지원내용", ""), "how": r.get("신청방법", ""),
                     "period_raw": r.get("신청기한", ""), "start": start, "end": end, "type": typ,
+                    "period_type_api": r.get("신청기한유형", ""), "field": r.get("서비스분야", ""),
+                    "phone": r.get("전화문의", ""), "receiver": r.get("접수기관", ""),
                     "url": r.get("상세조회URL", ""), "agency": agency, "dept": r.get("부서명", ""),
                     "region": reg, "modified": r.get("수정일시", ""), "registered": r.get("등록일시", "")})
     report.append(f"gov24: 전체 {total}건 중 {len(items)}건 받음, 대구·경북 {len(out)}건 "
@@ -145,8 +151,17 @@ def collect_gov24(key, since, report):
     if items:
         report.append("gov24 필드: " + ", ".join(items[0].keys()))
     report.append("gov24 신청기한 유형: " + str(dict(collections.Counter(o["type"] for o in out))))
-    samples = list(dict.fromkeys(o["period_raw"] for o in out if o["period_raw"]))[:25]
-    report.append("gov24 신청기한 원문 예: " + " | ".join(s[:60] for s in samples))
+    report.append("gov24 신청기한유형(API 값): " + str(dict(collections.Counter(o["period_type_api"] for o in out))))
+    report.append("gov24 API유형×해석유형: " + str(dict(collections.Counter((o["period_type_api"], o["type"]) for o in out))))
+    today = now_kst().date().isoformat()
+    limit = (now_kst().date() + timedelta(days=CFG["min_days_left"])).isoformat()
+    openp = [o for o in out if o["type"] == "기간" and o["end"] and o["end"] >= limit]
+    report.append(f"gov24 기간형 {sum(1 for o in out if o['type'] == '기간')}건 중 종료일이 {limit} 이후인 것 {len(openp)}건, 이미 지난 것 "
+                  f"{sum(1 for o in out if o['type'] == '기간' and o['end'] and o['end'] < today)}건")
+    for o in sorted(openp, key=lambda x: x["end"])[:12]:
+        report.append(f"  - [{o['region']}] {o['title'][:40]} | {o['period_raw'][:40]} | {o['agency'][:20]}")
+    unk = collections.Counter(o["period_raw"].strip()[:30] for o in out if o["type"] == "불명")
+    report.append("gov24 불명 상위: " + " | ".join(f"{k}×{n}" for k, n in unk.most_common(15)))
     return out
 
 
