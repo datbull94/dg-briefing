@@ -1,0 +1,36 @@
+name: benefits-access-test
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 대구시 공지사항 RSS
+        run: |
+          curl -sS -o /dev/null -m 30 -w "daegu-rss: %{http_code} %{time_total}s\n" \
+            "https://www.daegu.go.kr/icms/rss/feed.do?id=BBS_00029" || echo "daegu-rss: 연결 실패"
+
+      - name: 보조금24
+        env:
+          KEY: ${{ secrets.DATA_GO_KR_KEY }}
+        run: |
+          curl -sS -G -m 30 -o gov24.json -w "gov24: %{http_code} %{time_total}s\n" \
+            "https://api.odcloud.kr/api/gov24/v3/serviceList" \
+            --data-urlencode "page=1" --data-urlencode "perPage=1" \
+            --data-urlencode "serviceKey=${KEY}" || echo "gov24: 연결 실패"
+          head -c 600 gov24.json || true
+
+      - name: 복지로 지자체복지서비스
+        env:
+          KEY: ${{ secrets.DATA_GO_KR_KEY }}
+        run: |
+          curl -sS -G -m 30 -o bokjiro.xml -w "bokjiro: %{http_code} %{time_total}s\n" \
+            "https://apis.data.go.kr/B554287/LocalGovernmentWelfareInformations/LcgvWelfarelist" \
+            --data-urlencode "pageNo=1" --data-urlencode "numOfRows=1" \
+            --data-urlencode "ctpvNm=대구광역시" \
+            --data-urlencode "serviceKey=${KEY}" || echo "bokjiro: 연결 실패"
+          head -c 600 bokjiro.xml || true
