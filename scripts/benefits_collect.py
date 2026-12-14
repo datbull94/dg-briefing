@@ -197,12 +197,14 @@ def collect_youthcenter(key, report):
         for r in rows:
             zips = [z.strip() for z in str(r.get("zipCd", "")).split(",") if z.strip()]
             regs = {("대구" if z.startswith("27") else "경북") for z in zips if z.startswith(("27", "47"))}
-            if not regs:  # 서버 조건이 듣지 않았다는 보고가 있어 응답의 지역코드로 다시 거른다
+            # 지역코드가 대구·경북만으로 이뤄진 정책만 쓴다. 다른 지역 코드가 섞인 것은 전국·타 지역 정책이다.
+            if not regs or any(not z.startswith(("27", "47")) for z in zips):
                 continue
             start, end, typ = parse_period(r.get("aplyYmd", ""))
             code = str(r.get("aplyPrdSeCd", ""))
             out.append({"source": "youthcenter", "id": str(r.get("plcyNo", "")), "title": r.get("plcyNm", ""),
-                        "summary": "", "target": f"{r.get('sprtTrgtMinAge', '')}~{r.get('sprtTrgtMaxAge', '')}세",
+                        "summary": "", "target": (f"{r.get('sprtTrgtMinAge', '')}~{r.get('sprtTrgtMaxAge', '')}세"
+                                   if str(r.get('sprtTrgtMaxAge', '0')) not in ("", "0") else "나이 제한 없음"),
                         "content": r.get("plcySprtCn", ""), "how": r.get("aplyUrlAddr", ""),
                         "period_raw": r.get("aplyYmd", ""), "start": start, "end": end, "type": typ,
                         "period_code": code, "url": r.get("aplyUrlAddr") or r.get("refUrlAddr1", ""),
