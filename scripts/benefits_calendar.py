@@ -13,7 +13,8 @@ CAL_CSS = """
 .cal .d{height:104px;border-top:2px solid #cfe0d6;font-size:34px;font-weight:700;text-align:center;padding-top:10px;position:relative;color:#35574a}
 .cal .d.in{background:#cfe6da}
 .cal .d.end{background:#1f6b4f;color:#fff;border-radius:14px;border-top-color:transparent}
-.cal .d.end i{display:block;font-style:normal;font-size:30px;color:#f2c14e;line-height:1}
+.cal .d.end i{display:block;font-style:normal;font-size:30px;color:#f2c14e;line-height:1;letter-spacing:-2px;white-space:nowrap}
+.cal .d.end i.n3,.cal .d.end i.n4{font-size:30px}.cal .d.end i.n5{font-size:25px}
 .cal .d.today{outline:4px solid #f2c14e;outline-offset:-4px;border-radius:14px}
 .leg{margin-top:26px}
 .leg div{display:flex;gap:18px;align-items:baseline;padding:16px 0;border-top:2px solid #b9cfc3;font-size:34px;font-weight:700;line-height:1.35}
@@ -58,7 +59,10 @@ def month_card(draft, items, today, page, month=None):
             ents.append((c, rec, s, en))
     if not ents:
         return None
-    ends = {en: i for i, (_, _, _, en) in enumerate(ents, 1) if first <= en <= last}
+    ends = {}
+    for i, (_, _, _, en) in enumerate(ents, 1):
+        if first <= en <= last:
+            ends.setdefault(en, []).append(i)  # 같은 날 끝나는 항목은 번호를 모두 모은다
     cal = calendar.Calendar(firstweekday=6)
     cells = "".join(f"<div class='w{' su' if i == 0 else ''}'>{w}</div>" for i, w in enumerate("일월화수목금토"))
     for day in cal.itermonthdates(y, m):
@@ -71,7 +75,8 @@ def month_card(draft, items, today, page, month=None):
         inner = str(day.day)
         if day in ends:
             cls += " end"
-            inner = f"{day.day}<i>{NUMS[ends[day] - 1]}</i>"
+            nums = "".join(NUMS[n - 1] for n in ends[day])
+            inner = f"{day.day}<i class='n{min(len(ends[day]), 5)}'>{nums}</i>"
         if day == today:
             cls += " today"
         cells += f"<div class='{cls}'>{inner}</div>"
