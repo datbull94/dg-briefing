@@ -5,9 +5,24 @@
 import argparse
 import os
 import sys
+from datetime import timedelta
 
 sys.path.insert(0, os.path.dirname(__file__))
 from common import notify_admin, now_kst, read_json  # noqa: E402
+
+
+SCHEDULED = {"am": (8, 13), "pm": (18, 13)}  # 감시가 원래 돌아야 하는 시각(KST)
+
+
+def slot_name(now):
+    """감시할 회차 이름. WATCH_SLOT(예약 실행의 원래 회차)이 있으면 지연 실행에도 그 회차를 본다.
+    없으면(수동 실행) 지금 시각으로 판단한다."""
+    slot = os.environ.get("WATCH_SLOT", "").strip()
+    if slot not in SCHEDULED:
+        return f"{now:%Y-%m-%d}-{'am' if now.hour < 12 else 'pm'}"
+    h, m = SCHEDULED[slot]
+    day = now.date() if (now.hour, now.minute) >= (h, m) else now.date() - timedelta(days=1)
+    return f"{day:%Y-%m-%d}-{slot}"
 
 
 def main():
@@ -17,7 +32,7 @@ def main():
     d = args.data_dir
 
     now = now_kst()
-    name = f"{now:%Y-%m-%d}-{'am' if now.hour < 12 else 'pm'}"
+    name = slot_name(now)
     if os.path.exists(os.path.join(d, "briefings", f"{name}.json")):
         print(f"{name} 정상 발행됨")
         return 0

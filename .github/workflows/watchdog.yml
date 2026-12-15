@@ -24,4 +24,6 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_IDS: ${{ secrets.TELEGRAM_CHAT_IDS }}
           TELEGRAM_ADMIN_ID: ${{ secrets.TELEGRAM_ADMIN_ID }}
+          # 예약 실행이 늦어져도 원래 회차를 보게 한다(수동 실행이면 비워 둠)
+          WATCH_SLOT: ${{ github.event.schedule == '13 23 * * *' && 'am' || (github.event.schedule == '13 9 * * *' && 'pm' || '') }}
         run: python scripts/watchdog.py --data-dir data
