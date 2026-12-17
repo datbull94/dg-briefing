@@ -1,5 +1,5 @@
 {
-  "today": "2026-12-16",
+  "today": "2026-12-17",
   "deadline": [
     {
       "source": "gov24",
@@ -16,9 +16,9 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116731&bnefType=all&svcId=508000000691",
       "agency": "경상북도 구미시",
       "region": "경북",
-      "views": 750,
+      "views": 753,
       "pool": "deadline",
-      "days_left": 15
+      "days_left": 14
     },
     {
       "source": "gov24",
@@ -35,9 +35,9 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2172918&bnefType=all&svcId=524000000193",
       "agency": "경상북도 봉화군",
       "region": "경북",
-      "views": 270,
+      "views": 277,
       "pool": "deadline",
-      "days_left": 15
+      "days_left": 14
     },
     {
       "source": "gov24",
@@ -54,9 +54,9 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004414&bnefType=all&svcId=627000000140",
       "agency": "대구광역시",
       "region": "대구",
-      "views": 1515,
+      "views": 1520,
       "pool": "deadline",
-      "days_left": 15
+      "days_left": 14
     },
     {
       "source": "youthcenter",
@@ -75,7 +75,7 @@
       "region": "대구",
       "views": "",
       "pool": "deadline",
-      "days_left": 15
+      "days_left": 14
     },
     {
       "source": "youthcenter",
@@ -94,7 +94,7 @@
       "region": "대구",
       "views": "",
       "pool": "deadline",
-      "days_left": 15
+      "days_left": 14
     },
     {
       "source": "youthcenter",
@@ -113,7 +113,7 @@
       "region": "경북",
       "views": "",
       "pool": "deadline",
-      "days_left": 15
+      "days_left": 14
     },
     {
       "source": "youthcenter",
@@ -132,7 +132,7 @@
       "region": "경북",
       "views": "",
       "pool": "deadline",
-      "days_left": 15
+      "days_left": 14
     },
     {
       "source": "youthcenter",
@@ -151,7 +151,7 @@
       "region": "경북",
       "views": "",
       "pool": "deadline",
-      "days_left": 15
+      "days_left": 14
     },
     {
       "source": "youthcenter",
@@ -170,7 +170,7 @@
       "region": "경북",
       "views": "",
       "pool": "deadline",
-      "days_left": 15
+      "days_left": 14
     },
     {
       "source": "youthcenter",
@@ -189,7 +189,7 @@
       "region": "경북",
       "views": "",
       "pool": "deadline",
-      "days_left": 15
+      "days_left": 14
     },
     {
       "source": "youthcenter",
@@ -208,7 +208,7 @@
       "region": "경북",
       "views": "",
       "pool": "deadline",
-      "days_left": 15
+      "days_left": 14
     }
   ],
   "upcoming": [
@@ -227,7 +227,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002398&bnefType=all&svcId=348000000355",
       "agency": "대구광역시 달성군",
       "region": "대구",
-      "views": 965,
+      "views": 968,
       "pool": "upcoming",
       "start_month": 1,
       "needs_check": true
@@ -247,7 +247,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005871&bnefType=all&svcId=348000000373",
       "agency": "대구광역시 달성군",
       "region": "대구",
-      "views": 1125,
+      "views": 1128,
       "pool": "upcoming",
       "start_month": 1,
       "needs_check": true
@@ -267,7 +267,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809708&bnefType=all&svcId=348000000382",
       "agency": "대구광역시 달성군",
       "region": "대구",
-      "views": 1370,
+      "views": 1372,
       "pool": "upcoming",
       "start_month": 1,
       "needs_check": true
@@ -287,7 +287,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004053&bnefType=all&svcId=502000000215",
       "agency": "경상북도 포항시",
       "region": "경북",
-      "views": 894,
+      "views": 896,
       "pool": "upcoming",
       "start_month": 1,
       "needs_check": true
@@ -307,7 +307,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005490&bnefType=all&svcId=502000000219",
       "agency": "경상북도 포항시",
       "region": "경북",
-      "views": 913,
+      "views": 914,
       "pool": "upcoming",
       "start_month": 1,
       "needs_check": true
@@ -327,7 +327,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006395&bnefType=all&svcId=502000000225",
       "agency": "경상북도 포항시",
       "region": "경북",
-      "views": 819,
+      "views": 822,
       "pool": "upcoming",
       "start_month": 1,
       "needs_check": true
@@ -387,7 +387,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000587&bnefType=all&svcId=506000000103",
       "agency": "경상북도 김천시",
       "region": "경북",
-      "views": 800,
+      "views": 803,
       "pool": "upcoming",
       "start_month": 1,
       "needs_check": true
@@ -407,7 +407,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000662&bnefType=all&svcId=506000000104",
       "agency": "경상북도 김천시",
       "region": "경북",
-      "views": 844,
+      "views": 848,
       "pool": "upcoming",
       "start_month": 1,
       "needs_check": true
@@ -429,7 +429,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2113305&bnefType=all&svcId=627000000717",
       "agency": "대구광역시",
       "region": "대구",
-      "views": 25300,
+      "views": 25349,
       "pool": "popular",
       "note": ""
     },
@@ -448,7 +448,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2144118&bnefType=all&svcId=647000000186",
       "agency": "경상북도",
       "region": "경북",
-      "views": 14281,
+      "views": 14298,
       "pool": "popular",
       "note": ""
     },
@@ -467,7 +467,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006044&bnefType=all&svcId=647000000156",
       "agency": "경상북도",
       "region": "경북",
-      "views": 13214,
+      "views": 13231,
       "pool": "popular",
       "note": ""
     },
@@ -486,7 +486,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2113217&bnefType=all&svcId=647000000171",
       "agency": "경상북도",
       "region": "경북",
-      "views": 12450,
+      "views": 12459,
       "pool": "popular",
       "note": ""
     },
@@ -505,7 +505,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=803691&bnefType=all&svcId=515000000139",
       "agency": "경상북도 의성군",
       "region": "경북",
-      "views": 10803,
+      "views": 10815,
       "pool": "popular",
       "note": ""
     },
@@ -524,7 +524,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2113724&bnefType=all&svcId=647000000172",
       "agency": "경상북도",
       "region": "경북",
-      "views": 9881,
+      "views": 9887,
       "pool": "popular",
       "note": ""
     },
@@ -543,7 +543,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128704&bnefType=all&svcId=627000000737",
       "agency": "대구광역시",
       "region": "대구",
-      "views": 8975,
+      "views": 8984,
       "pool": "popular",
       "note": ""
     },
@@ -562,7 +562,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105851&bnefType=all&svcId=O00015000012",
       "agency": "경상북도문화관광공사",
       "region": "경북",
-      "views": 8718,
+      "views": 8723,
       "pool": "popular",
       "note": ""
     },
@@ -600,7 +600,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001992&bnefType=all&svcId=502000000212",
       "agency": "경상북도 포항시",
       "region": "경북",
-      "views": 7109,
+      "views": 7121,
       "pool": "popular",
       "note": ""
     },
@@ -619,7 +619,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809916&bnefType=all&svcId=348000000400",
       "agency": "대구광역시 달성군",
       "region": "대구",
-      "views": 6943,
+      "views": 6967,
       "pool": "popular",
       "note": ""
     },
@@ -638,7 +638,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000260&bnefType=all&svcId=O00065800001",
       "agency": "경상북도문화관광공사",
       "region": "경북",
-      "views": 6675,
+      "views": 6681,
       "pool": "popular",
       "note": ""
     },
@@ -657,7 +657,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2127102&bnefType=all&svcId=508000000694",
       "agency": "경상북도 구미시",
       "region": "경북",
-      "views": 6362,
+      "views": 6370,
       "pool": "popular",
       "note": ""
     },
@@ -676,7 +676,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000708&bnefType=all&svcId=647000000105",
       "agency": "경상북도",
       "region": "경북",
-      "views": 5913,
+      "views": 5920,
       "pool": "popular",
       "note": ""
     },
@@ -695,7 +695,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001299&bnefType=all&svcId=505000000103",
       "agency": "경상북도 경주시",
       "region": "경북",
-      "views": 5759,
+      "views": 5766,
       "pool": "popular",
       "note": ""
     }
