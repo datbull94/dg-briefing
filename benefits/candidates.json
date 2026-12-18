@@ -1,5 +1,5 @@
 {
-  "today": "2026-12-18",
+  "today": "2026-12-19",
   "deadline": [
     {
       "source": "gov24",
@@ -16,47 +16,9 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116731&bnefType=all&svcId=508000000691",
       "agency": "경상북도 구미시",
       "region": "경북",
-      "views": 755,
+      "views": 756,
       "pool": "deadline",
-      "days_left": 13
-    },
-    {
-      "source": "gov24",
-      "id": "524000000193",
-      "title": "작지만 특별한 결혼식 지원",
-      "summary": "경북 내 공공예식장 등을 활용하여 작은결혼식을  한 경우 300만원 예식비용 지원",
-      "target": "○ 지원대상: 결혼식일 기준 만 19세~39세인 신혼부부 중 1인 이상이 주민등록상 도내 6개월 이상 연속하여 거주, 정산서류 제출일까지 주소를 유지\r\n                      (신청자는 경북에 주소를 두어야 함)하고, 2026년도 기간 중에 해당 시군에서 혼인신고를 완료한 부부\r\n                      \r\n      * 작은결혼식 기준: 하객 수 100명 이하(양가 합산), 도내 공공예식장 등을 활용한 결혼식",
-      "content": "작은결혼식을 실시한 부부에게 결혼식 비용 지원(최대 300만원)",
-      "how": "방문신청",
-      "period_raw": "2026.02.01~2026.12.31",
-      "start": "2026-02-01",
-      "end": "2026-12-31",
-      "type": "기간",
-      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2172918&bnefType=all&svcId=524000000193",
-      "agency": "경상북도 봉화군",
-      "region": "경북",
-      "views": 280,
-      "pool": "deadline",
-      "days_left": 13
-    },
-    {
-      "source": "gov24",
-      "id": "627000000140",
-      "title": "농기계구입비지원",
-      "summary": "농업인이 필요한 농기계의 구입비 지원",
-      "target": "○ 농업인 본인 직접 신청 원칙, 고령 농업인은 이통장을 통해서 신청 후 읍면동 행정복지센터에서 확인 방문",
-      "content": "트랙터, 경운기 등 농기계 구입가격의 일부 지원을 통한 농업생산성 향상과 농가부담 경감 도모",
-      "how": "방문신청",
-      "period_raw": "2026-02-01~2026-12-31",
-      "start": "2026-02-01",
-      "end": "2026-12-31",
-      "type": "기간",
-      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004414&bnefType=all&svcId=627000000140",
-      "agency": "대구광역시",
-      "region": "대구",
-      "views": 1522,
-      "pool": "deadline",
-      "days_left": 13
+      "days_left": 12
     },
     {
       "source": "youthcenter",
@@ -75,7 +37,7 @@
       "region": "대구",
       "views": "",
       "pool": "deadline",
-      "days_left": 13
+      "days_left": 12
     },
     {
       "source": "youthcenter",
@@ -94,7 +56,7 @@
       "region": "대구",
       "views": "",
       "pool": "deadline",
-      "days_left": 13
+      "days_left": 12
     },
     {
       "source": "youthcenter",
@@ -113,7 +75,7 @@
       "region": "경북",
       "views": "",
       "pool": "deadline",
-      "days_left": 13
+      "days_left": 12
     },
     {
       "source": "youthcenter",
@@ -132,26 +94,7 @@
       "region": "경북",
       "views": "",
       "pool": "deadline",
-      "days_left": 13
-    },
-    {
-      "source": "youthcenter",
-      "id": "20261007005400213929",
-      "title": "청년 해외인턴 지원사업",
-      "summary": "",
-      "target": "19~30세",
-      "content": "참가자의 원활한 해외인턴 활동을 지원하기 위해 비자 발급비, 출국 항공료, 실손 보험료 등 출국에 필요한 비용을 지원하고, 사업 설명회와 사전 교육, 오리엔테이션, 수료생 간담회 등을 운영하여 참가자의 사업 이해도를 높이고 현지 적응 및 인턴 활동을 지원",
-      "how": "",
-      "period_raw": "20260301 ~ 20261231",
-      "start": "2026-03-01",
-      "end": "2026-12-31",
-      "type": "기간",
-      "url": "https://www.gepa.kr/",
-      "agency": "",
-      "region": "경북",
-      "views": "",
-      "pool": "deadline",
-      "days_left": 13
+      "days_left": 12
     },
     {
       "source": "youthcenter",
@@ -170,7 +113,7 @@
       "region": "경북",
       "views": "",
       "pool": "deadline",
-      "days_left": 13
+      "days_left": 12
     },
     {
       "source": "youthcenter",
@@ -189,7 +132,7 @@
       "region": "경북",
       "views": "",
       "pool": "deadline",
-      "days_left": 13
+      "days_left": 12
     },
     {
       "source": "youthcenter",
@@ -208,7 +151,7 @@
       "region": "경북",
       "views": "",
       "pool": "deadline",
-      "days_left": 13
+      "days_left": 12
     }
   ],
   "upcoming": [
@@ -227,7 +170,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002398&bnefType=all&svcId=348000000355",
       "agency": "대구광역시 달성군",
       "region": "대구",
-      "views": 970,
+      "views": 971,
       "pool": "upcoming",
       "start_month": 1,
       "needs_check": true
@@ -247,7 +190,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005871&bnefType=all&svcId=348000000373",
       "agency": "대구광역시 달성군",
       "region": "대구",
-      "views": 1131,
+      "views": 1133,
       "pool": "upcoming",
       "start_month": 1,
       "needs_check": true
@@ -267,7 +210,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809708&bnefType=all&svcId=348000000382",
       "agency": "대구광역시 달성군",
       "region": "대구",
-      "views": 1375,
+      "views": 1376,
       "pool": "upcoming",
       "start_month": 1,
       "needs_check": true
@@ -287,7 +230,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004053&bnefType=all&svcId=502000000215",
       "agency": "경상북도 포항시",
       "region": "경북",
-      "views": 898,
+      "views": 900,
       "pool": "upcoming",
       "start_month": 1,
       "needs_check": true
@@ -307,7 +250,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005490&bnefType=all&svcId=502000000219",
       "agency": "경상북도 포항시",
       "region": "경북",
-      "views": 917,
+      "views": 918,
       "pool": "upcoming",
       "start_month": 1,
       "needs_check": true
@@ -327,7 +270,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006395&bnefType=all&svcId=502000000225",
       "agency": "경상북도 포항시",
       "region": "경북",
-      "views": 825,
+      "views": 826,
       "pool": "upcoming",
       "start_month": 1,
       "needs_check": true
@@ -416,25 +359,6 @@
   "popular": [
     {
       "source": "gov24",
-      "id": "627000000717",
-      "title": "대구형 난임부부 시술비 지원",
-      "summary": "대구시에 6개월 이상 거주한 난임부부에게 체외 및 인공수정 시술비, 지원횟수 등 확대 지원",
-      "target": "○  대        상 \r\n  - 난임 시술을 요하는 의사의 '난임진단서' 제출자\r\n  - 법적 혼인상태에 있거나 신청일 기준 1년 이상 사실상 혼인관계를 유지하였다고 관할 보건소로부터 확인된 난임부부(매 회차시) \r\n  - (건강보험 적용 횟수 초과 대상) '난임시술 가능성'에 대한 난임시술 지정의료기관의 의사 소견서 제출자(최초 1회)\r\n\r\n○  신청기준 : 신청일 기준 난임 여성이 등본 상 대구시에 주소를 두고 \"6개월 이상\" 거주(2024. 1. 1. 신청건 부터)\r\n                        * 6개월 미",
-      "content": "< 대구형 난임부부 시술비 지원(건강보험 급여 적용 횟수 내)>\r\n\r\n○  대       상 : 신청일 기준 난임 여성이 등본 상 대구시에 주소를 두고 \"6개월 이상\" 거주(2024. 1. 1. 이후 신청 건 부터) \r\n                        * 6개월 미만 거주자인 경우 '난임부부 시술비 지원'으로 신청하시기 바랍니다.\r\n○  범       위\r\n  - (급    여) 일부,전액 본인부담금 항목의 100%\r\n  - (비급여) 배아동결비(최대 30만원), 착상유도제 및 유산방지제(각 최대 30만원), 냉동난자 해동비(최대 30만원)\r\n○  지원횟수 : 체외수정(신선배아+동결배아) 16회,  인공수정 5회\r\n○  지원금액\r\n  - (체외수정 신선배아) 회당 최대 170만원(단,  45세 이상 최대 110만원)\r\n  - (체외수정 동결배아) 회당 최대   90만원(단,  45세 이상 최대 50만원)\r\n  - (인공수정)                  회당 최대   3",
-      "how": "정부24온라인신청||방문신청",
-      "period_raw": "상시신청",
-      "start": "",
-      "end": "",
-      "type": "상시",
-      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2113305&bnefType=all&svcId=627000000717",
-      "agency": "대구광역시",
-      "region": "대구",
-      "views": 25387,
-      "pool": "popular",
-      "note": ""
-    },
-    {
-      "source": "gov24",
       "id": "647000000186",
       "title": "경상북도 35세 이상 산모 의료비 지원",
       "summary": "○ 경상북도  주소를 둔 35세 이상 산모의 임신 기간 중 외래 진료 및 검사비 지원",
@@ -448,7 +372,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2144118&bnefType=all&svcId=647000000186",
       "agency": "경상북도",
       "region": "경북",
-      "views": 14320,
+      "views": 14335,
       "pool": "popular",
       "note": ""
     },
@@ -467,7 +391,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006044&bnefType=all&svcId=647000000156",
       "agency": "경상북도",
       "region": "경북",
-      "views": 13243,
+      "views": 13249,
       "pool": "popular",
       "note": ""
     },
@@ -486,7 +410,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2113217&bnefType=all&svcId=647000000171",
       "agency": "경상북도",
       "region": "경북",
-      "views": 12470,
+      "views": 12478,
       "pool": "popular",
       "note": ""
     },
@@ -505,7 +429,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=803691&bnefType=all&svcId=515000000139",
       "agency": "경상북도 의성군",
       "region": "경북",
-      "views": 10819,
+      "views": 10824,
       "pool": "popular",
       "note": ""
     },
@@ -524,7 +448,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2113724&bnefType=all&svcId=647000000172",
       "agency": "경상북도",
       "region": "경북",
-      "views": 9897,
+      "views": 9906,
       "pool": "popular",
       "note": ""
     },
@@ -543,7 +467,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128704&bnefType=all&svcId=627000000737",
       "agency": "대구광역시",
       "region": "대구",
-      "views": 8999,
+      "views": 9005,
       "pool": "popular",
       "note": ""
     },
@@ -562,7 +486,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105851&bnefType=all&svcId=O00015000012",
       "agency": "경상북도문화관광공사",
       "region": "경북",
-      "views": 8725,
+      "views": 8729,
       "pool": "popular",
       "note": ""
     },
@@ -600,7 +524,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001992&bnefType=all&svcId=502000000212",
       "agency": "경상북도 포항시",
       "region": "경북",
-      "views": 7126,
+      "views": 7133,
       "pool": "popular",
       "note": ""
     },
@@ -619,7 +543,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809916&bnefType=all&svcId=348000000400",
       "agency": "대구광역시 달성군",
       "region": "대구",
-      "views": 6993,
+      "views": 7015,
       "pool": "popular",
       "note": ""
     },
@@ -638,7 +562,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000260&bnefType=all&svcId=O00065800001",
       "agency": "경상북도문화관광공사",
       "region": "경북",
-      "views": 6683,
+      "views": 6687,
       "pool": "popular",
       "note": ""
     },
@@ -657,7 +581,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2127102&bnefType=all&svcId=508000000694",
       "agency": "경상북도 구미시",
       "region": "경북",
-      "views": 6389,
+      "views": 6392,
       "pool": "popular",
       "note": ""
     },
@@ -676,7 +600,7 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000708&bnefType=all&svcId=647000000105",
       "agency": "경상북도",
       "region": "경북",
-      "views": 5925,
+      "views": 5927,
       "pool": "popular",
       "note": ""
     },
@@ -695,7 +619,26 @@
       "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001299&bnefType=all&svcId=505000000103",
       "agency": "경상북도 경주시",
       "region": "경북",
-      "views": 5772,
+      "views": 5773,
+      "pool": "popular",
+      "note": ""
+    },
+    {
+      "source": "gov24",
+      "id": "502000000209",
+      "title": "출산장려금 지원",
+      "summary": "출생 영아를 위해 출산장려금 및 다자녀가정 특별양육지원금 지원",
+      "target": "○ 지원대상 : 2022년 1월 1일 이후 출생아동(입양아동 및 전입아동 포함)\r\n\r\n○ 신청자격 : 출생아동 출생일/전입일 당시 포항시 주민등록이 되어 있는 보호자\r\n\r\n○ 신청기간 : 출생신고일 /전입신고일로 부터 90일 이내",
+      "content": "○ 출산장려금 지원\r\n - 첫째아 100만원(일시금 50만원, 첫돌 축하금 50만원)\r\n - 둘째아 290만원(월 10만원 x 24개월, 첫돌 축하금 50만원)\r\n - 셋째아 410만원(월 15만원 x 24개월, 첫돌 축하금 50만원)\r\n - 넷째아 1,130만원(월 30만원 x 36개월, 첫돌 축하금 50만원)\r\n 단,  전입아동은 전입일 기준 남은 기간에 대하여 출생순서에 따라 지급하며 일시금, 첫돌 축하금은 제외한다\r\n (* 타시도 전출시 지원중지)\r\n\r\n○ 다자녀가정 특별양육지원금\r\n - 4명 이상 자녀를 둔 가정 중 10세미만 자녀에 대해 예산 범위 내 연 1회 지원\r\n - 전년도 1월 1일 이후부터 지급신청일 현재 포항시에 주민등록 자녀 4명 이상 다자녀 가구",
+      "how": "방문신청",
+      "period_raw": "상시신청",
+      "start": "",
+      "end": "",
+      "type": "상시",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001972&bnefType=all&svcId=502000000209",
+      "agency": "경상북도 포항시",
+      "region": "경북",
+      "views": 5756,
       "pool": "popular",
       "note": ""
     }
