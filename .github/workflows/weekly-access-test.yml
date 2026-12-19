@@ -1,0 +1,39 @@
+name: 주간 콘텐츠 API 시험
+
+# 공공데이터포털 키(DATA_GO_KR_KEY)로 행사·청약 API가 열리는지 확인한다. 키는 로그에 찍지 않는다.
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: 시험
+        env:
+          KEY: ${{ secrets.DATA_GO_KR_KEY }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.parse, urllib.request, datetime
+          key = urllib.parse.unquote(os.environ["KEY"].strip())
+          today = (datetime.datetime.utcnow() + datetime.timedelta(hours=9)).strftime("%Y%m%d")
+          tests = {
+            "행사(KorService2)": ("https://apis.data.go.kr/B551011/KorService2/searchFestival2",
+                {"MobileOS": "ETC", "MobileApp": "dgbrief", "_type": "json", "numOfRows": 5, "pageNo": 1, "eventStartDate": today, "areaCode": 4}),
+            "행사(KorService1)": ("https://apis.data.go.kr/B551011/KorService1/searchFestival1",
+                {"MobileOS": "ETC", "MobileApp": "dgbrief", "_type": "json", "numOfRows": 5, "pageNo": 1, "eventStartDate": today, "areaCode": 4, "listYN": "Y", "arrange": "A"}),
+            "청약(APT 분양)": ("https://api.odcloud.kr/api/ApplyhomeInfoDetailSvc/v1/getAPTLttotPblancDetail",
+                {"page": 1, "perPage": 5, "cond[SUBSCRPT_AREA_CODE_NM::EQ]": "대구"}),
+          }
+          for name, (url, params) in tests.items():
+              q = urllib.parse.urlencode({**params, "serviceKey": key})
+              try:
+                  with urllib.request.urlopen(url + "?" + q, timeout=20) as r:
+                      body = r.read(4000).decode("utf-8", "replace")
+                      print(f"== {name}: HTTP {r.status}")
+              except urllib.error.HTTPError as e:
+                  body = e.read(800).decode("utf-8", "replace"); print(f"== {name}: HTTP {e.code}")
+              except Exception as e:
+                  print(f"== {name}: {type(e).__name__}"); continue
+              print(body[:1500].replace(key, "***"))
+          PY
