@@ -18,7 +18,8 @@ permissions:
 
 jobs:
   cards:
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    # 발행 뒤 저장 단계에서 시간 초과로 '취소'가 떠도 브리핑이 저장됐으면 카드를 만든다 (아래에서 파일 확인).
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' || github.event.workflow_run.conclusion == 'cancelled'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -43,9 +44,12 @@ jobs:
           else
             # 새로 추가된 초안만 대상. 이미 발행한 회차를 고친 경우에는 다시 보내지 않는다.
             f=$(git -C data diff --name-only --diff-filter=A "$HEAD_SHA~1" "$HEAD_SHA" -- 'drafts/*.json' | tail -1)
-            if [ -n "$f" ]; then
-              echo "name=$(basename "$f" .json)" >> "$GITHUB_OUTPUT"
+            n=$(basename "$f" .json)
+            if [ -n "$f" ] && [ -f "data/briefings/$n.json" ]; then
+              echo "name=$n" >> "$GITHUB_OUTPUT"
               echo "run=yes" >> "$GITHUB_OUTPUT"
+            else
+              echo "카드 만들 회차 없음 (초안 '$f', 브리핑 파일 없음 또는 새 초안 아님)"
             fi
           fi
       - name: 글꼴과 브라우저 설치
