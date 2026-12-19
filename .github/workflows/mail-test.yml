@@ -1,0 +1,29 @@
+name: 메일 시험
+
+# 가장 최근 브리핑을 [시험] 제목으로 EMAIL_TO 에 보낸다.
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: data
+          path: data
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 최근 브리핑 메일 발송
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: |
+          f=$(python3 -c "import json;print(json.load(open('data/briefings/index.json'))[0]['file'])")
+          echo "보낼 회차: $f"
+          python scripts/mailer.py --test "data/briefings/$f"

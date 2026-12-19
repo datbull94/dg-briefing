@@ -182,6 +182,9 @@ def main():
             text = telegram_text(briefing)
             for cid in chat_ids():
                 telegram_send(cid, text, parse_html=True)
+            from mailer import send as send_mail  # 메일 설정이 없으면 건너뜀
+            if send_mail(briefing, os.environ.get("SITE_URL", "").strip()) is False:
+                notify_admin(f"{name} 메일 발송 실패 (텔레그램은 정상 발송). Actions 로그를 확인하세요.")
     return 1 if failed else 0
 
 
