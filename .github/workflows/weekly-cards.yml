@@ -1,0 +1,49 @@
+name: 주간 콘텐츠 카드
+
+# 요일마다 다른 주간 콘텐츠 카드를 만들어 관리자 본인 텔레그램으로만 보낸다 (토큰 0).
+# 참여자 목록(TELEGRAM_CHAT_IDS)은 일부러 넘기지 않는다.
+on:
+  schedule:
+    - cron: "37 23 * * 0"   # 월 08:37 KST  곧 마감되는 혜택
+    - cron: "37 23 * * 1"   # 화 08:37 KST  청약 일정
+    - cron: "37 23 * * 2"   # 수 08:37 KST  교통 바뀌는 것
+    - cron: "37 23 * * 4"   # 금 08:37 KST  이번 주말 뭐 하지
+    - cron: "37 9 * * 0"    # 일 18:37 KST  이번 주 TOP5
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: "콘텐츠 종류"
+        required: true
+        type: choice
+        options: [top5, traffic, deadline, weekend, housing]
+
+permissions:
+  contents: read
+
+jobs:
+  weekly:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: data
+          path: data
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 글꼴과 브라우저 설치
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk
+          pip install -q playwright==1.56.0 requests
+          playwright install --with-deps chromium
+      - name: 카드 생성과 발송
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_ADMIN_ID: ${{ secrets.TELEGRAM_ADMIN_ID }}
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          KIND: ${{ inputs.kind || 'auto' }}
+        run: python scripts/weekly.py --kind "$KIND" --data-dir data
