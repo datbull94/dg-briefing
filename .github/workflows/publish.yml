@@ -22,7 +22,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
@@ -63,4 +63,4 @@ jobs:
           git add briefings
           git diff --cached --quiet && exit 0
           git commit -m "발행: ${{ steps.drafts.outputs.files }}"
-          for i in 1 2 3; do git pull --rebase -q origin data && git push origin HEAD:data && break; sleep 5; done
+          for i in 1 2 3 4 5; do git -c http.lowSpeedLimit=1000 -c http.lowSpeedTime=30 pull --rebase -q origin data && git -c http.lowSpeedLimit=1000 -c http.lowSpeedTime=30 push origin HEAD:data && break; sleep 15; done
