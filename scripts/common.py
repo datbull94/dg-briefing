@@ -75,7 +75,9 @@ def telegram_send(chat_id, text, parse_html=False):
                                  data=urllib.parse.urlencode(data).encode())
     try:
         with urllib.request.urlopen(req, timeout=20) as r:
-            print(f"텔레그램 발송 결과: {r.status}")
+            body = json.loads(r.read() or b"{}")
+            mid = (body.get("result") or {}).get("message_id")
+            print(f"텔레그램 발송 결과: {r.status} (받는 곳 {str(chat_id)[:5]}…, 메시지 번호 {mid})")
             return r.status == 200
     except urllib.error.HTTPError as e:
         print(f"텔레그램 발송 실패: {e.code} {e.read()[:300]!r}")
