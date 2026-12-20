@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-20-top5",
+  "kind": "top5",
+  "label": "이번 주 TOP5",
+  "title": "12월 14일(월) ~ 12월 20일(일) 대구·경북 이슈 TOP5",
+  "date": "2026-12-20",
+  "createdAt": "2026-12-20T12:00:32+09:00",
+  "items": [
+    {
+      "title": "경북도, 대학 인재 양성 국비 2941억 확보",
+      "links": [
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094199"
+        }
+      ]
+    },
+    {
+      "title": "대구에서 국회까지 360㎞ 도보행진 시작",
+      "links": [
+        {
+          "label": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026121914391358364"
+        }
+      ]
+    },
+    {
+      "title": "경북도, 모텔·여관 시설 개선에 250억 원 지원",
+      "links": [
+        {
+          "label": "경북신문",
+          "url": "https://www.kbsm.net/news/view.php?idx=545980"
+        }
+      ]
+    },
+    {
+      "title": "옛 대구교도소 부지 개발 착수…2033년 준공 목표",
+      "links": [
+        {
+          "label": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026121615502148639"
+        }
+      ]
+    },
+    {
+      "title": "경주 중수로해체연구소 17일 문 연다",
+      "links": [
+        {
+          "label": "경북신문",
+          "url": "https://www.kbsm.net/news/view.php?idx=546021"
+        }
+      ]
+    }
+  ]
+}
