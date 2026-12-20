@@ -48,5 +48,14 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add posts
           git diff --cached --quiet && exit 0
-          git commit -qm "게시물 원문 기록"
-          for i in 1 2 3 4 5; do git -c http.lowSpeedLimit=1000 -c http.lowSpeedTime=30 pull --rebase -q origin data && git -c http.lowSpeedLimit=1000 -c http.lowSpeedTime=30 push -q origin HEAD:data && break; sleep 15; done
+          # 이번에 새로 만든 기록만 챙겨 두고, 최신 data 위에 얹은 뒤 목록을 다시 만든다 (동시 저장 충돌 방지)
+          mkdir -p /tmp/mine
+          for f in $(git diff --cached --name-only -- posts | grep -v 'posts/index.json'); do cp "$f" /tmp/mine/; done
+          ls /tmp/mine/*.json >/dev/null 2>&1 || exit 0
+          for i in 1 2 3 4 5; do
+            git -c http.lowSpeedLimit=1000 -c http.lowSpeedTime=30 fetch -q origin data && git reset -q --hard origin/data
+            mkdir -p posts && cp /tmp/mine/*.json posts/
+            python3 ../scripts/posts.py --rebuild posts
+            git add posts && git commit -qm "게시물 원문 기록" && git -c http.lowSpeedLimit=1000 -c http.lowSpeedTime=30 push -q origin HEAD:data && break
+            sleep 15
+          done
