@@ -69,3 +69,34 @@ def art(kind, t):
                 + tower(46, 104, 98, 156, s) + tower(152, 54, 110, 206, a) + tower(270, 132, 86, 128, s)
                 + f'<rect x="20" y="256" width="360" height="10" rx="5" fill="{w}" opacity=".3"/>')
     return head + body + "</svg>"
+
+
+def icon(name, fg, bg, size=132):
+    """분야·교통 종류 아이콘. 둥근 배경 위 단순 도형 (직접 그림)."""
+    w = "#ffffff"
+    shapes = {
+        # 분야
+        "행정·정치": f'<rect x="34" y="52" width="60" height="8" rx="2" fill="{fg}"/><polygon points="30,52 64,32 98,52" fill="{fg}"/>'
+                    + "".join(f'<rect x="{x}" y="62" width="8" height="28" fill="{fg}"/>' for x in (40, 54, 68, 82)) + f'<rect x="32" y="92" width="64" height="8" rx="2" fill="{fg}"/>',
+        "경제·산업": f'<rect x="34" y="74" width="14" height="24" rx="3" fill="{fg}"/><rect x="56" y="58" width="14" height="40" rx="3" fill="{fg}"/><rect x="78" y="40" width="14" height="58" rx="3" fill="{fg}"/>'
+                    f'<path d="M32 62 L58 44 L72 52 L96 30" stroke="{fg}" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
+        "부동산·개발": f'<polygon points="30,62 64,34 98,62" fill="{fg}"/><rect x="38" y="60" width="52" height="38" rx="3" fill="{fg}"/><rect x="58" y="74" width="12" height="24" rx="2" fill="{bg}"/>',
+        "교통": f'<rect x="36" y="34" width="56" height="54" rx="10" fill="{fg}"/><rect x="42" y="42" width="44" height="20" rx="4" fill="{bg}"/>'
+               f'<circle cx="48" cy="76" r="5" fill="{bg}"/><circle cx="80" cy="76" r="5" fill="{bg}"/><rect x="40" y="88" width="10" height="10" rx="3" fill="{fg}"/><rect x="78" y="88" width="10" height="10" rx="3" fill="{fg}"/>',
+        "사건·사고": f'<path d="M42 84 a22 22 0 0 1 44 0 z" fill="{fg}"/><rect x="34" y="84" width="60" height="12" rx="3" fill="{fg}"/>'
+                    f'<path d="M64 30 v10 M40 40 l7 7 M88 40 l-7 7" stroke="{fg}" stroke-width="5" stroke-linecap="round"/>',
+        "교육": f'<polygon points="64,36 100,52 64,68 28,52" fill="{fg}"/><path d="M44 60 v18 q20 12 40 0 v-18" fill="{fg}"/><path d="M96 54 v22" stroke="{fg}" stroke-width="4" stroke-linecap="round"/>',
+        "문화·생활": f'<path d="M54 86 V42 L90 34 V78" stroke="{fg}" stroke-width="6" fill="none" stroke-linejoin="round"/><circle cx="46" cy="86" r="10" fill="{fg}"/><circle cx="82" cy="78" r="10" fill="{fg}"/>',
+        # 교통 바뀌는 종류
+        "노선": f'<circle cx="38" cy="44" r="9" fill="{fg}"/><circle cx="90" cy="86" r="9" fill="{fg}"/><path d="M38 44 H70 Q84 44 84 58 V64 Q84 72 76 72 H52 Q44 72 44 80 Q44 86 50 86 H90" stroke="{fg}" stroke-width="6" fill="none" stroke-dasharray="2 0"/>',
+        "요금": f'<circle cx="64" cy="64" r="30" fill="{fg}"/><text x="64" y="77" font-size="36" font-weight="900" text-anchor="middle" fill="{bg}" font-family="Noto Sans CJK KR">₩</text>',
+        "통제": f'<rect x="26" y="50" width="76" height="18" rx="4" fill="{fg}"/>' + "".join(f'<polygon points="{x},50 {x+12},50 {x+2},68 {x-10},68" fill="{bg}"/>' for x in (40, 62, 84))
+               + f'<rect x="34" y="68" width="8" height="28" fill="{fg}"/><rect x="86" y="68" width="8" height="28" fill="{fg}"/>',
+        "개통": f'<polygon points="44,98 56,36 72,36 84,98" fill="{fg}"/><path d="M64 44 v10 M64 64 v10 M64 84 v8" stroke="{bg}" stroke-width="4"/><path d="M90 30 v30" stroke="{fg}" stroke-width="4"/><polygon points="92,30 110,36 92,42" fill="{fg}"/>',
+        "주차": f'<rect x="38" y="32" width="52" height="64" rx="10" fill="{fg}"/><text x="64" y="80" font-size="44" font-weight="900" text-anchor="middle" fill="{bg}" font-family="Noto Sans CJK KR">P</text>',
+        "철도": f'<rect x="38" y="30" width="52" height="58" rx="12" fill="{fg}"/><rect x="45" y="40" width="38" height="18" rx="3" fill="{bg}"/><circle cx="52" cy="72" r="4" fill="{bg}"/><circle cx="76" cy="72" r="4" fill="{bg}"/>'
+               f'<path d="M48 88 L40 100 M80 88 L88 100" stroke="{fg}" stroke-width="5" stroke-linecap="round"/>',
+    }
+    body = shapes.get(name, shapes["교통"])
+    return (f'<svg viewBox="0 0 128 128" width="{size}" height="{size}" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">'
+            f'<rect width="128" height="128" rx="34" fill="{bg}"/>{body}</svg>')

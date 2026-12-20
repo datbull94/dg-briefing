@@ -22,7 +22,7 @@ from datetime import date, datetime, timedelta
 
 sys.path.insert(0, os.path.dirname(__file__))
 from common import notify_admin, now_kst, read_json  # noqa: E402
-from weekly_art import THEMES, art  # noqa: E402
+from weekly_art import THEMES, art, icon  # noqa: E402
 
 BRAND = "오늘의 대구경북"
 WD = "월화수목금토일"
@@ -31,7 +31,7 @@ PORTALS = {"네이트", "다음", "네이버", "v.daum.net", "news.nate.com"}
 BY_WEEKDAY = {0: "deadline", 1: "housing", 2: "traffic", 4: "weekend", 6: "top5"}
 
 CSS = """*{margin:0;padding:0;box-sizing:border-box}
-body{width:1080px;height:1350px;font-family:'Noto Sans CJK KR';word-break:keep-all;overflow-wrap:anywhere;
+body{position:relative;width:1080px;height:1350px;font-family:'Noto Sans CJK KR';word-break:keep-all;overflow-wrap:anywhere;
  display:flex;flex-direction:column;padding:96px 88px 84px}
 .top{display:flex;justify-content:space-between;align-items:center;font-size:30px;font-weight:700}
 .mid{flex:1;display:flex;flex-direction:column;justify-content:center}
@@ -77,7 +77,34 @@ ul.lst li{padding:30px 0;border-top:2px solid var(--line)}
 ul.lst li:first-child{border-top:0}
 ul.lst h3{font-size:46px;line-height:1.35;font-weight:900}
 ul.lst .m{font-size:30px;color:var(--sub);margin-top:10px}
-.lh{font-size:34px;font-weight:900;color:var(--pop);margin-bottom:14px}"""
+.lh{font-size:34px;font-weight:900;color:var(--pop);margin-bottom:14px}
+.hrow{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}
+.hrow .num{margin-bottom:0}
+.bars{background:rgba(255,255,255,.55);border-radius:22px;padding:22px 28px;margin-bottom:30px}
+.bars .bt{font-size:26px;font-weight:900;color:var(--sub);margin-bottom:8px}
+.bar{display:flex;align-items:center;gap:16px;font-size:25px;margin:9px 0}
+.bar .l{flex:0 0 330px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--sub)}
+.bar .t{flex:1;height:22px;background:var(--line);border-radius:11px;overflow:hidden}
+.bar .t i{display:block;height:100%;background:var(--sub);opacity:.4;border-radius:11px}
+.bar.on .l{color:var(--ink);font-weight:900}.bar.on .t i{background:var(--pop);opacity:1}
+.bar .c{flex:0 0 72px;text-align:right;font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chips span{font-size:26px;padding:6px 16px;border-radius:10px;border:2px solid var(--line);color:var(--sub);font-weight:700}
+.kind{display:flex;align-items:center;gap:24px}
+.kind .tl{font-size:46px;font-weight:900;line-height:1.2}
+.kind .reg{font-size:30px;font-weight:700;color:var(--sub);margin-top:4px}
+.tpan{display:flex;align-items:center;gap:34px;background:rgba(255,255,255,.6);border-radius:26px;padding:34px 36px;margin-bottom:34px;position:relative}
+.tpan .tl{font-size:50px;font-weight:900;line-height:1.2}
+.tpan .reg{font-size:31px;font-weight:700;color:var(--sub);margin-top:8px}
+.tpan .wh{display:inline-block;margin-top:16px;font-size:36px;font-weight:900;color:var(--light);background:var(--ink);border-radius:14px;padding:8px 20px}
+.tpan .wh b{color:var(--pop);margin-right:12px;font-size:28px}
+.tpan .no{position:absolute;right:30px;top:20px;font-size:44px;font-weight:900;color:var(--pop)}
+.deco{position:absolute;left:50%;transform:translateX(-50%);bottom:132px;opacity:.16;pointer-events:none}
+.deco svg{width:420px;height:294px}
+.mid.tops{justify-content:flex-start;padding-top:40px}
+.when{display:flex;align-items:baseline;gap:20px;background:var(--ink);color:var(--light);border-radius:20px;padding:20px 30px;margin-bottom:30px}
+.when b{font-size:28px;color:var(--pop);flex:none}.when span{font-size:46px;font-weight:900;line-height:1.25}
+ul.lst .k{display:inline-block;font-size:24px;font-weight:900;color:var(--light);background:var(--ink);border-radius:8px;padding:2px 12px;margin-right:10px;vertical-align:middle}"""
 
 
 def theme_style(t):
@@ -213,6 +240,66 @@ def style_samples():
                                 "사진·소개: 한국관광공사 (공공누리 제3유형)",
                                 tint=photo_tint(x["img"]) if x["img"] else None, pattern=True))
     return pages, " / ".join(x["title"] for x in xs), True
+
+
+def top5_page(i, xs, x):
+    """보도량 막대(다섯 이슈 비교) + 분야 아이콘 + 보도 매체."""
+    t = THEMES["top5"]
+    mx = max(len(y["press"]) for y in xs) or 1
+    bars = "".join(f"<div class='bar{' on' if y is x else ''}'><span class=l>{j}. {e(y['title'])}</span>"
+                   f"<span class=t><i style='width:{max(6, round(len(y['press']) / mx * 100))}%'></i></span>"
+                   f"<span class=c>{len(y['press'])}곳</span></div>" for j, y in enumerate(xs, 1))
+    ps = x["press"]
+    chips = "".join(f"<span>{e(p)}</span>" for p in ps[:6]) + (f"<span>외 {len(ps) - 6}곳</span>" if len(ps) > 6 else "")
+    d = date.fromisoformat(x["date"])
+    mid = (f"<div class=hrow><div class=num>{i:02d}</div>{icon(x['cat'], t['light'], t['ink'], 120)}</div>"
+           f"<div class=bars><div class=bt>이번 주 보도량 · 보도한 매체 수</div>{bars}</div>"
+           f"<span class=tag>{e(x['cat'])} · {e(x['region'])} · {md(d)}({WD[d.weekday()]})</span><h2>{e(x['title'])}</h2>"
+           + (f"<p class=body>{e(x['summary'])}</p>" if x["summary"] else "") + f"<div class=chips>{chips}</div>")
+    return doc(t, "light", BRAND, f"{i} / {len(xs)}", mid, "요약은 AI가 작성했습니다")
+
+
+TRAFFIC_KINDS = [  # (아이콘, 이름표, 찾는 말) — 앞에 있는 것이 먼저
+    ("요금", "요금이 바뀌어요", "요금|무료|할인|인상|환승"),
+    ("통제", "통제·우회해요", "통제|차단|우회|폐쇄"),
+    ("통제", "공사가 시작돼요", "착공"),
+    ("개통", "새로 열려요", "개통|신설|준공|개장"),
+    ("주차", "주차가 바뀌어요", "주차"),
+    ("개통", "도로 사업 소식", "대교|고속도로|터널|국도|나들목|IC|도로 건설|공사"),
+    ("노선", "노선·운행이 바뀌어요", "노선|개편|증편|감축|시간표|첫차|막차|정류장|운행|배차|중단|대체"),
+]
+RAIL = re.compile("도시철도|지하철|철도|KTX|SRT|역사|전철")
+WHEN = re.compile(r"((?:내년|올해|다음\s?달|이달)\s?\d{1,2}월\s?\d{1,2}일|\d{1,2}월\s?\d{1,2}일|(?:내년|올해)\s?\d{1,2}월|\d{1,2}월|(?:내년|올해)\s?(?:상반기|하반기|초|말)|\d{1,2}일)\s?(부터|까지)")
+
+
+def traffic_kind(text):
+    for key, label, pat in TRAFFIC_KINDS:
+        if re.search(pat, text):
+            rail = RAIL.search(text) and "버스" not in text
+            return ("철도" if key == "노선" and rail else key), label
+    return ("철도" if RAIL.search(text) and "버스" not in text else "교통"), "교통 소식"
+
+
+def traffic_when(text):
+    """기사에 적힌 '언제부터/까지' 표현만 그대로 뽑는다. 없으면 빈칸(지어내지 않음)."""
+    m = WHEN.search(text)
+    return (re.sub(r"\s+", " ", m.group(1)) + m.group(2)) if m else ""
+
+
+def traffic_page(i, n, x):
+    """위쪽 큰 판: 바뀌는 종류 아이콘, 이름표, 지역·보도일, 기사에 적힌 '언제'."""
+    t = THEMES["traffic"]
+    text = x["title"] + " " + x["summary"]
+    key, label = traffic_kind(text)
+    when = traffic_when(text)
+    d = date.fromisoformat(x["date"])
+    mid = (f"<div class=tpan><span class=no>{i:02d}</span>{icon(key, t['light'], t['ink'], 190)}<div><div class=tl>{e(label)}</div>"
+           f"<div class=reg>{e(x['region'])} · {md(d)}({WD[d.weekday()]}) 보도</div>"
+           + (f"<div class=wh><b>언제</b>{e(when)}</div>" if when else "") + "</div></div>"
+           + f"<h2>{e(x['title'])}</h2>" + (f"<p class=body>{e(x['summary'])}</p>" if x["summary"] else ""))
+    page = doc(t, "light", BRAND, f"{i} / {n}", mid, "출처: " + ", ".join(x["press"][:3]))
+    page = page.replace("<div class=mid>", "<div class='mid tops'>", 1)  # 글은 위에서 시작, 아래는 그림 자리
+    return page.replace("<div class=foot>", f"<div class=deco>{art('traffic', t)}</div><div class=foot>", 1)
 
 
 def end_page(kind, msg, note):
@@ -485,10 +572,7 @@ def build(kind, data_dir):
         title = f"{when} 대구·경북 이슈 TOP5"
         pages = [cover(kind, "이번 주 정리", "이번 주<br>대구경북<br>이슈 TOP5", "한 주 동안 가장 많이 보도된 소식", [x["title"] for x in xs], when)]
         for i, x in enumerate(xs, 1):
-            d = date.fromisoformat(x["date"])
-            pages.append(item_page(kind, i, len(xs), f"{x['cat']} · {x['region']}", x["title"], body=x["summary"],
-                                   rows=[("보도", f"{len(x['press'])}개 매체"), ("날짜", f"{md(d)}({WD[d.weekday()]})")],
-                                   foot="출처: " + ", ".join(x["press"][:3])))
+            pages.append(top5_page(i, xs, x))
             post_items.append({"title": x["title"], "links": [{"label": x["press"][0] if x["press"] else "원문", "url": x["url"]}] if x["url"] else []})
         pages.append(end_page(kind, "다음 주에도<br>정리해 드릴게요", "저장해 두고, 우리 동네 소식이 궁금하면 팔로우해 주세요."))
         cap = [title, ""] + [f"{i}. {x['title']}" for i, x in enumerate(xs, 1)]
@@ -501,15 +585,19 @@ def build(kind, data_dir):
         title = f"이번 주 대구·경북 교통 바뀌는 것 {len(xs)}가지"
         full = [x for x in xs if x["summary"]]
         brief = [x for x in xs if not x["summary"]]
+        if len(brief) < 3:  # 한두 개만 남으면 목록 장이 텅 비어 보여서 각자 한 장씩
+            full, brief = xs, []
         groups = [brief[i:i + 4] for i in range(0, len(brief), 4)]
         n = len(full) + len(groups)
         pages = [cover(kind, "생활 정보", "교통<br>이렇게<br>바뀝니다", "노선·요금·통제·개통 소식 모음", [x["title"] for x in xs], when)]
         for i, x in enumerate(full, 1):
-            d = date.fromisoformat(x["date"])
-            pages.append(item_page(kind, i, n, f"교통 · {x['region']}", x["title"], body=x["summary"],
-                                   rows=[("보도", f"{md(d)}({WD[d.weekday()]})")], foot="출처: " + ", ".join(x["press"][:3])))
+            pages.append(traffic_page(i, n, x))
         for j, g in enumerate(groups, len(full) + 1):
-            rows = [(x["title"], f"{x['region']} · {md(date.fromisoformat(x['date']))} · {', '.join(x['press'][:2])}") for x in g]
+            rows = []
+            for x in g:
+                w = traffic_when(x["title"])
+                rows.append((x["title"], f"{traffic_kind(x['title'])[1]} · {x['region']}" + (f" · {w}" if w else "")
+                             + f" · {md(date.fromisoformat(x['date']))} 보도"))
             pages.append(list_page(kind, j, n, "이것도 바뀌어요", rows, "자세한 내용은 원문에서 확인"))
         ordered = full + brief
         pages.append(end_page(kind, "출퇴근길<br>미리 확인하세요", "바뀌는 날짜와 구간은 원문과 운영기관 공지에서 꼭 다시 확인해 주세요."))
