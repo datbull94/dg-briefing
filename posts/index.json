@@ -1,5 +1,13 @@
 [
   {
+    "id": "2026-12-21-am-briefing",
+    "kind": "briefing-am",
+    "label": "아침 뉴스",
+    "title": "12월 21일(월) 아침 대구·경북 뉴스 5",
+    "date": "2026-12-21",
+    "file": "2026-12-21-am-briefing.json"
+  },
+  {
     "id": "2026-12-21-deadline",
     "kind": "deadline",
     "label": "마감 혜택",

@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-21-am-briefing",
+  "kind": "briefing-am",
+  "label": "아침 뉴스",
+  "title": "12월 21일(월) 아침 대구·경북 뉴스 5",
+  "date": "2026-12-21",
+  "createdAt": "2026-12-21T07:28:16+09:00",
+  "items": [
+    {
+      "title": "경북 포항·경주 대설, 도로 통제와 울릉 뱃길 끊겨",
+      "links": [
+        {
+          "label": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jUlQ1VlEyeENCZjFEMEFuOVh0a2lGcC1oZldRNDlydm9yaHV3MGk5Wm9TR2REX3VEX0FsQmswSHdyWm42MFFDZG1ZUUxycE90QThpZ3o2VHl6QVp6?oc=5"
+        },
+        {
+          "label": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90M2VxZTltY2RWWk9nSjh2amFqV2pFNjFxZXhhYzIzay02bjRnSmJyal93X1JrdEhiUkVQUU83am1VV3pNcjA3bXdfdUJrVEgta3V2RmlRNGVNOFQ2eWlYTFFB?oc=5"
+        },
+        {
+          "label": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBISWtZY29SNW5INTVxYVdkWGtnZWk5ZUFNUk84bzlOOHg0SmRCck1UaXhNaVh3QkdBV2toU0pRMENSM1JUaXRRTGQ5MV9fekVNRm5NdE1NenRGTjR2SUpaaNIBYEFVX3lxTFBISWtZY29SNW5INTVxYVdkWGtnZWk5ZUFNUk84bzlOOHg0SmRCck1UaXhNaVh3QkdBV2toU0pRMENSM1JUaXRRTGQ5MV9fekVNRm5NdE1NenRGTjR2SUpaaA?oc=5"
+        },
+        {
+          "label": "연합뉴스TV",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfdE1kZFhQdEJuLVVVdkNMcHA0Sk5OZklRcWU0cU93ZmgzRmtJcndyY3kweEJXQWQ4RjBtM3g4X1dka1c4TG8zZjROTTBKV1BIZmF4MWI0TVBXUXdkcXhaY01oZmh2b00?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "IBK기업은행 이전 후보지 대구 기대감, 23일 발표",
+      "links": [
+        {
+          "label": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIRkotLXE5aERPdFJSaEMtal80ZnBlODRuYUtyNE1YOXdOTlpJdVdEVnI3Y0lrYWxrZl9VNVpYSHFDV2duVE1JOUl2M2RzZ3VpVDhZMzRkS09xdw?oc=5"
+        },
+        {
+          "label": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJNFlUTTZzbm92bHNFWWdQbjZsb2wya19Ha1pQSWFEX3BzeHhoNDJSeFZwU29zYVg1NkI2UjJSYjg3X1Bjc3FFbElIbmJfOXFKaVRWMEpBbXp1eUF5ZkFN?oc=5"
+        },
+        {
+          "label": "부산파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uTFZnY3hrV0lvNTVBcFlNdWVyQ0M1OFRyaUkta0VYOWhkTEFwYXZCbWFwbnZsTFJZakYySHQxdnRXVWh2azJYVUJMT0V2VXZ2QlVQUmZsS19KeWNj?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "구미 폐기물업체, 예천 농지에 슬러지 불법 매립 의혹",
+      "links": [
+        {
+          "label": "영남경제",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kQlkwY1hXRk5yOEJLVk1nWlJsd0RnRDBGeXp6NGNOT2Y5dE10WHRxalpOdWlMalZGM05tN09TbEQtb2dmM2psMC1LSWZOaXV0Wmp6QkJsR0VUVy1WdDVMWnYwN0N4OFU?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "대구시, 내년 4월부터 197억원 규모 의료공백 해소 사업",
+      "links": [
+        {
+          "label": "대구신문",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568972"
+        }
+      ]
+    },
+    {
+      "title": "칠곡경북대병원, 지역응급의료센터 평가 A등급",
+      "links": [
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094996"
+        }
+      ]
+    }
+  ]
+}
