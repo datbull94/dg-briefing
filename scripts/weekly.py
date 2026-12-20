@@ -136,8 +136,9 @@ def photo_page(kind, i, n, badges, title, img, info, overview, foot, tint=None, 
     mid = (ph + f"<div class=badges>{bd}</div><h2>{e(title)}</h2>" + (f"<div class=info>{rows}</div>" if rows else "")
            + (f"<p class=ov>{e(overview)}</p>" if overview else ""))
     html_ = doc(t, "light", BRAND, f"{i} / {n}", mid, e(foot))
-    if pattern:  # 직접 그린 깃발·풍선 무늬를 연하게 깐다
-        html_ = html_.replace("<body ", f"<body data-p=1 ", 1).replace("</style>", PATTERN_CSS + "</style>", 1)
+    if pattern:  # 직접 그린 깃발·풍선 무늬를 연하게 깐다. 사진 색이 있으면 무늬도 그 색으로.
+        css = _pattern_css(t["pop"], t["sub"], t["line"], ".16") if tint else PATTERN_CSS
+        html_ = html_.replace("<body ", "<body data-p=1 ", 1).replace("</style>", css + "</style>", 1)
     return html_
 
 
@@ -149,12 +150,13 @@ def list_page(kind, i, n, heading, rows, foot):
     return doc(t, "light", BRAND, f"{i} / {n}", mid, e(foot))
 
 
-def _pattern_css():
+def _pattern_css(a=None, p=None, s=None, opacity=".13"):
+    """직접 그린 깃발·풍선·천막 무늬. 색을 주면 그 색으로 그린다."""
     import base64
     t = THEMES["weekend"]
-    a, p, s = t["accent"], t["pop"], t["soft"]
+    a, p, s = a or t["accent"], p or t["pop"], s or t["soft"]
     tile = (f'<svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" viewBox="0 0 260 260">'
-            f'<g opacity=".13">'
+            f'<g opacity="{opacity}">'
             f'<path d="M10 40 Q70 62 130 40" stroke="{s}" stroke-width="3" fill="none"/>'
             f'<polygon points="24,44 46,47 33,72" fill="{a}"/><polygon points="60,50 82,51 70,78" fill="{p}"/><polygon points="96,48 118,46 106,74" fill="{s}"/>'
             f'<ellipse cx="200" cy="70" rx="20" ry="25" fill="{p}"/><path d="M200 95 q-6 20 3 46" stroke="{s}" stroke-width="2" fill="none"/>'
@@ -197,20 +199,20 @@ def photo_tint(url):
 
 
 def style_samples():
-    """주말 행사 첫 카드를 '사진 색 배경'과 '우리 그림 무늬' 두 가지로 한 장씩."""
+    """주말 행사 카드 '사진 색 + 우리 무늬' 방식을 서로 다른 행사 두 개로 한 장씩."""
     now_list, soon, sat, sun = data_weekend()
-    xs = [x for x in now_list + soon if x["img"]] or (now_list + soon)
+    xs = [x for x in now_list + soon if x["img"]][:2] or (now_list + soon)[:2]
     if not xs:
         return None
-    x = xs[0]
-    period = md(x["start"]) if x["start"] == x["end"] else f"{md(x['start'])} ~ {md(x['end'])}"
-    badges = [("이번 주말", True), (x["place"], False)]
-    info = [("기간", period), ("장소", x["addr"][:30]), ("문의", x["tel"][:24])]
-    foot = "사진·소개: 한국관광공사 (공공누리 제3유형)"
-    tint = photo_tint(x["img"]) if x["img"] else None
-    a = photo_page("weekend", 1, 1, badges, x["title"], x["img"], info, x["overview"], foot, tint=tint)
-    b = photo_page("weekend", 1, 1, badges, x["title"], x["img"], info, x["overview"], foot, pattern=True)
-    return [a, b], x["title"], bool(tint)
+    pages = []
+    for i, x in enumerate(xs, 1):
+        period = md(x["start"]) if x["start"] == x["end"] else f"{md(x['start'])} ~ {md(x['end'])}"
+        badges = [("이번 주말" if x in now_list else f"곧 열려요 · {md(x['start'])} 시작", True), (x["place"], False)]
+        info = [("기간", period), ("장소", x["addr"][:30]), ("문의", x["tel"][:24])]
+        pages.append(photo_page("weekend", i, len(xs), badges, x["title"], x["img"], info, x["overview"],
+                                "사진·소개: 한국관광공사 (공공누리 제3유형)",
+                                tint=photo_tint(x["img"]) if x["img"] else None, pattern=True))
+    return pages, " / ".join(x["title"] for x in xs), True
 
 
 def end_page(kind, msg, note):
@@ -555,7 +557,8 @@ def build(kind, data_dir):
                 badges = [(f"곧 열려요 · {md(x['start'])} 시작", True), (x["place"], False)]
             pages.append(photo_page(kind, i, len(xs), badges, x["title"], x["img"],
                                     [("기간", period), ("장소", x["addr"][:30]), ("문의", x["tel"][:24])],
-                                    x["overview"], "사진·소개: 한국관광공사 (공공누리 제3유형)"))
+                                    x["overview"], "사진·소개: 한국관광공사 (공공누리 제3유형)",
+                                    tint=photo_tint(x["img"]) if x["img"] else None, pattern=True))
             hp = re.search(r"https?://[^\s\"'<>]+", x["homepage"] or "")
             links = [{"label": "행사 홈페이지", "url": hp.group(0)}] if hp else []
             links.append({"label": "대한민국 구석구석", "url": f"https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid={x['id']}"})
@@ -613,7 +616,7 @@ def main():
         print(f"샘플 {len(paths)}장 생성 ({title}, 사진 색 {'적용' if tinted else '실패'})")
         if args.no_send:
             return 0
-        return 0 if send(paths, [f"[샘플] 주말 행사 카드 배경 두 가지 ({title})\n1장: 사진의 대표 색으로 배경 칠하기\n2장: 우리 그림(깃발·풍선·천막) 무늬 배경\n게시용 아님"]) else 1
+        return 0 if send(paths, [f"[샘플] 주말 행사 카드: 우리 무늬 + 행사 사진 색 ({title})\n행사마다 바탕과 무늬 색이 사진에 맞춰 바뀝니다. 게시용 아님"]) else 1
     names = {"top5": "이번 주 TOP5", "traffic": "교통 바뀌는 것", "deadline": "곧 마감되는 혜택", "weekend": "주말 행사", "housing": "청약 일정"}
     try:
         built = build(kind, args.data_dir)
