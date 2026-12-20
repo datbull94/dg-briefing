@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-21-deadline",
+  "kind": "deadline",
+  "label": "마감 혜택",
+  "title": "2주 안에 마감되는 대구·경북 혜택 8건",
+  "date": "2026-12-21",
+  "createdAt": "2026-12-21T00:27:15+09:00",
+  "items": [
+    {
+      "title": "구미시 청년근로자 결혼장려금 지원",
+      "links": [
+        {
+          "label": "경상북도 구미시",
+          "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2137716&bnefType=all&svcId=508000000705"
+        }
+      ]
+    },
+    {
+      "title": "구미시 근로취약계층 유급병가 지원",
+      "links": [
+        {
+          "label": "경상북도 구미시",
+          "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116721&bnefType=all&svcId=508000000690"
+        }
+      ]
+    },
+    {
+      "title": "대구광역시 전세사기 피해자 이주비 지원",
+      "links": [
+        {
+          "label": "대구광역시",
+          "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2125601&bnefType=all&svcId=627000000728"
+        }
+      ]
+    },
+    {
+      "title": "농기계구입비지원",
+      "links": [
+        {
+          "label": "대구광역시",
+          "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004414&bnefType=all&svcId=627000000140"
+        }
+      ]
+    },
+    {
+      "title": "북한이탈주민 자격증 취득 수강료 지원",
+      "links": [
+        {
+          "label": "경상북도 구미시",
+          "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116731&bnefType=all&svcId=508000000691"
+        }
+      ]
+    },
+    {
+      "title": "작지만 특별한 결혼식 지원",
+      "links": [
+        {
+          "label": "경상북도 봉화군",
+          "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2172918&bnefType=all&svcId=524000000193"
+        }
+      ]
+    },
+    {
+      "title": "게임아카데미 운영",
+      "links": [
+        {
+          "label": "원문",
+          "url": "https://dcoe.or.kr/main"
+        }
+      ]
+    },
+    {
+      "title": "공학교육혁신센터 지원",
+      "links": [
+        {
+          "label": "원문",
+          "url": "https://ceedin.knu.ac.kr"
+        }
+      ]
+    }
+  ]
+}
