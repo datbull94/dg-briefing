@@ -189,12 +189,17 @@ def api_get(url, params):
     if not key:
         raise RuntimeError("DATA_GO_KR_KEY 없음")
     q = urllib.parse.urlencode({**params, "serviceKey": key})
-    try:
-        with urllib.request.urlopen(url + "?" + q, timeout=30) as r:
-            return json.loads(r.read().decode("utf-8"))
-    except urllib.error.HTTPError as err:  # 주소에 키가 들어 있으니 상태와 짧은 사유만 남긴다
-        body = err.read(300).decode("utf-8", "replace")
-        raise RuntimeError(f"HTTP {err.code} {re.sub(r'[^가-힣A-Za-z_ ]', '', body)[:120]}") from None
+    last = None
+    for _ in range(3):  # 공공 API가 가끔 느려서 기다렸다 두 번 더 시도한다
+        try:
+            with urllib.request.urlopen(url + "?" + q, timeout=90) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as err:  # 주소에 키가 들어 있으니 상태와 짧은 사유만 남긴다
+            body = err.read(300).decode("utf-8", "replace")
+            raise RuntimeError(f"HTTP {err.code} {re.sub(r'[^가-힣A-Za-z_ ]', '', body)[:120]}") from None
+        except (TimeoutError, urllib.error.URLError, OSError) as err:
+            last = type(err).__name__
+    raise RuntimeError(f"응답 없음({last})")
 
 
 def data_weekend():
