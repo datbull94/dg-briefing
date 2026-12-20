@@ -17,7 +17,7 @@ from benefits_check import validate  # noqa: E402
 from common import KST, now_kst, read_json  # noqa: E402
 import benefits_calendar as cal  # noqa: E402
 
-BRAND = "대구경북 브리핑 · 혜택"
+BRAND = "오늘의 대구경북 · 혜택"
 SOURCE_NAMES = {"gov24": "보조금24", "youthcenter": "온통청년"}
 POOL_LABEL = {"deadline": "마감 임박", "upcoming": "곧 시작", "popular": "상시 신청"}
 CSS = """*{margin:0;padding:0;box-sizing:border-box}

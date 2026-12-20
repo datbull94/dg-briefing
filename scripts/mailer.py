@@ -33,7 +33,7 @@ def build(b, site=""):
     d = datetime.strptime(b["date"], "%Y-%m-%d")
     slot = "오전" if b["slot"] == "am" else "오후"
     when = f"{d.month}월 {d.day}일({WEEKDAY[d.weekday()]}) {slot}"
-    subject = f"[대구경북 브리핑] {when} · {b['headline']}"[:120]
+    subject = f"[오늘의 대구경북] {when} · {b['headline']}"[:120]
 
     def link(url, text, style=""):
         return f'<a href="{e(url, quote=True)}" style="color:{ACCENT};text-decoration:none;{style}">{e(text)}</a>'
@@ -69,7 +69,7 @@ def build(b, site=""):
 <body style="margin:0;background:#f6f4ef;font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:#1d1f22;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f6f4ef;"><tr><td align="center" style="padding:20px 12px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;">
-<tr><td style="padding-bottom:4px;font-size:13px;font-weight:700;color:{ACCENT};letter-spacing:1px;">대구경북 브리핑</td></tr>
+<tr><td style="padding-bottom:4px;font-size:13px;font-weight:700;color:{ACCENT};letter-spacing:1px;">오늘의 대구경북</td></tr>
 <tr><td style="font-size:22px;font-weight:800;padding-bottom:6px;">{e(when)}</td></tr>
 <tr><td style="font-size:16px;font-weight:700;padding-bottom:16px;line-height:1.5;">{e(b['headline'])}</td></tr>
 <tr><td style="font-size:13px;font-weight:700;color:#6b6f76;padding-bottom:8px;">대구·경북 주요 기사</td></tr>
@@ -78,10 +78,10 @@ def build(b, site=""):
 <tr><td align="center" style="padding:6px 0 18px;">{site_btn}</td></tr>
 <tr><td style="font-size:12px;color:#9a9ea6;line-height:1.7;border-top:1px solid #e4e0d6;padding-top:12px;">
 요약은 AI가 기사 제목과 소개글을 바탕으로 작성했으며 틀릴 수 있습니다. 중요한 내용은 원문을 확인하세요.<br>
-기사 저작권은 각 언론사에 있습니다. 개인 열람용입니다.</td></tr>
+기사 저작권은 각 언론사에 있습니다.</td></tr>
 </table></td></tr></table></body></html>"""
 
-    lines = [f"대구경북 브리핑 · {when}", b["headline"], ""]
+    lines = [f"오늘의 대구경북 · {when}", b["headline"], ""]
     for i, t in enumerate(b["top"], 1):
         lines += [f"{i}. {t['title']} [{t['category']}·{t['region']}]"]
         if t.get("summary"):
@@ -103,8 +103,8 @@ def send(b, site="", subject_prefix=""):
     subject, body, text = build(b, site)
     msg = EmailMessage()
     msg["Subject"] = subject_prefix + subject
-    msg["From"] = formataddr(("대구경북 브리핑", user))
-    msg["To"] = formataddr(("대구경북 브리핑 받는 분", user))
+    msg["From"] = formataddr(("오늘의 대구경북", user))
+    msg["To"] = formataddr(("오늘의 대구경북 구독자", user))
     msg["Bcc"] = ", ".join(to)
     msg.set_content(text)
     msg.add_alternative(body, subtype="html")

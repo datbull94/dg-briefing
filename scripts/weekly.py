@@ -200,7 +200,8 @@ def api_get(url, params):
 def data_weekend():
     """이번 토·일에 열리는 대구·경북 축제·행사 (한국관광공사 행사정보)."""
     today = now_kst().date()
-    sat = today + timedelta(days=(5 - today.weekday()) % 7)
+    # 금요일 이전엔 다가오는 주말, 토·일에 돌리면 지금 주말
+    sat = today - timedelta(days=today.weekday() - 5) if today.weekday() >= 5 else today + timedelta(days=5 - today.weekday())
     sun = sat + timedelta(days=1)
     items, page = [], 1
     while page <= 5:
@@ -249,11 +250,20 @@ def data_housing():
     """대구·경북 아파트 청약: 접수가 아직 안 끝난 공고 (한국부동산원 청약홈)."""
     today = now_kst().date()
     out = []
+    rows = []
     for area in ("대구", "경북"):
-        res = api_get("https://api.odcloud.kr/api/ApplyhomeInfoDetailSvc/v1/getAPTLttotPblancDetail", {
-            "page": 1, "perPage": 100, "cond[SUBSCRPT_AREA_CODE_NM::EQ]": area,
-            "cond[RCRIT_PBLANC_DE::GTE]": (today - timedelta(days=45)).isoformat()})
-        for it in res.get("data", []):
+        page = 1
+        while page <= 10:  # 서버 쪽 날짜 조건이 무시될 수 있어 지역 전체를 받아 여기서 거른다
+            res = api_get("https://api.odcloud.kr/api/ApplyhomeInfoDetailSvc/v1/getAPTLttotPblancDetail", {
+                "page": page, "perPage": 500, "cond[SUBSCRPT_AREA_CODE_NM::EQ]": area})
+            chunk = res.get("data", [])
+            rows += [(area, it) for it in chunk]
+            if page * 500 >= int(res.get("matchCount") or res.get("totalCount") or 0) or not chunk:
+                break
+            page += 1
+    latest = max((it.get("RCRIT_PBLANC_DE") or "" for _, it in rows), default="")
+    print(f"청약 공고 {len(rows)}건 확인, 가장 최근 모집공고일 {latest}")
+    for area, it in rows:
             try:
                 end = date.fromisoformat(it.get("RCEPT_ENDDE") or "")
             except ValueError:

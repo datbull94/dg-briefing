@@ -124,7 +124,7 @@ def telegram_text(b):
     e = html.escape
     d = datetime.strptime(b["date"], "%Y-%m-%d")
     slot = "오전" if b["slot"] == "am" else "오후"
-    lines = [f"<b>📰 대구경북 브리핑 · {d.month}월 {d.day}일({WEEKDAY[d.weekday()]}) {slot}</b>",
+    lines = [f"<b>📰 오늘의 대구경북 · {d.month}월 {d.day}일({WEEKDAY[d.weekday()]}) {slot}</b>",
              f"<i>{e(b['headline'])}</i>", ""]
     for i, t in enumerate(b["top"], 1):
         lines.append(f"<b>{i}. {e(t['title'])}</b>  <code>{e(t['category'])}·{e(t['region'])}</code>")

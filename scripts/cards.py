@@ -14,7 +14,7 @@ from datetime import datetime
 sys.path.insert(0, os.path.dirname(__file__))
 from common import read_json  # noqa: E402
 
-BRAND = "대구경북 브리핑"
+BRAND = "오늘의 대구경북"
 WEEKDAY = "월화수목금토일"
 PORTALS = {"네이트", "다음", "네이버", "v.daum.net", "news.nate.com"}
 CHECK_CATEGORIES = {"사건·사고", "행정·정치"}

@@ -86,4 +86,4 @@ def telegram_send(chat_id, text, parse_html=False):
 
 def notify_admin(text):
     """수집 실패, 검증 실패 같은 운영 알림은 관리자(본인)에게만 보낸다."""
-    return telegram_send(admin_chat_id(), "⚠️ 대구경북 브리핑\n" + text)
+    return telegram_send(admin_chat_id(), "⚠️ 오늘의 대구경북\n" + text)
