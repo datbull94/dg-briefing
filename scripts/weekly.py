@@ -126,14 +126,19 @@ def photo_cover(kind, kick, title, lead, photos, when):
     return doc(t, "dark pc", BRAND, e(when), mid, "사진: 한국관광공사", "옆으로 넘겨 보기 →")
 
 
-def photo_page(kind, i, n, badges, title, img, info, overview, foot):
-    t = THEMES[kind]
+def photo_page(kind, i, n, badges, title, img, info, overview, foot, tint=None, pattern=False):
+    t = dict(THEMES[kind])
+    if tint:  # 사진에서 뽑은 대표 색으로 배경을 칠한다 (사진 자체는 건드리지 않음)
+        t.update(tint)
     ph = f"<div class=ph><img src='{e(img, quote=True)}' alt=''></div>" if img else f"<div class=ph>{art(kind, t)}</div>"
     bd = "".join(f"<span class='badge{' hot' if hot else ''}'>{e(b)}</span>" for b, hot in badges)
     rows = "".join(f"<div><b>{e(k)}</b><span>{e(v)}</span></div>" for k, v in info if v)
     mid = (ph + f"<div class=badges>{bd}</div><h2>{e(title)}</h2>" + (f"<div class=info>{rows}</div>" if rows else "")
            + (f"<p class=ov>{e(overview)}</p>" if overview else ""))
-    return doc(t, "light", BRAND, f"{i} / {n}", mid, e(foot))
+    html_ = doc(t, "light", BRAND, f"{i} / {n}", mid, e(foot))
+    if pattern:  # 직접 그린 깃발·풍선 무늬를 연하게 깐다
+        html_ = html_.replace("<body ", f"<body data-p=1 ", 1).replace("</style>", PATTERN_CSS + "</style>", 1)
+    return html_
 
 
 def list_page(kind, i, n, heading, rows, foot):
@@ -142,6 +147,70 @@ def list_page(kind, i, n, heading, rows, foot):
     lis = "".join(f"<li><h3>{e(a)}</h3><div class=m>{e(b)}</div></li>" for a, b in rows)
     mid = f"<div class=lh>{e(heading)}</div><ul class=lst>{lis}</ul>"
     return doc(t, "light", BRAND, f"{i} / {n}", mid, e(foot))
+
+
+def _pattern_css():
+    import base64
+    t = THEMES["weekend"]
+    a, p, s = t["accent"], t["pop"], t["soft"]
+    tile = (f'<svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" viewBox="0 0 260 260">'
+            f'<g opacity=".13">'
+            f'<path d="M10 40 Q70 62 130 40" stroke="{s}" stroke-width="3" fill="none"/>'
+            f'<polygon points="24,44 46,47 33,72" fill="{a}"/><polygon points="60,50 82,51 70,78" fill="{p}"/><polygon points="96,48 118,46 106,74" fill="{s}"/>'
+            f'<ellipse cx="200" cy="70" rx="20" ry="25" fill="{p}"/><path d="M200 95 q-6 20 3 46" stroke="{s}" stroke-width="2" fill="none"/>'
+            f'<polygon points="60,230 95,160 130,230" fill="{a}"/><polygon points="95,160 130,230 112,230" fill="{s}"/>'
+            f'<circle cx="200" cy="200" r="8" fill="{a}"/><circle cx="230" cy="168" r="5" fill="{s}"/><circle cx="30" cy="150" r="6" fill="{p}"/>'
+            f'</g></svg>')
+    uri = "data:image/svg+xml;base64," + base64.b64encode(tile.encode()).decode()
+    return f"body[data-p]{{background-image:url('{uri}');background-size:260px 260px}}"
+
+
+PATTERN_CSS = _pattern_css()
+
+
+def photo_tint(url):
+    """사진의 대표 색을 뽑아 카드 배경 색 묶음을 만든다. 실패하면 None (기본 색으로)."""
+    try:
+        from io import BytesIO
+        from PIL import Image
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            im = Image.open(BytesIO(r.read())).convert("RGB").resize((80, 80))
+        pal = im.quantize(colors=6, method=Image.Quantize.MEDIANCUT)
+        colors = sorted(pal.getcolors(), reverse=True)
+        palette = pal.getpalette()
+        def rgb(i):
+            return tuple(palette[i * 3:i * 3 + 3])
+        def sat(c):
+            mx, mn = max(c), min(c)
+            return 0 if mx == 0 else (mx - mn) / mx
+        # 너무 하얗거나 검거나 탁한 색은 건너뛰고, 많이 쓰인 색 중 채도 있는 것
+        cands = [rgb(i) for _, i in colors if 40 < sum(rgb(i)) / 3 < 225 and sat(rgb(i)) > 0.18] or [rgb(colors[0][1])]
+        c = cands[0]
+        mix = lambda w: "#%02x%02x%02x" % tuple(round(c[k] * (1 - w) + 255 * w) for k in range(3))
+        dark = "#%02x%02x%02x" % tuple(round(c[k] * 0.35) for k in range(3))
+        return {"light": mix(0.78), "line": mix(0.6), "ink": dark, "sub": "#%02x%02x%02x" % tuple(round(c[k] * 0.55) for k in range(3)),
+                "pop": "#%02x%02x%02x" % c if sum(c) / 3 < 170 else dark}
+    except Exception as err:
+        print(f"사진 색 뽑기 실패: {type(err).__name__}")
+        return None
+
+
+def style_samples():
+    """주말 행사 첫 카드를 '사진 색 배경'과 '우리 그림 무늬' 두 가지로 한 장씩."""
+    now_list, soon, sat, sun = data_weekend()
+    xs = [x for x in now_list + soon if x["img"]] or (now_list + soon)
+    if not xs:
+        return None
+    x = xs[0]
+    period = md(x["start"]) if x["start"] == x["end"] else f"{md(x['start'])} ~ {md(x['end'])}"
+    badges = [("이번 주말", True), (x["place"], False)]
+    info = [("기간", period), ("장소", x["addr"][:30]), ("문의", x["tel"][:24])]
+    foot = "사진·소개: 한국관광공사 (공공누리 제3유형)"
+    tint = photo_tint(x["img"]) if x["img"] else None
+    a = photo_page("weekend", 1, 1, badges, x["title"], x["img"], info, x["overview"], foot, tint=tint)
+    b = photo_page("weekend", 1, 1, badges, x["title"], x["img"], info, x["overview"], foot, pattern=True)
+    return [a, b], x["title"], bool(tint)
 
 
 def end_page(kind, msg, note):
@@ -516,7 +585,7 @@ def build(kind, data_dir):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--kind", default="auto", choices=["auto", "top5", "traffic", "deadline", "weekend", "housing"])
+    ap.add_argument("--kind", default="auto", choices=["auto", "top5", "traffic", "deadline", "weekend", "housing", "weekend_sample"])
     ap.add_argument("--data-dir", default="data")
     ap.add_argument("--out", default="weekly")
     ap.add_argument("--no-send", action="store_true")
@@ -527,6 +596,18 @@ def main():
         if not kind:
             print("오늘은 주간 콘텐츠가 없는 요일")
             return 0
+    if kind == "weekend_sample":
+        from cards import render, send
+        res = style_samples()
+        if not res:
+            print("샘플 만들 행사 없음")
+            return 1
+        pages, title, tinted = res
+        paths = render(pages, args.out)
+        print(f"샘플 {len(paths)}장 생성 ({title}, 사진 색 {'적용' if tinted else '실패'})")
+        if args.no_send:
+            return 0
+        return 0 if send(paths, [f"[샘플] 주말 행사 카드 배경 두 가지 ({title})\n1장: 사진의 대표 색으로 배경 칠하기\n2장: 우리 그림(깃발·풍선·천막) 무늬 배경\n게시용 아님"]) else 1
     names = {"top5": "이번 주 TOP5", "traffic": "교통 바뀌는 것", "deadline": "곧 마감되는 혜택", "weekend": "주말 행사", "housing": "청약 일정"}
     try:
         built = build(kind, args.data_dir)
