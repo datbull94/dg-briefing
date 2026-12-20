@@ -3,7 +3,7 @@
   top5     (일 저녁) 이번 주 대구경북 이슈 TOP5   ← 지난 7일 브리핑
   traffic  (수)      교통 바뀌는 것               ← 지난 7일 브리핑의 교통 기사
   deadline (월)      곧 마감되는 혜택(2주 안)     ← 혜택 수집본(benefits/items.json)
-  weekend  (금)      이번 주말 뭐 하지            ← 한국관광공사 행사정보 API (DATA_GO_KR_KEY)
+  weekend  (목)      이번 주말 뭐 하지            ← 한국관광공사 행사정보 API (DATA_GO_KR_KEY)
   housing  (화)      대구·경북 청약 일정          ← 한국부동산원 청약홈 API (DATA_GO_KR_KEY)
 
 사용: python scripts/weekly.py --kind auto|top5|traffic|deadline|weekend|housing --data-dir data [--out weekly] [--no-send]
@@ -28,7 +28,7 @@ BRAND = "오늘의 대구경북"
 WD = "월화수목금토일"
 e = html.escape
 PORTALS = {"네이트", "다음", "네이버", "v.daum.net", "news.nate.com"}
-BY_WEEKDAY = {0: "deadline", 1: "housing", 2: "traffic", 4: "weekend", 6: "top5"}
+BY_WEEKDAY = {0: "deadline", 1: "housing", 2: "traffic", 3: "weekend", 6: "top5"}
 
 CSS = """*{margin:0;padding:0;box-sizing:border-box}
 body{position:relative;width:1080px;height:1350px;font-family:'Noto Sans CJK KR';word-break:keep-all;overflow-wrap:anywhere;
@@ -394,7 +394,8 @@ def data_deadline(data_dir):
         end = date.fromisoformat(it["end"])
         if today <= end <= today + timedelta(days=14):
             facts = dict(benefit_facts(it))
-            if "지원" not in facts and "대상" not in facts:  # 개인이 받는 혜택으로 보기 어려운 사업
+            has_amount = bool(AMOUNT.search(_plain((it.get("summary") or "") + " " + (it.get("content") or ""))))
+            if not has_amount and "대상" not in facts:  # 금액도 대상도 없으면 기관 운영 사업으로 보고 뺀다
                 continue
             out.append({**it, "end_d": end, "left": (end - today).days})
     out.sort(key=lambda x: (x["end_d"], -(x.get("views") or 0)))
@@ -576,7 +577,8 @@ HOW = {"정부24온라인신청": "정부24 온라인", "온라인신청": "온�
 
 
 def _plain(t):
-    t = re.sub(r"[□■○●◦∘⦁•ㅇ※◆◇▶☞*]", " ", t or "")
+    t = re.sub(r"[□■○●◦∘⦁•ㅇㆍ※◆◇▶☞*]", " ", t or "")
+    t = re.sub(r"^\s*\([^)]{1,8}\)\s*", "", t)  # 앞머리 '(교육지원)' 같은 꼬리표
     return re.sub(r"\s+", " ", t).strip()
 
 
@@ -601,8 +603,19 @@ def benefit_facts(x):
         rows.append(("지원", amt + (f" ({', '.join(extra)})" if extra else "")))
     else:
         sm = _plain(x.get("summary"))
-        if sm and len(sm) <= 40 and re.search(r"(지원|제공|감면|지급|운영|대여|할인|면제|보조|\))$", sm):
-            rows.append(("지원", sm))
+        raw = x.get("content") or ""
+        main = re.search(r"\(주요\s?내용\)\s*([^\n]+)", raw)
+        lines = [_plain(l).lstrip("-·ㅇ ").strip() for l in raw.splitlines()]
+        done = re.compile(r"(지원|제공|감면|지급|운영|대여|할인|면제|보조|등|\))$")
+        pick = ""
+        if sm and len(sm) <= 40 and done.search(sm):
+            pick = sm
+        elif main and len(_plain(main.group(1))) <= 45:
+            pick = _plain(main.group(1))
+        else:  # 완결된 첫 줄 (문장을 자르지 않기 위해 45자 넘으면 쓰지 않음)
+            pick = next((l for l in lines if 8 <= len(l) <= 45 and done.search(l)), "")
+        if pick:
+            rows.append(("지원", pick))
     # 대상: 거주지 · 나이 · 자격
     tgt = _plain(x.get("target")) or body
     parts = []
@@ -627,6 +640,10 @@ def benefit_facts(x):
         dept, num = ph.rsplit("/", 1)
         dept = dept.split()[-1] if dept.split() else dept
         rows.append(("문의", f"{dept} {num.strip()}"))
+    else:  # 연락처가 없으면 사업 누리집 주소라도 (정부24 공통 주소는 제외)
+        host = re.sub(r"^www\.", "", re.sub(r"^https?://", "", x.get("url") or "").split("/")[0])
+        if host and "gov.kr" != host and not host.endswith("plus.gov.kr"):
+            rows.append(("안내", host))
     return rows
 
 
