@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-20-traffic",
+  "kind": "traffic",
+  "label": "교통",
+  "title": "이번 주 대구·경북 교통 바뀌는 것 6가지",
+  "date": "2026-12-20",
+  "createdAt": "2026-12-20T12:02:25+09:00",
+  "items": [
+    {
+      "title": "영일만대교 노선, 국토부안으로 절충",
+      "links": [
+        {
+          "label": "대경일보",
+          "url": "https://www.dkilbo.com/news/articleView.html?idxno=564855"
+        }
+      ]
+    },
+    {
+      "title": "예천 농어촌버스 노선·시간표 내년 개편",
+      "links": [
+        {
+          "label": "대경일보",
+          "url": "https://www.dkilbo.com/news/articleView.html?idxno=564658"
+        }
+      ]
+    },
+    {
+      "title": "포항 영일만대교, 해상·육상 혼합으로 건설",
+      "links": [
+        {
+          "label": "대구신문",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568809"
+        }
+      ]
+    },
+    {
+      "title": "포항~울릉 뱃길 중단에 대체선",
+      "links": [
+        {
+          "label": "대구신문",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568655"
+        }
+      ]
+    },
+    {
+      "title": "안동~영덕 국도 공사 후 농민 피해…배수로 덮개 '불가'",
+      "links": [
+        {
+          "label": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026121609413561839"
+        }
+      ]
+    },
+    {
+      "title": "나영조 대구 남구의원 “대구 3차 순환도로 30년 기다렸다...이제는 완전 개통 실행해야”",
+      "links": [
+        {
+          "label": "프레시안",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSQkExTGQyZ0ZCTU9YaGoxaFNUazU1aHVmRlFnQ0FfSDlFY3dzdHhyUnBpTG9QVW9HZUVTUTVSa2JuOFd5cGsyQkhSUUp5SFNQWk5Wd05pb1lWLUJOSnQyNktENTRCODVxdUZZ?oc=5"
+        }
+      ]
+    }
+  ]
+}
