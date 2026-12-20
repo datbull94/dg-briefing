@@ -1,0 +1,103 @@
+{
+  "id": "2026-12-20-pm-briefing",
+  "kind": "briefing-pm",
+  "label": "저녁 뉴스",
+  "title": "12월 20일(일) 저녁 대구·경북 뉴스 5",
+  "date": "2026-12-20",
+  "createdAt": "2026-12-20T17:27:49+09:00",
+  "items": [
+    {
+      "title": "이 대통령 \"한은 대구·세종서도 독립성 유지 가능\"",
+      "links": [
+        {
+          "label": "경북신문",
+          "url": "https://www.kbsm.net/news/view.php?idx=546767"
+        },
+        {
+          "label": "연합뉴스TV",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NRFRIdjk4N0ZQYk9XbFZ6emplQTM4cmNscTRLdFhTNjZDY2tJSE52YU5CZDN0SEFMekF1dEtILXFPcV9Pc2k3M1FKeEMtMHRHaUV4VndhWGE5LVY4NXJKV0E3QmVQT0E?oc=5"
+        },
+        {
+          "label": "데일리안",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPTDdBc2V6REhCdElvV01KekwyQTBQcDAzLVQ0TndqUnVaUi1GMHpFcXZwbzNKLWt3ZjlpTXZ0NnpSeGk0bVVGOXJ4dTRqTVRhOTlnaF84YVJ5NnF5NnZobUVQaXJyaklHcEtaT0lOTzR2VS14WFhoNEEwV1RFd3E1WldJTkFValNUUW05allUUHpVRUUwMWF2MlZLcEEySUQyYlpxOFd4ZEQzWVByRVYycUNfdElhUzFyV0thcGtIVm1RRzg4eWJ4eEpabWwxN2Zhc2c0aWFEZDBTRDFtVGVwMmJYSWJCUm5RZGFlWmZwRmFTZkdXRFpUQ0U0ZTBaamhUQ2MxM2lZbnN6OHJRT2w3aTFzOHRXX1E?oc=5"
+        },
+        {
+          "label": "MBC 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91NGQ5aUxMbFNGb3Zwb2xyRElOdVl6WmJEMGxNVERoVlZjd3RBSTh3bHJ1VG52QWJwYjVmSDEydEt0S1BLQlhXNFdEMS0wWXJQc1Z6MEpBUFE0MlAwWEJtY0J1MzlTSHNNOEJPM0pQbkRMNVZuRTdOS1JB0gF6QVVfeXFMTkIycWRYVlc4VUM1T0poYmpPcmdnOXF3MHBpZW1RVGxjZmhRMzNoeDhNNEZtVmkzdlJqdDJSYmtpcFhaZU15U1ZfYW1zdm5zOVh5R1BEdWlXcjJOX1BxTktnSHBWZlpNRDAyTHl0Nmtkc3pVX2JOcjExSVE?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "포항·경주 동부 대설주의보 발효",
+      "links": [
+        {
+          "label": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261220_0003916504"
+        },
+        {
+          "label": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261220025700527"
+        },
+        {
+          "label": "YTN",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fUTB1aW8zMFJ5aGwycHZMR1oyOWxoMjNuVGxmTHFyaENCUHlGbjIwUGV6V0t2ejFUS3N6OWNQZnI3LUJPbTEyd1RDSTBrSmowUXJHczJZZC1RMUFOX1E?oc=5"
+        },
+        {
+          "label": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxRndhX0dSY28wa1hzZ0o4OVFGVnJnWnljaUFBNjd0TXJQNzY1aWtURmhlTERmQ1p4eUstNDRNdTZDcXRYMVYyckpBOWh5SzlNcVZJcENualNKejJXWGt3?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "대구 시민안전테마파크에 2·18기념공원 이름 병기",
+      "links": [
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094876"
+        },
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=734611"
+        },
+        {
+          "label": "경북신문",
+          "url": "https://www.kbsm.net/news/view.php?idx=546766"
+        },
+        {
+          "label": "매일일보",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Yel9ONFo0NFg0Z1ozZGVoeGw4UnRrTXpiYm1uMTRqU2pTMDNtRF9LVFBYMHZhUlk1S3d5bm1vODc1bTFiMzEwemRBTEcyMXVpeVJOdnVUaF9TeEFKVmZkeGhwTVE?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "경산시의회, 일요수거 예산 갈등 끝에 내년 예산안 부결",
+      "links": [
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094962"
+        }
+      ]
+    },
+    {
+      "title": "경주 국도 7호선 확장·경주~포항 고속도로 신설 추진",
+      "links": [
+        {
+          "label": "데일리대구경북뉴스",
+          "url": "https://www.dailydgnews.com/news/article.html?no=273016"
+        },
+        {
+          "label": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55Y29MUjJOc0hWWG5Kakk1aXp1V08xUVhnTzRHUmVycjNFVmhrYTNSSEJscXp5eEtqUGhFbHh2a2ZsT3JVVmhRVkJRNmxOaWp0VGVaVDJaMXQ2Zloy?oc=5"
+        },
+        {
+          "label": "대경일보",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95UUtpVFBZLVhaVS1zWDNIQk51R0NXMi1qTldpVHU0YVNnaDRwS3U1ck5heG5QZjctOWFJS09oM3U0dHVvZ1hjYzdPWnBKZHdfNFlqUkhSSkJoOFcwSi1mRkFzSl9NMTlm?oc=5"
+        },
+        {
+          "label": "국민일보",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yY3NVdkdrOWpQRE80NW5vcG5hLTZGSHRaWUMwalNVUHJCSkI1dFhNb3lGaEJBaU4wRnBIQWxHcXZEYU1JN1RheVZmcExDcW15ZW03QjhBMDg?oc=5"
+        }
+      ]
+    }
+  ]
+}
