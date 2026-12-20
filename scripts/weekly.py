@@ -55,7 +55,29 @@ dl{margin-top:44px}
 dl div{display:flex;gap:26px;padding:20px 0;border-top:2px solid var(--line);font-size:36px;line-height:1.45}
 dt{flex:0 0 170px;font-weight:900;color:var(--sub)}dd{font-weight:500}
 .dday{display:inline-block;align-self:flex-start;background:var(--pop);color:#fff;font-size:40px;font-weight:900;padding:8px 26px;border-radius:14px;margin-bottom:26px}
-.end h1{font-size:92px}"""
+.end h1{font-size:92px}
+.ph{width:904px;height:470px;border-radius:28px;background:var(--line);display:flex;align-items:center;justify-content:center;overflow:hidden;margin-bottom:34px;flex:none}
+.ph img{max-width:100%;max-height:100%;display:block}
+.badges{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.badge{font-size:28px;font-weight:700;padding:8px 22px;border-radius:30px;background:var(--ink);color:var(--light)}
+.badge.hot{background:var(--pop);color:#fff}
+.info{margin-top:20px}
+.info div{display:flex;gap:22px;font-size:34px;line-height:1.45;padding:10px 0}
+.info b{flex:0 0 96px;color:var(--sub);font-weight:900}
+p.ov{font-size:31px;line-height:1.6;color:var(--sub);margin-top:18px}
+.g4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:34px}
+.g4 figure{background:var(--soft);border-radius:22px;overflow:hidden}
+.g4 .im{height:270px;display:flex;align-items:center;justify-content:center}
+.g4.two .im{height:430px}
+.g4 img{max-width:100%;max-height:100%}
+.g4 figcaption{font-size:27px;font-weight:700;padding:14px 20px;color:var(--dark_ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pc h1{font-size:92px}
+ul.lst{list-style:none}
+ul.lst li{padding:30px 0;border-top:2px solid var(--line)}
+ul.lst li:first-child{border-top:0}
+ul.lst h3{font-size:46px;line-height:1.35;font-weight:900}
+ul.lst .m{font-size:30px;color:var(--sub);margin-top:10px}
+.lh{font-size:34px;font-weight:900;color:var(--pop);margin-bottom:14px}"""
 
 
 def theme_style(t):
@@ -90,6 +112,35 @@ def item_page(kind, i, n, tag, title, rows=(), body="", dday="", foot=""):
     mid = ((f"<span class=dday>{e(dday)}</span>" if dday else f"<div class=num>{i:02d}</div>")
            + (f"<span class=tag>{e(tag)}</span>" if tag else "") + f"<h2>{e(title)}</h2>"
            + (f"<p class=body>{e(body)}</p>" if body else "") + (f"<dl>{dl}</dl>" if dl else ""))
+    return doc(t, "light", BRAND, f"{i} / {n}", mid, e(foot))
+
+
+def photo_cover(kind, kick, title, lead, photos, when):
+    """사진 2~4장 모음 표지. 사진은 자르지 않고 칸 안에 통째로 넣는다(공공누리 제3유형: 변경 금지)."""
+    t = THEMES[kind]
+    photos = photos[:4] if len(photos) >= 4 else photos[:2]  # 빈 칸이 남지 않게 2장 또는 4장
+    figs = "".join(f"<figure><div class=im><img src='{e(src, quote=True)}' alt=''></div><figcaption>{e(cap)}</figcaption></figure>"
+                   for src, cap in photos)
+    mid = (f"<span class=kick>{e(kick)}</span><h1>{title}</h1><div class=lead>{e(lead)}</div>"
+           f"<div class='g4{' two' if len(photos) == 2 else ''}'>{figs}</div>")
+    return doc(t, "dark pc", BRAND, e(when), mid, "사진: 한국관광공사", "옆으로 넘겨 보기 →")
+
+
+def photo_page(kind, i, n, badges, title, img, info, overview, foot):
+    t = THEMES[kind]
+    ph = f"<div class=ph><img src='{e(img, quote=True)}' alt=''></div>" if img else f"<div class=ph>{art(kind, t)}</div>"
+    bd = "".join(f"<span class='badge{' hot' if hot else ''}'>{e(b)}</span>" for b, hot in badges)
+    rows = "".join(f"<div><b>{e(k)}</b><span>{e(v)}</span></div>" for k, v in info if v)
+    mid = (ph + f"<div class=badges>{bd}</div><h2>{e(title)}</h2>" + (f"<div class=info>{rows}</div>" if rows else "")
+           + (f"<p class=ov>{e(overview)}</p>" if overview else ""))
+    return doc(t, "light", BRAND, f"{i} / {n}", mid, e(foot))
+
+
+def list_page(kind, i, n, heading, rows, foot):
+    """설명이 없는 항목은 한 장에 여러 개를 모아 빈칸을 줄인다."""
+    t = THEMES[kind]
+    lis = "".join(f"<li><h3>{e(a)}</h3><div class=m>{e(b)}</div></li>" for a, b in rows)
+    mid = f"<div class=lh>{e(heading)}</div><ul class=lst>{lis}</ul>"
     return doc(t, "light", BRAND, f"{i} / {n}", mid, e(foot))
 
 
@@ -202,8 +253,28 @@ def api_get(url, params):
     raise RuntimeError(f"응답 없음({last})")
 
 
+def first_sentence(text, limit=130):
+    """소개글 첫 문장만. 너무 길면 싣지 않는다(문장을 중간에서 자르지 않기 위해)."""
+    t = re.sub(r"<[^>]+>", " ", text or "")
+    t = re.sub(r"\s+", " ", t).strip()
+    m = re.match(r"(.+?(?:다|요)\.)(\s|$)", t)
+    s1 = m.group(1) if m else t
+    return s1 if len(s1) <= limit else ""
+
+
+def festival_detail(cid):
+    base = {"MobileOS": "ETC", "MobileApp": "todaydg", "_type": "json"}
+    try:
+        res = api_get("https://apis.data.go.kr/B551011/KorService2/detailCommon2", {**base, "contentId": cid})
+        it = ((res.get("response", {}).get("body", {}).get("items") or {}).get("item") or [{}])[0]
+        return first_sentence(it.get("overview", "")), (it.get("homepage") or "")
+    except Exception as err:
+        print(f"행사 소개 받기 실패 {cid}: {err}")
+        return "", ""
+
+
 def data_weekend():
-    """이번 토·일에 열리는 대구·경북 축제·행사 (한국관광공사 행사정보)."""
+    """이번 토·일에 열리는 대구·경북 축제·행사, 그리고 2주 안에 시작하는 행사 (한국관광공사)."""
     today = now_kst().date()
     # 금요일 이전엔 다가오는 주말, 토·일에 돌리면 지금 주말
     sat = today - timedelta(days=today.weekday() - 5) if today.weekday() >= 5 else today + timedelta(days=5 - today.weekday())
@@ -211,15 +282,15 @@ def data_weekend():
     items, page = [], 1
     while page <= 5:
         res = api_get("https://apis.data.go.kr/B551011/KorService2/searchFestival2", {
-            "MobileOS": "ETC", "MobileApp": "todaydg", "_type": "json", "numOfRows": 500, "pageNo": page,
-            "eventStartDate": (today - timedelta(days=90)).strftime("%Y%m%d")})
+            "MobileOS": "ETC", "MobileApp": "todaydg", "_type": "json", "numOfRows": 300, "pageNo": page,
+            "eventStartDate": (today - timedelta(days=120)).strftime("%Y%m%d")})
         body = res.get("response", {}).get("body", {})
         chunk = (body.get("items") or {}).get("item") or []
         items += chunk if isinstance(chunk, list) else [chunk]
-        if page * 500 >= int(body.get("totalCount") or 0):
+        if page * 300 >= int(body.get("totalCount") or 0):
             break
         page += 1
-    out = []
+    now_list, soon = [], []
     for it in items:
         addr = it.get("addr1", "")
         if not re.match(r"(대구|경상북도|경북)", addr):
@@ -229,12 +300,23 @@ def data_weekend():
             en = datetime.strptime(it["eventenddate"], "%Y%m%d").date()
         except (KeyError, ValueError):
             continue
+        parts = addr.split()
+        row = {"title": it.get("title", "").strip(), "addr": addr,
+               "place": " ".join(parts[:2]).replace("경상북도", "경북").replace("대구광역시", "대구"),
+               "start": s, "end": en, "tel": it.get("tel", ""), "id": it.get("contentid"),
+               # 공공누리 유형이 확인된 사진만 쓴다 (제1·제3유형: 출처 표시하면 사용 가능)
+               "img": (it.get("firstimage") or "") if it.get("cpyrhtDivCd") in ("Type1", "Type3") else ""}
         if s <= sun and en >= sat:
-            parts = addr.split()
-            out.append({"title": it.get("title", "").strip(), "place": " ".join(parts[:2]).replace("경상북도", "경북").replace("대구광역시", "대구"),
-                        "addr": addr, "start": s, "end": en, "tel": it.get("tel", ""), "id": it.get("contentid")})
-    out.sort(key=lambda x: (x["end"] - x["start"]).days)  # 짧게 열리는(이번 주말에 가야 하는) 행사 먼저
-    return out[:6], sat, sun
+            now_list.append(row)
+        elif sun < s <= sun + timedelta(days=14):
+            soon.append(row)
+    now_list.sort(key=lambda x: ((x["end"] - x["start"]).days, not x["img"]))  # 이번 주말에만 하는 행사 먼저
+    soon.sort(key=lambda x: x["start"])
+    now_list = now_list[:5]
+    soon = soon[: max(0, 7 - len(now_list))][:4]
+    for r in now_list + soon:
+        r["overview"], r["homepage"] = festival_detail(r["id"])
+    return now_list, soon, sat, sun
 
 
 def kdate(v):
@@ -251,128 +333,185 @@ def krange(a, b):
     return a if not b or a == b else (f"{a} ~ {b}" if a else b)
 
 
+def housing_rows(endpoint, area):
+    rows, page = [], 1
+    while page <= 10:  # 서버 쪽 날짜 조건이 무시될 수 있어 지역 전체를 받아 여기서 거른다
+        res = api_get(f"https://api.odcloud.kr/api/ApplyhomeInfoDetailSvc/v1/{endpoint}", {
+            "page": page, "perPage": 500, "cond[SUBSCRPT_AREA_CODE_NM::EQ]": area})
+        chunk = res.get("data", [])
+        rows += chunk
+        if page * 500 >= int(res.get("matchCount") or res.get("totalCount") or 0) or not chunk:
+            break
+        page += 1
+    return rows
+
+
 def data_housing():
-    """대구·경북 아파트 청약: 접수가 아직 안 끝난 공고 (한국부동산원 청약홈)."""
+    """대구·경북 아파트 청약(일반분양)과 무순위·잔여세대: 접수가 아직 안 끝난 공고 (한국부동산원 청약홈)."""
     today = now_kst().date()
-    out = []
-    rows = []
+    out, seen = [], 0
     for area in ("대구", "경북"):
-        page = 1
-        while page <= 10:  # 서버 쪽 날짜 조건이 무시될 수 있어 지역 전체를 받아 여기서 거른다
-            res = api_get("https://api.odcloud.kr/api/ApplyhomeInfoDetailSvc/v1/getAPTLttotPblancDetail", {
-                "page": page, "perPage": 500, "cond[SUBSCRPT_AREA_CODE_NM::EQ]": area})
-            chunk = res.get("data", [])
-            rows += [(area, it) for it in chunk]
-            if page * 500 >= int(res.get("matchCount") or res.get("totalCount") or 0) or not chunk:
-                break
-            page += 1
-    latest = max((it.get("RCRIT_PBLANC_DE") or "" for _, it in rows), default="")
-    print(f"청약 공고 {len(rows)}건 확인, 가장 최근 모집공고일 {latest}")
-    for area, it in rows:
-            try:
-                end = date.fromisoformat(it.get("RCEPT_ENDDE") or "")
-            except ValueError:
-                continue
-            if end < today:
-                continue
-            out.append({"name": it.get("HOUSE_NM", ""), "area": area, "addr": it.get("HSSPLY_ADRES", ""),
-                        "homes": it.get("TOT_SUPLY_HSHLDCO"), "notice": it.get("RCRIT_PBLANC_DE", ""),
-                        "special": krange(it.get("SPSPLY_RCEPT_BGNDE"), it.get("SPSPLY_RCEPT_ENDDE")),
-                        "first": kdate(it.get("GNRL_RNK1_CRSPAREA_RCPTDE") or it.get("RCEPT_BGNDE")),
-                        "winner": kdate(it.get("PRZWNER_PRESNATN_DE")), "builder": it.get("CNSTRCT_ENTRPS_NM", ""),
-                        "url": it.get("PBLANC_URL", ""), "end": end})
+        for endpoint, kind in (("getAPTLttotPblancDetail", "apt"), ("getRemndrLttotPblancDetail", "remndr")):
+            rows = housing_rows(endpoint, area)
+            seen += len(rows)
+            for it in rows:
+                if kind == "apt":
+                    bgn, end_s = it.get("RCEPT_BGNDE"), it.get("RCEPT_ENDDE")
+                    label = "일반분양"
+                    when = kdate(it.get("GNRL_RNK1_CRSPAREA_RCPTDE") or bgn)
+                    special = krange(it.get("SPSPLY_RCEPT_BGNDE"), it.get("SPSPLY_RCEPT_ENDDE"))
+                else:
+                    bgn = it.get("SUBSCRPT_RCEPT_BGNDE") or it.get("GNRL_RCEPT_BGNDE")
+                    end_s = it.get("SUBSCRPT_RCEPT_ENDDE") or it.get("GNRL_RCEPT_ENDDE")
+                    label = it.get("HOUSE_SECD_NM") or "무순위·잔여세대"
+                    when = krange(bgn, end_s)
+                    special = ""
+                try:
+                    end = date.fromisoformat((end_s or "")[:10])
+                except ValueError:
+                    continue
+                if end < today:
+                    continue
+                out.append({"name": it.get("HOUSE_NM", ""), "area": area, "label": label, "addr": it.get("HSSPLY_ADRES", ""),
+                            "homes": it.get("TOT_SUPLY_HSHLDCO"), "special": special, "first": when,
+                            "winner": kdate(it.get("PRZWNER_PRESNATN_DE")), "url": it.get("PBLANC_URL", ""), "end": end,
+                            "kind": kind})
+    print(f"청약 공고 {seen}건 확인, 접수 중·예정 {len(out)}건")
     out.sort(key=lambda x: x["end"])
     return out[:6]
 
 
 # ───────────────────────── 콘텐츠별 카드 ─────────────────────────
 
+LINK_LINE = "🔗 원문 링크는 프로필 링크 → '게시물 원문'에서 볼 수 있어요."
+
+
+def clean(text, limit):
+    """공고 원문의 표시(<…>, ○, ※, '대상 :')를 걷어 내고 한 줄로 줄인다."""
+    t = re.sub(r"<[^>]{0,40}>|\[[^\]]{0,20}\]|[○●□■▶※◆◇☞]", " ", text or "")
+    t = re.sub(r"(^|\s)[-–]\s+", " ", t)
+    t = re.sub(r"^(지원\s*)?(대상|내용)\s*[:：]\s*", "", t.strip())
+    t = re.sub(r"\s+", " ", t).strip(" -:")
+    return t if len(t) <= limit else t[:limit].rsplit(" ", 1)[0] + "…"
+
+
 def build(kind, data_dir):
+    """(카드 HTML 목록, 텔레그램 글 목록, 게시물 원문 기록)을 돌려준다. 보낼 것이 없으면 None."""
     today = now_kst().date()
     tag = "#대구 #경북 #오늘의대구경북"
+    post_items = []
     if kind == "top5":
         xs = data_top5(data_dir)
         if not xs:
             return None
         when = span_label(today - timedelta(days=6), today)
+        title = f"{when} 대구·경북 이슈 TOP5"
         pages = [cover(kind, "이번 주 정리", "이번 주<br>대구경북<br>이슈 TOP5", "한 주 동안 가장 많이 보도된 소식", [x["title"] for x in xs], when)]
         for i, x in enumerate(xs, 1):
             d = date.fromisoformat(x["date"])
             pages.append(item_page(kind, i, len(xs), f"{x['cat']} · {x['region']}", x["title"], body=x["summary"],
                                    rows=[("보도", f"{len(x['press'])}개 매체"), ("날짜", f"{md(d)}({WD[d.weekday()]})")],
                                    foot="출처: " + ", ".join(x["press"][:3])))
+            post_items.append({"title": x["title"], "links": [{"label": x["press"][0] if x["press"] else "원문", "url": x["url"]}] if x["url"] else []})
         pages.append(end_page(kind, "다음 주에도<br>정리해 드릴게요", "저장해 두고, 우리 동네 소식이 궁금하면 팔로우해 주세요."))
-        cap = [f"{when} 대구·경북 이슈 TOP5", ""] + [f"{i}. {x['title']}" for i, x in enumerate(xs, 1)]
-        cap += ["", "요약은 AI가 작성했습니다. 자세한 내용은 각 언론사 원문을 확인해 주세요.", f"{tag} #이번주이슈 #대구뉴스 #경북뉴스"]
-        links = [f"{i}. {x['url']}" for i, x in enumerate(xs, 1) if x["url"]]
+        cap = [title, ""] + [f"{i}. {x['title']}" for i, x in enumerate(xs, 1)]
+        cap += ["", "요약은 AI가 작성했습니다.", LINK_LINE, f"{tag} #이번주이슈 #대구뉴스 #경북뉴스"]
     elif kind == "traffic":
         xs = data_traffic(data_dir)
         if not xs:
             return None
         when = span_label(today - timedelta(days=6), today)
+        title = f"이번 주 대구·경북 교통 바뀌는 것 {len(xs)}가지"
+        full = [x for x in xs if x["summary"]]
+        brief = [x for x in xs if not x["summary"]]
+        groups = [brief[i:i + 4] for i in range(0, len(brief), 4)]
+        n = len(full) + len(groups)
         pages = [cover(kind, "생활 정보", "교통<br>이렇게<br>바뀝니다", "노선·요금·통제·개통 소식 모음", [x["title"] for x in xs], when)]
-        for i, x in enumerate(xs, 1):
+        for i, x in enumerate(full, 1):
             d = date.fromisoformat(x["date"])
-            pages.append(item_page(kind, i, len(xs), f"교통 · {x['region']}", x["title"], body=x["summary"],
+            pages.append(item_page(kind, i, n, f"교통 · {x['region']}", x["title"], body=x["summary"],
                                    rows=[("보도", f"{md(d)}({WD[d.weekday()]})")], foot="출처: " + ", ".join(x["press"][:3])))
+        for j, g in enumerate(groups, len(full) + 1):
+            rows = [(x["title"], f"{x['region']} · {md(date.fromisoformat(x['date']))} · {', '.join(x['press'][:2])}") for x in g]
+            pages.append(list_page(kind, j, n, "이것도 바뀌어요", rows, "자세한 내용은 원문에서 확인"))
+        ordered = full + brief
         pages.append(end_page(kind, "출퇴근길<br>미리 확인하세요", "바뀌는 날짜와 구간은 원문과 운영기관 공지에서 꼭 다시 확인해 주세요."))
-        cap = [f"이번 주 대구·경북 교통 바뀌는 것 {len(xs)}가지", ""] + [f"{i}. {x['title']}" for i, x in enumerate(xs, 1)]
-        cap += ["", "정확한 날짜·구간은 원문과 운영기관 공지를 확인해 주세요.", f"{tag} #대구교통 #경북교통 #버스노선"]
-        links = [f"{i}. {x['url']}" for i, x in enumerate(xs, 1) if x["url"]]
+        cap = [title, ""] + [f"{i}. {x['title']}" for i, x in enumerate(ordered, 1)]
+        cap += ["", "정확한 날짜·구간은 원문과 운영기관 공지를 확인해 주세요.", LINK_LINE, f"{tag} #대구교통 #경북교통 #버스노선"]
+        post_items = [{"title": x["title"], "links": [{"label": (x["press"] or ["원문"])[0], "url": x["url"]}] if x["url"] else []} for x in ordered]
     elif kind == "deadline":
         xs = data_deadline(data_dir)
         if not xs:
             return None
         when = span_label(today, today + timedelta(days=14))
+        title = f"2주 안에 마감되는 대구·경북 혜택 {len(xs)}건"
         pages = [cover(kind, "놓치면 손해", "곧<br>마감되는<br>혜택", f"2주 안에 신청이 끝나는 {len(xs)}건", [x["title"] for x in xs], when)]
         for i, x in enumerate(xs, 1):
             dd = "오늘 마감" if x["left"] == 0 else f"D-{x['left']}"
             pages.append(item_page(kind, i, len(xs), f"{x.get('field') or '지원'} · {x['region']}", x["title"], dday=dd,
                                    rows=[("마감", f"{md(x['end_d'])}({WD[x['end_d'].weekday()]})"), ("기관", x.get("agency", "")),
-                                         ("신청", (x.get("how") or "").replace("\n", " ")[:30])],
-                                   body=(x.get("summary") or "")[:70], foot="자세한 조건은 원문에서 확인"))
+                                         ("지원 내용", clean(x.get("content"), 58)), ("대상", clean(x.get("target"), 58)),
+                                         ("신청", clean(x.get("how"), 30))],
+                                   foot="공공데이터(정부24) 기준 · 자세한 조건은 원문에서 확인"))
+            post_items.append({"title": x["title"], "links": [{"label": x.get("agency") or "원문", "url": x["url"]}] if x.get("url") else []})
         pages.append(end_page(kind, "필요한 분께<br>공유해 주세요", "신청 조건과 서류는 기관마다 다릅니다. 원문에서 꼭 확인해 주세요."))
-        cap = [f"2주 안에 마감되는 대구·경북 혜택 {len(xs)}건", ""]
-        cap += [f"{i}. {x['title']} ({md(x['end_d'])} 마감, {x.get('agency', '')})" for i, x in enumerate(xs, 1)]
-        cap += ["", "신청 조건·서류는 원문에서 확인해 주세요. 공공데이터 기준이라 실제 공고와 다를 수 있습니다.", f"{tag} #지원금 #정부지원금 #대구혜택 #경북혜택"]
-        links = [f"{i}. {x['url']}" for i, x in enumerate(xs, 1) if x.get("url")]
+        cap = [title, ""] + [f"{i}. {x['title']} ({md(x['end_d'])} 마감, {x.get('agency', '')})" for i, x in enumerate(xs, 1)]
+        cap += ["", "공공데이터 기준이라 실제 공고와 다를 수 있습니다.", LINK_LINE, f"{tag} #지원금 #정부지원금 #대구혜택 #경북혜택"]
     elif kind == "weekend":
-        xs, sat, sun = data_weekend()
+        now_list, soon, sat, sun = data_weekend()
+        xs = now_list + soon
         if not xs:
             return None
         when = f"{md(sat)}(토) ~ {md(sun)}(일)"
-        pages = [cover(kind, "주말 나들이", "이번 주말<br>뭐 하지?", "대구·경북에서 열리는 축제·행사", [x["title"] for x in xs], when)]
+        title = f"이번 주말({when}) 대구·경북 축제·행사"
+        lead = f"이번 주말 {len(now_list)}곳" + (f" · 곧 열려요 {len(soon)}곳" if soon else "")
+        photos = [(x["img"], x["title"]) for x in xs if x["img"]]
+        if len(photos) >= 2:
+            pages = [photo_cover(kind, "주말 나들이", "이번 주말<br>뭐 하지?", lead, photos, when)]
+        else:
+            pages = [cover(kind, "주말 나들이", "이번 주말<br>뭐 하지?", lead, [x["title"] for x in xs], when)]
         for i, x in enumerate(xs, 1):
             period = md(x["start"]) if x["start"] == x["end"] else f"{md(x['start'])} ~ {md(x['end'])}"
-            pages.append(item_page(kind, i, len(xs), x["place"], x["title"],
-                                   rows=[("기간", period), ("장소", x["addr"][:34]), ("문의", x["tel"][:24])],
-                                   foot="정보: 한국관광공사"))
+            if x in now_list:
+                badges = [("이번 주말", True), (x["place"], False)]
+                if x["end"] <= sun:
+                    badges.insert(1, ("이번 주 끝나요", False))
+            else:
+                badges = [(f"곧 열려요 · {md(x['start'])} 시작", True), (x["place"], False)]
+            pages.append(photo_page(kind, i, len(xs), badges, x["title"], x["img"],
+                                    [("기간", period), ("장소", x["addr"][:30]), ("문의", x["tel"][:24])],
+                                    x["overview"], "사진·소개: 한국관광공사 (공공누리 제3유형)"))
+            hp = re.search(r"https?://[^\s\"'<>]+", x["homepage"] or "")
+            links = [{"label": "행사 홈페이지", "url": hp.group(0)}] if hp else []
+            links.append({"label": "대한민국 구석구석", "url": f"https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid={x['id']}"})
+            post_items.append({"title": x["title"], "links": links})
         pages.append(end_page(kind, "즐거운<br>주말 보내세요", "행사는 날씨나 사정으로 바뀔 수 있으니 가기 전에 확인해 주세요."))
-        cap = [f"이번 주말({when}) 대구·경북 축제·행사", ""] + [f"{i}. {x['title']} · {x['place']}" for i, x in enumerate(xs, 1)]
-        cap += ["", "일정은 바뀔 수 있으니 가기 전에 확인해 주세요. 정보: 한국관광공사", f"{tag} #대구축제 #경북축제 #주말나들이 #대구가볼만한곳"]
-        links = [f"{i}. https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid={x['id']}" for i, x in enumerate(xs, 1) if x.get("id")]
+        cap = [title, ""] + [f"{i}. {x['title']} · {x['place']}" + ("" if x in now_list else f" ({md(x['start'])} 시작)") for i, x in enumerate(xs, 1)]
+        cap += ["", "일정은 바뀔 수 있으니 가기 전에 확인해 주세요.", "사진·정보: 한국관광공사", LINK_LINE, f"{tag} #대구축제 #경북축제 #주말나들이 #대구가볼만한곳"]
     elif kind == "housing":
         xs = data_housing()
         if not xs:
             return None
         when = md(today) + f"({WD[today.weekday()]}) 기준"
-        pages = [cover(kind, "내 집 마련", "대구·경북<br>청약 일정", "접수가 끝나지 않은 아파트 분양", [x["name"] for x in xs], when)]
+        title = f"대구·경북 아파트 청약 일정 ({when})"
+        pages = [cover(kind, "내 집 마련", "대구·경북<br>청약 일정", "일반분양·무순위·잔여세대, 접수가 남은 곳", [x["name"] for x in xs], when)]
         for i, x in enumerate(xs, 1):
-            pages.append(item_page(kind, i, len(xs), f"아파트 · {x['area']}", x["name"],
-                                   rows=[("위치", x["addr"][:34]), ("세대수", f"{x['homes']}세대" if x["homes"] else ""),
-                                         ("특별공급", x["special"]), ("1순위", x["first"]), ("당첨 발표", x["winner"])],
-                                   foot="정보: 청약홈(한국부동산원)"))
+            rows = [("구분", x["label"]), ("위치", x["addr"][:30]), ("세대수", f"{x['homes']}세대" if x["homes"] else ""),
+                    ("특별공급", x["special"]), ("접수" if x["kind"] == "remndr" else "1순위", x["first"]), ("당첨 발표", x["winner"])]
+            pages.append(item_page(kind, i, len(xs), f"{x['label']} · {x['area']}", x["name"], rows=rows,
+                                   dday=f"접수 마감 {md(x['end'])}", foot="정보: 청약홈(한국부동산원)"))
+            post_items.append({"title": x["name"], "links": [{"label": "모집공고", "url": x["url"]}] if x["url"] else []})
         pages.append(end_page(kind, "청약 전에<br>공고문 확인", "자격·일정은 청약홈 모집공고문이 기준입니다."))
-        cap = [f"대구·경북 아파트 청약 일정 ({when})", ""] + [f"{i}. {x['name']} ({x['area']}, 접수 마감 {md(x['end'])})" for i, x in enumerate(xs, 1)]
-        cap += ["", "자격·일정은 청약홈 모집공고문을 기준으로 확인해 주세요.", f"{tag} #대구청약 #경북청약 #대구아파트 #청약일정"]
-        links = [f"{i}. {x['url']}" for i, x in enumerate(xs, 1) if x["url"]]
+        cap = [title, ""] + [f"{i}. {x['name']} ({x['area']} · {x['label']}, 접수 마감 {md(x['end'])})" for i, x in enumerate(xs, 1)]
+        cap += ["", "자격·일정은 청약홈 모집공고문을 기준으로 확인해 주세요.", LINK_LINE, f"{tag} #대구청약 #경북청약 #무순위청약 #청약일정"]
     else:
         raise ValueError(kind)
-    site = os.environ.get("SITE_URL", "").strip()
+    links = [f"{i}. {it['links'][0]['url']}" for i, it in enumerate(post_items, 1) if it["links"]]
     texts = ["\n".join(cap)]
     if links:
-        texts.append("원문 링크 (게시 전 확인용)\n" + "\n".join(links) + (f"\n\n사이트: {site}" if site else ""))
-    return pages[:10], texts
+        texts.append("원문 링크 (게시 전 확인용)\n" + "\n".join(links))
+    post = {"kind": kind, "title": title, "items": post_items}
+    return pages[:10], texts, post
 
 
 def main():
@@ -403,15 +542,19 @@ def main():
         if not args.no_send:
             notify_admin(msg)
         return 0
-    pages, texts = built
+    pages, texts, post = built
     from cards import render, send
+    from posts import record
     paths = render(pages, args.out)
     print(f"{kind}: 카드 {len(paths)}장 생성")
     if args.no_send:
         for t in texts:
             print("----\n" + t)
         return 0
-    return 0 if send(paths, texts) else 1
+    ok = send(paths, texts)
+    if ok:
+        record(args.data_dir, f"{now_kst():%Y-%m-%d}-{kind}", kind, post["title"], post["items"])
+    return 0 if ok else 1
 
 
 if __name__ == "__main__":

@@ -14,7 +14,7 @@ on:
         required: false
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   cards:
@@ -66,3 +66,14 @@ jobs:
           TELEGRAM_ADMIN_ID: ${{ secrets.TELEGRAM_ADMIN_ID }}
           NAME: ${{ steps.target.outputs.name }}
         run: python scripts/cards.py --data-dir data --name "$NAME"
+      - name: 게시물 원문 기록 저장
+        if: always()
+        working-directory: data
+        run: |
+          [ -d posts ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add posts
+          git diff --cached --quiet && exit 0
+          git commit -qm "게시물 원문 기록"
+          for i in 1 2 3 4 5; do git -c http.lowSpeedLimit=1000 -c http.lowSpeedTime=30 pull --rebase -q origin data && git -c http.lowSpeedLimit=1000 -c http.lowSpeedTime=30 push -q origin HEAD:data && break; sleep 15; done

@@ -95,7 +95,8 @@ def caption(b):
     slot = "오전" if b["slot"] == "am" else "오후"
     lines = [f"{day} {slot} 대구·경북 뉴스 {len(b['top'])} 📰", ""]
     lines += [f"{i}. {t['title']}" for i, t in enumerate(b["top"], 1)]
-    lines += ["", "자세한 내용은 각 언론사 원문을 확인해 주세요.", "#대구 #경북 #대구뉴스 #경북뉴스 #카드뉴스"]
+    lines += ["", "자세한 내용은 각 언론사 원문을 확인해 주세요.", "🔗 원문 링크는 프로필 링크 → '게시물 원문'에서 볼 수 있어요.",
+              "#대구 #경북 #대구뉴스 #경북뉴스 #카드뉴스 #오늘의대구경북"]
     return "\n".join(lines)
 
 
@@ -121,6 +122,9 @@ def render(pages, out):
         for i, content in enumerate(pages, 1):
             tab.set_content(content)
             tab.evaluate("document.fonts.ready")
+            # 사진이 있는 카드는 사진을 다 받은 뒤 찍는다 (최대 20초)
+            tab.evaluate("""() => Promise.race([new Promise(r => setTimeout(r, 20000)),
+                Promise.all([...document.images].map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; })))])""")
             # 글이 길어 넘치면 가운데 영역만 조금씩 줄인다.
             tab.evaluate("""() => { const m = document.querySelector('.mid'); let z = 1;
                 while (document.body.scrollHeight > 1350 && z > 0.5) { z -= 0.03; m.style.zoom = z; } }""")
@@ -178,7 +182,15 @@ def main():
     if args.no_send:
         return 0
     texts = [caption(b), check_notice(b) + "\n\n원문 링크\n" + source_links(b)]
-    return 0 if send(paths, texts) else 1
+    ok = send(paths, texts)
+    if ok:
+        from posts import record
+        day, wd = day_label(b)
+        items = [{"title": t["title"], "links": [{"label": s["press"], "url": s["url"]} for s in t.get("sources", [])
+                                                  if s["press"] not in PORTALS][:4]} for t in b["top"]]
+        record(args.data_dir, f"{name}-briefing", f"briefing-{b['slot']}",
+               f"{day}({wd}) {'아침' if b['slot'] == 'am' else '저녁'} 대구·경북 뉴스 {len(b['top'])}", items)
+    return 0 if ok else 1
 
 
 if __name__ == "__main__":

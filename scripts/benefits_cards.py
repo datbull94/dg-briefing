@@ -84,7 +84,8 @@ def caption(draft, today):
     lines = [f"{today.month}월 {today.day}일 대구·경북 신청 혜택 {len(draft['cards'])} 🎁", ""]
     lines += [f"{i}. {c['title']}" for i, c in enumerate(draft["cards"], 1)]
     lines += ["", "※ 신청 전 공고 원문에서 대상·기간을 꼭 확인하세요.",
-              "#대구지원금 #경북지원금 #지원금 #정부지원 #대구혜택 #경북혜택"]
+              "🔗 원문 링크는 프로필 링크 → '게시물 원문'에서 볼 수 있어요.",
+              "#대구지원금 #경북지원금 #지원금 #정부지원 #대구혜택 #경북혜택 #오늘의대구경북"]
     return "\n".join(lines)
 
 
@@ -123,7 +124,16 @@ def main():
     print(f"카드 {len(paths)}장 생성")
     if args.no_send:
         return 0
-    return 0 if news.send(paths, [caption(draft, today), notice(draft, items)]) else 1
+    ok = news.send(paths, [caption(draft, today), notice(draft, items)])
+    if ok:
+        from posts import record
+        data_dir = os.path.dirname(os.path.dirname(os.path.abspath(args.items)))
+        name = os.path.splitext(os.path.basename(args.draft))[0]
+        recs = [{"title": c.get("title") or items[c["key"]].get("title", ""),
+                 "links": [{"label": items[c["key"]].get("agency") or "공고 원문", "url": items[c["key"]].get("url") or ""}]}
+                for c in draft["cards"]]
+        record(data_dir, f"benefits-{name}", "benefits", f"{today.month}월 {today.day}일 대구·경북 신청 혜택 {len(recs)}", recs)
+    return 0 if ok else 1
 
 
 def sample(draft, items, today, args):
