@@ -298,8 +298,13 @@ def traffic_page(i, n, x):
            + (f"<div class=wh><b>언제</b>{e(when)}</div>" if when else "") + "</div></div>"
            + f"<h2>{e(x['title'])}</h2>" + (f"<p class=body>{e(x['summary'])}</p>" if x["summary"] else ""))
     page = doc(t, "light", BRAND, f"{i} / {n}", mid, "출처: " + ", ".join(x["press"][:3]))
-    page = page.replace("<div class=mid>", "<div class='mid tops'>", 1)  # 글은 위에서 시작, 아래는 그림 자리
-    return page.replace("<div class=foot>", f"<div class=deco>{art('traffic', t)}</div><div class=foot>", 1)
+    return decorate(page, "traffic")
+
+
+def decorate(page, kind):
+    """글은 위에서 시작하고, 아래 빈 곳에 콘텐츠 그림을 옅게 깐다."""
+    page = page.replace("<div class=mid>", "<div class='mid tops'>", 1)
+    return page.replace("<div class=foot>", f"<div class=deco>{art(kind, THEMES[kind])}</div><div class=foot>", 1)
 
 
 def end_page(kind, msg, note):
@@ -388,6 +393,9 @@ def data_deadline(data_dir):
             continue
         end = date.fromisoformat(it["end"])
         if today <= end <= today + timedelta(days=14):
+            facts = dict(benefit_facts(it))
+            if "지원" not in facts and "대상" not in facts:  # 개인이 받는 혜택으로 보기 어려운 사업
+                continue
             out.append({**it, "end_d": end, "left": (end - today).days})
     out.sort(key=lambda x: (x["end_d"], -(x.get("views") or 0)))
     return out[:8]
@@ -559,6 +567,69 @@ def clean(text, limit):
     return t if len(t) <= limit else t[:limit].rsplit(" ", 1)[0] + "…"
 
 
+AMOUNT = re.compile(r"((?:월|연|1일|하루|1인당|1인|가구당|최대|1회)\s?(?:최대\s?)?)?(\d[\d,]*(?:\.\d+)?\s?(?:천만|백만|만|억)?\s?원)(\s?(?:이내|한도))?")
+FORMS = re.compile(r"(지역사랑상품권|[가-힣]{2,4}사랑(?:상품권|카드)?|온누리상품권|상품권|바우처|현금|포인트)")
+STATUS = ["전세사기 피해자", "북한이탈주민", "신혼부부", "임산부", "출산가정", "한부모", "다자녀", "청년", "어르신", "노인", "장애인",
+          "농업인", "어업인", "소상공인", "자영업자", "대학생", "근로자", "저소득", "기초생활수급자", "차상위"]
+HOW = {"정부24온라인신청": "정부24 온라인", "온라인신청": "온라인", "방문신청": "방문", "우편신청": "우편", "전화신청": "전화",
+       "팩스신청": "팩스", "이메일신청": "이메일"}
+
+
+def _plain(t):
+    t = re.sub(r"[□■○●◦∘⦁•ㅇ※◆◇▶☞*]", " ", t or "")
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def benefit_facts(x):
+    """공고 원문을 자르지 않고, 핵심만 뽑아 짧은 구절로 만든다. 못 뽑으면 그 줄은 빼고 지어내지 않는다."""
+    body = _plain((x.get("summary") or "") + " " + (x.get("content") or ""))
+    rows = []
+    # 지원: 금액 + 횟수 + 지급 형태
+    m = AMOUNT.search(body)
+    if m:
+        amt = ((m.group(1) or "") + m.group(2).replace(" ", "") + (m.group(3) or "")).strip()
+        extra = []
+        days = re.search(r"최대\s?(\d{1,3})\s?일", body)
+        if days and amt.startswith(("1일", "하루")):
+            extra.append(f"최대 {days.group(1)}일")
+        if "1회" in body and "1회" not in amt:
+            extra.append("1회")
+        f = FORMS.search(body)
+        if f:
+            form = f.group(1)
+            extra.append(form + "상품권" if form.endswith("사랑") else form)
+        rows.append(("지원", amt + (f" ({', '.join(extra)})" if extra else "")))
+    else:
+        sm = _plain(x.get("summary"))
+        if sm and len(sm) <= 40 and re.search(r"(지원|제공|감면|지급|운영|대여|할인|면제|보조|\))$", sm):
+            rows.append(("지원", sm))
+    # 대상: 거주지 · 나이 · 자격
+    tgt = _plain(x.get("target")) or body
+    parts = []
+    r = re.search(r"([가-힣]{2,6}(?:광역시|특별시|시|군|구))\s?(?:에\s?)?(?:주민등록|거주|주소)", tgt)
+    if r:
+        parts.append(f"{r.group(1)} 거주")
+    a = re.search(r"(\d{1,2})\s?[~∼\-]\s?(\d{1,2})\s?세", tgt) or re.search(r"만?\s?(\d{1,2})\s?세\s?(이상|이하|미만)", tgt)
+    if a:
+        parts.append(f"{a.group(1)}~{a.group(2)}세" if a.group(2).isdigit() else f"{a.group(1)}세 {a.group(2)}")
+    st = [w for w in STATUS if w in (x.get("title", "") + " " + tgt)]
+    parts += st[:2]
+    if parts:
+        rows.append(("대상", " · ".join(dict.fromkeys(parts))))
+    # 신청 방법
+    hows = [HOW.get(h.strip(), "") for h in (x.get("how") or "").split("||")]
+    hows = [h for h in dict.fromkeys(hows) if h]
+    if hows:
+        rows.append(("신청", " · ".join(hows)))
+    # 문의: 첫 번째 '부서/번호'
+    ph = (x.get("phone") or "").split("||")[0]
+    if "/" in ph:
+        dept, num = ph.rsplit("/", 1)
+        dept = dept.split()[-1] if dept.split() else dept
+        rows.append(("문의", f"{dept} {num.strip()}"))
+    return rows
+
+
 def build(kind, data_dir):
     """(카드 HTML 목록, 텔레그램 글 목록, 게시물 원문 기록)을 돌려준다. 보낼 것이 없으면 None."""
     today = now_kst().date()
@@ -613,11 +684,11 @@ def build(kind, data_dir):
         pages = [cover(kind, "놓치면 손해", "곧<br>마감되는<br>혜택", f"2주 안에 신청이 끝나는 {len(xs)}건", [x["title"] for x in xs], when)]
         for i, x in enumerate(xs, 1):
             dd = "오늘 마감" if x["left"] == 0 else f"D-{x['left']}"
-            pages.append(item_page(kind, i, len(xs), f"{x.get('field') or '지원'} · {x['region']}", x["title"], dday=dd,
-                                   rows=[("마감", f"{md(x['end_d'])}({WD[x['end_d'].weekday()]})"), ("기관", x.get("agency", "")),
-                                         ("지원 내용", clean(x.get("content"), 58)), ("대상", clean(x.get("target"), 58)),
-                                         ("신청", clean(x.get("how"), 30))],
-                                   foot="공공데이터(정부24) 기준 · 자세한 조건은 원문에서 확인"))
+            src = {"gov24": "정부24", "youthcenter": "온통청년"}.get(x.get("source"), "공공데이터")
+            foot = " · ".join(v for v in (x.get("agency"), f"{src} 기준", "자세한 조건은 원문에서 확인") if v)
+            rows = [("마감", f"{md(x['end_d'])}({WD[x['end_d'].weekday()]})")] + benefit_facts(x)
+            page = item_page(kind, i, len(xs), f"{x.get('field') or '지원'} · {x['region']}", x["title"], dday=dd, rows=rows, foot=foot)
+            pages.append(decorate(page, kind) if len(rows) <= 3 else page)  # 내용이 짧을 때만 아래 그림으로 채움
             post_items.append({"title": x["title"], "links": [{"label": x.get("agency") or "원문", "url": x["url"]}] if x.get("url") else []})
         pages.append(end_page(kind, "필요한 분께<br>공유해 주세요", "신청 조건과 서류는 기관마다 다릅니다. 원문에서 꼭 확인해 주세요."))
         cap = [title, ""] + [f"{i}. {x['title']} ({md(x['end_d'])} 마감, {x.get('agency', '')})" for i, x in enumerate(xs, 1)]
