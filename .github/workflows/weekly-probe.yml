@@ -1,0 +1,53 @@
+name: 주간 콘텐츠 데이터 살펴보기
+
+# 행사·청약 API 응답 모양을 preview 브랜치에 저장한다 (키는 저장하지 않음).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: 받아 보기
+        env:
+          KEY: ${{ secrets.DATA_GO_KR_KEY }}
+        run: |
+          mkdir -p out && cd out
+          python3 - <<'PY'
+          import os, json, urllib.parse, urllib.request, datetime
+          key = urllib.parse.unquote(os.environ["KEY"].strip())
+          def get(url, params):
+              q = urllib.parse.urlencode({**params, "serviceKey": key})
+              try:
+                  with urllib.request.urlopen(url + "?" + q, timeout=30) as r:
+                      return json.loads(r.read().decode("utf-8"))
+              except urllib.error.HTTPError as e:
+                  return {"error": e.code, "body": e.read(300).decode("utf-8", "replace")}
+          today = datetime.date.today()
+          base = {"MobileOS": "ETC", "MobileApp": "todaydg", "_type": "json"}
+          fest = get("https://apis.data.go.kr/B551011/KorService2/searchFestival2", {**base, "numOfRows": 500, "pageNo": 1, "eventStartDate": (today - datetime.timedelta(days=90)).strftime("%Y%m%d")})
+          items = ((fest.get("response", {}).get("body", {}).get("items") or {}).get("item")) or []
+          local = [i for i in items if str(i.get("addr1", "")).startswith(("대구", "경상북도", "경북"))]
+          json.dump({"total": fest.get("response", {}).get("body", {}).get("totalCount"), "local": local}, open("festivals.json", "w"), ensure_ascii=False, indent=1)
+          details = []
+          for it in local[:4]:
+              d = get("https://apis.data.go.kr/B551011/KorService2/detailCommon2", {**base, "contentId": it["contentid"]})
+              details.append(d)
+          json.dump(details, open("festival_details.json", "w"), ensure_ascii=False, indent=1)
+          for name, url in [("remndr", "getRemndrLttotPblancDetail"), ("apt", "getAPTLttotPblancDetail"), ("opt", "getOPTLttotPblancDetail")]:
+              r = get(f"https://api.odcloud.kr/api/ApplyhomeInfoDetailSvc/v1/{url}", {"page": 1, "perPage": 3})
+              json.dump(r, open(f"housing_{name}.json", "w"), ensure_ascii=False, indent=1)
+          print("local festivals", len(local))
+          PY
+      - name: preview 브랜치에 저장
+        working-directory: out
+        run: |
+          git init -q -b preview
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm "주간 데이터 살펴보기"
+          git push -f -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" preview
