@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-20-weekend",
+  "kind": "weekend",
+  "label": "주말 행사",
+  "title": "이번 주말(12월 19일(토) ~ 12월 20일(일)) 대구·경북 축제·행사",
+  "date": "2026-12-20",
+  "createdAt": "2026-12-20T11:18:37+09:00",
+  "items": [
+    {
+      "title": "영주로와 시간여행 페스타",
+      "links": [
+        {
+          "label": "대한민국 구석구석",
+          "url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=4258191"
+        }
+      ]
+    },
+    {
+      "title": "2026 럭키칠곡 크리스마스 마켓",
+      "links": [
+        {
+          "label": "행사 홈페이지",
+          "url": "https://www.instagram.com/chilgokctf"
+        },
+        {
+          "label": "대한민국 구석구석",
+          "url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=4153641"
+        }
+      ]
+    },
+    {
+      "title": "수성빛예술제",
+      "links": [
+        {
+          "label": "행사 홈페이지",
+          "url": "https://sslaf.kr/"
+        },
+        {
+          "label": "대한민국 구석구석",
+          "url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=2641128"
+        }
+      ]
+    },
+    {
+      "title": "도민화합 새해맞이 타종식",
+      "links": [
+        {
+          "label": "행사 홈페이지",
+          "url": "https://ydstay.kr/"
+        },
+        {
+          "label": "대한민국 구석구석",
+          "url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=4278637"
+        }
+      ]
+    }
+  ]
+}
