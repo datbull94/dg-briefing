@@ -331,6 +331,12 @@ def first_sentence(text, limit=130):
     return s1 if len(s1) <= limit else ""
 
 
+def first_phone(raw):
+    """'054-631-2999<br>02-2135-8505' 처럼 여러 번호가 붙어 오면 첫 번호만."""
+    m = re.search(r"\d{2,4}-\d{3,4}-\d{4}", re.sub(r"<[^>]+>", " ", raw or ""))
+    return m.group(0) if m else re.sub(r"<[^>]+>", " ", raw or "").strip()[:20]
+
+
 def festival_detail(cid):
     base = {"MobileOS": "ETC", "MobileApp": "todaydg", "_type": "json"}
     try:
@@ -372,7 +378,7 @@ def data_weekend():
         parts = addr.split()
         row = {"title": it.get("title", "").strip(), "addr": addr,
                "place": " ".join(parts[:2]).replace("경상북도", "경북").replace("대구광역시", "대구"),
-               "start": s, "end": en, "tel": it.get("tel", ""), "id": it.get("contentid"),
+               "start": s, "end": en, "tel": first_phone(it.get("tel", "")), "id": it.get("contentid"),
                # 공공누리 유형이 확인된 사진만 쓴다 (제1·제3유형: 출처 표시하면 사용 가능)
                "img": (it.get("firstimage") or "") if it.get("cpyrhtDivCd") in ("Type1", "Type3") else ""}
         if s <= sun and en >= sat:
