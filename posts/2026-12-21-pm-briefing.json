@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-21-pm-briefing",
+  "kind": "briefing-pm",
+  "label": "저녁 뉴스",
+  "title": "12월 21일(월) 저녁 대구·경북 뉴스 5",
+  "date": "2026-12-21",
+  "createdAt": "2026-12-21T17:27:47+09:00",
+  "items": [
+    {
+      "title": "대구 수성구 횡단보도 10대 여학생 레미콘 트럭 사고로 사망",
+      "links": [
+        {
+          "label": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261221_0003918118"
+        },
+        {
+          "label": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261221136500053"
+        }
+      ]
+    },
+    {
+      "title": "LG이노텍 1조492억 원 신공장 투자, 구미 유력",
+      "links": [
+        {
+          "label": "대구일보",
+          "url": "https://www.idaegu.com/news/articleView.html?idxno=667847"
+        }
+      ]
+    },
+    {
+      "title": "대구 팔공산·비슬산 일대 고도지구 폐지, 4층까지 건축 가능",
+      "links": [
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=734796"
+        },
+        {
+          "label": "경북신문",
+          "url": "https://www.kbsm.net/news/view.php?idx=546956"
+        },
+        {
+          "label": "대경일보",
+          "url": "https://www.dkilbo.com/news/articleView.html?idxno=565315"
+        },
+        {
+          "label": "국제뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VVEZVcEJib256Q0JtRlU0QWExaUFad3NLQU9NUGl4WGZmdXBaSkNEYmFIV1FDQWhfVlc3TEs3SmRkbzlRRTF4Z19SMVh0TE42SXNDTHdmUzdDY1JOTzNsdU9LSzE5VU9rbG5xSDRR?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "대구시 내년 의료급여 진료비 1조286억 원 편성",
+      "links": [
+        {
+          "label": "브레이크뉴스",
+          "url": "http://dk.breaknews.com/sub_read.html?uid=215698"
+        },
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095068"
+        },
+        {
+          "label": "서울파이낸스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaclpqa1VkMHVuaVBEYVM1WUhlVG9RREVQY3hMOTdFcTM0b3VXWlE0Vi1relg1UGRIcFprTS01WkdHYjVRRHBhTjc0WmREOTZ2NDlTZFZOWEU3WHNCWUY0MnpOblV3dGI2VXc?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "추경호 대구시장 \"돔구장 유치 끝까지 총력\"",
+      "links": [
+        {
+          "label": "브레이크뉴스",
+          "url": "http://dk.breaknews.com/sub_read.html?uid=215681"
+        },
+        {
+          "label": "경북신문",
+          "url": "https://www.kbsm.net/news/view.php?idx=546965"
+        },
+        {
+          "label": "대경일보",
+          "url": "https://www.dkilbo.com/news/articleView.html?idxno=565314"
+        },
+        {
+          "label": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHU21peC1TUGJRV0ZIQ3hXMUQ5ZWhIREsyaGYtWjR0SGpOZlFPR1VFTlRMb19TdFFtYnNGN0w1bXFDZ2N3dFBQaGdTSE95QzlXU0ZfQU5DN0RMelXSAWBBVV95cUxOTTlzazQzaV9lMF9Hb2s1ckc0SDYzX1ZyV3NRdzFoR2pHb055aDE3N0p1SGFuSUczZUlxTzNPM0NUbEVWS1pPNTFpRjdfc3dma2xWY2x2eUdPSWhFMmZVM0M?oc=5"
+        }
+      ]
+    }
+  ]
+}
