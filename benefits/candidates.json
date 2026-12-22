@@ -1,5 +1,5 @@
 {
-  "today": "2026-12-22",
+  "today": "2026-12-23",
   "deadline": [
     {
       "source": "gov24",
@@ -18,7 +18,7 @@
       "region": "경북",
       "views": 756,
       "pool": "deadline",
-      "days_left": 9
+      "days_left": 8
     },
     {
       "source": "youthcenter",
@@ -37,7 +37,7 @@
       "region": "대구",
       "views": "",
       "pool": "deadline",
-      "days_left": 9
+      "days_left": 8
     },
     {
       "source": "youthcenter",
@@ -56,7 +56,7 @@
       "region": "대구",
       "views": "",
       "pool": "deadline",
-      "days_left": 9
+      "days_left": 8
     },
     {
       "source": "youthcenter",
@@ -75,7 +75,7 @@
       "region": "경북",
       "views": "",
       "pool": "deadline",
-      "days_left": 9
+      "days_left": 8
     },
     {
       "source": "youthcenter",
@@ -94,7 +94,7 @@
       "region": "경북",
       "views": "",
       "pool": "deadline",
-      "days_left": 9
+      "days_left": 8
     },
     {
       "source": "youthcenter",
@@ -113,7 +113,7 @@
       "region": "경북",
       "views": "",
       "pool": "deadline",
-      "days_left": 9
+      "days_left": 8
     },
     {
       "source": "youthcenter",
@@ -132,7 +132,7 @@
       "region": "경북",
       "views": "",
       "pool": "deadline",
-      "days_left": 9
+      "days_left": 8
     },
     {
       "source": "youthcenter",
@@ -151,7 +151,7 @@
       "region": "경북",
       "views": "",
       "pool": "deadline",
-      "days_left": 9
+      "days_left": 8
     }
   ],
   "upcoming": [
