@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-22-pm-briefing",
+  "kind": "briefing-pm",
+  "label": "저녁 뉴스",
+  "title": "12월 22일(화) 저녁 대구·경북 뉴스 5",
+  "date": "2026-12-22",
+  "createdAt": "2026-12-22T17:28:15+09:00",
+  "items": [
+    {
+      "title": "대구시, 개인택시조합 예산 의혹 조사 착수",
+      "links": [
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=734967"
+        },
+        {
+          "label": "브레이크뉴스",
+          "url": "http://dk.breaknews.com/sub_read.html?uid=215713"
+        },
+        {
+          "label": "펜앤마이크",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Jd1YyMzl4UUduT0JZc3JibTltT3F1VzNsajYxRUNCTUpRQkVNTXNON0dLSF96MXlENVpia3JsQTBPQjkteVE3NWpIaXV5bnFybjRBd1lDZHZZWl9JZ0puVXZsWThFYUhaMmdn0gFvQVVfeXFMUHlnWnphc3NLVFM1bENfdm0yV3dlZTNOcU9LcFpRRHo5M3c1UWx3UFFyNHR0WE5DMXBicDEzbHhFOUMxQmJOTkp1WTlzYXk2U09vU3dOX3lhbmRPbjBNR3p5eWxZaDBxZW4xc1FzS3ZN?oc=5"
+        },
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095273"
+        }
+      ]
+    },
+    {
+      "title": "대구 순환선·광역철도 4개 사업 시행계획에 반영",
+      "links": [
+        {
+          "label": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261222160200053"
+        },
+        {
+          "label": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261222_0003919902"
+        },
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095218"
+        },
+        {
+          "label": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026122209481992059"
+        }
+      ]
+    },
+    {
+      "title": "대경선 원대역 신설, 2027년 착공",
+      "links": [
+        {
+          "label": "데일리대구경북뉴스",
+          "url": "https://www.dailydgnews.com/news/article.html?no=273368"
+        },
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=734997"
+        },
+        {
+          "label": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026122216071554301"
+        }
+      ]
+    },
+    {
+      "title": "영호남 지자체, 무주~대구 고속도로 공동 대응",
+      "links": [
+        {
+          "label": "브레이크뉴스",
+          "url": "http://dk.breaknews.com/sub_read.html?uid=215741"
+        },
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=734969"
+        },
+        {
+          "label": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026122215274054152"
+        },
+        {
+          "label": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83RWx1WTQ3VHUzM2xtREJ0UGJwWEMxRml5QmIwZTAyZ25yd29vVW1YQjZEMWtYdnlCLXBKczFhb1FzX25hZXo0OGhNZjlFRW9qdDVHNlc3TU9UUVlfWXBENtIBeEFVX3lxTE1FMVQ0ZEFfQ3JVVzZySldXUVN2dUdHLTZpZmNPd3A4LWlRalhiMWYwNmlqQTZfT0FnTnBLNXFNSy10VXZPTVVRYlFFSTlkTHI4VW1DRktjTnpMbUFDZDZHWUh2QXVva3pXZnc4aEZZY2lRTDhvNHplSw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "포항 흥해 펜타시티에 창고형 할인점 입점 전망",
+      "links": [
+        {
+          "label": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026122214392480840"
+        }
+      ]
+    }
+  ]
+}
