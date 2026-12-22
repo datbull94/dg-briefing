@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-23-am-briefing",
+  "kind": "briefing-am",
+  "label": "아침 뉴스",
+  "title": "12월 23일(수) 아침 대구·경북 뉴스 5",
+  "date": "2026-12-23",
+  "createdAt": "2026-12-23T07:27:53+09:00",
+  "items": [
+    {
+      "title": "산업용 전기요금 4월부터 지역 차등, 대구·경북 최대 16.4원 인하",
+      "links": [
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095338"
+        },
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=735046"
+        }
+      ]
+    },
+    {
+      "title": "대법원장 탄핵소추 반발, 경북대·영남대 이어 포항 대학까지 집단행동",
+      "links": [
+        {
+          "label": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026122218055563426"
+        },
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095308"
+        }
+      ]
+    },
+    {
+      "title": "경주 초·중학교, 학생·학부모 개인정보 노출 감사에서 적발",
+      "links": [
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=735029"
+        }
+      ]
+    },
+    {
+      "title": "대경선 원대역 내년 9월 착공, 2029년 12월 준공 목표",
+      "links": [
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095337"
+        }
+      ]
+    },
+    {
+      "title": "경주 외동2산단 등 노후산단 3곳 재생사업 선정, 844억원 투입",
+      "links": [
+        {
+          "label": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261222148700003"
+        },
+        {
+          "label": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6YzZZY1RtZU1INVNEV1BQNUwtQ3JyNUZrakpqVjhLdFZsT25HbVNoblhOUGtWcE5la2VQTlAxY0szVk1ELXpMUjlxM2xnQnlaRXc?oc=5"
+        },
+        {
+          "label": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpeG5UOWl3RVF1OTloSnpTblVBZ1p0S2hCd19JYm9wcjNiMzNoZ0c1S3NlMFdRRTN2ZElvMGpLcWN3RHY5Z2VEXzhSLWhTWFgtRFJXNzNqcHI1dl9xVDhJT1hYZWRfUnhtSnc?oc=5"
+        },
+        {
+          "label": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95SnhfZ3VWZ0hNYnpEYm45WlZRYU8zZ0hNa0FLdzBvZjdaVVZUX19uZTBxU2VFakJhanFhT0tZbTFsRDN6aTBKOWRwdFB2eXBMMjQydndQLVR1dw?oc=5"
+        }
+      ]
+    }
+  ]
+}
