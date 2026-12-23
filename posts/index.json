@@ -1,5 +1,13 @@
 [
   {
+    "id": "2026-12-23-traffic",
+    "kind": "traffic",
+    "label": "교통",
+    "title": "이번 주 대구·경북 교통 바뀌는 것 6가지",
+    "date": "2026-12-23",
+    "file": "2026-12-23-traffic.json"
+  },
+  {
     "id": "2026-12-23-am-briefing",
     "kind": "briefing-am",
     "label": "아침 뉴스",
