@@ -1,0 +1,95 @@
+{
+  "id": "2026-12-23-pm-briefing",
+  "kind": "briefing-pm",
+  "label": "저녁 뉴스",
+  "title": "12월 23일(수) 저녁 대구·경북 뉴스 5",
+  "date": "2026-12-23",
+  "createdAt": "2026-12-23T17:28:06+09:00",
+  "items": [
+    {
+      "title": "2차 공공기관 이전 확정, 대구·경북 20곳 이동",
+      "links": [
+        {
+          "label": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yeXZYZ29OcW41eHFaOTQ0TmtsNHRwWUNOUm05M0h0LWtCb1B0dUxQZE15UGxRY2hwdm5xQ2FKU2FwOVAzWG9JYnZzcG5DRVZEUEdCblZ1NTJuclHSAWBBVV95cUxOQmUwNXIxWDczMlBJT0l6Q25maEdFOGo2WGsta0dTOFlQYlRRQ2xYYWtwMGk0MDRTZUlHTFdJTDM0VXZ6TjdJR1gyQ212TVlDY3h0ZG5SQTFYQ1RuWnV4N20?oc=5"
+        },
+        {
+          "label": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fRzl5UnFKblNZUkRsTk9pckNhUkxSZnpYazNRZmJfR2Frd09WMFRTaFRKN3U4RlJWeUtjXzdYZThtVG5PNlV2a1pkWmg1Vjl4UEE?oc=5"
+        },
+        {
+          "label": "영남일보",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tMnZsMjFJbkZYVFVtSkd4eE9nMVVtNUc0cG1WUlJzMzZQV2lBV0cwX2NkMnhSQXo2c21oQllvTmx1WExOd0hNd2RmOExGZEJ2U0dubFNDSmZaZnZvVDVtR0MtVF9PSHVFRWs4?oc=5"
+        },
+        {
+          "label": "경북신문",
+          "url": "https://www.kbsm.net/news/view.php?idx=547373"
+        }
+      ]
+    },
+    {
+      "title": "포항 바이오매스 발전소 특혜 의혹, 감사원 감사 청구 추진",
+      "links": [
+        {
+          "label": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026122314574560150"
+        },
+        {
+          "label": "브레이크뉴스",
+          "url": "http://dk.breaknews.com/sub_read.html?uid=215751"
+        },
+        {
+          "label": "경북도민일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90SGUxa24yaVVUUy1MNHhrNEJncU0yOG5vMm1MVzhPclhGVFZzbEp4NEN3T2ExelV4M1FoZmk0dWEtR01PQzN2S3FtUDBzNnlFTEx3TkZONFFndGNUSzlveUpTRG5tX0RQWXc?oc=5"
+        },
+        {
+          "label": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wSFJfaGpUUjJuZk14cWVxZ2dibVh4dlZuTm5zT1BZclRKX0lYMng1REdEX0h5Rk9Db2ZfVmUwU09ydHlIYTdwZnEyUzFSaV9WWDkwWXhnVjA0T0FZSFVF?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "상주 통합청사 건립, 주민투표로 정한다",
+      "links": [
+        {
+          "label": "대경일보",
+          "url": "https://www.dkilbo.com/news/articleView.html?idxno=565662"
+        },
+        {
+          "label": "대구일보",
+          "url": "https://www.idaegu.com/news/articleView.html?idxno=667917"
+        }
+      ]
+    },
+    {
+      "title": "울릉군민 3천여 명 모여 여객선 공영제 요구",
+      "links": [
+        {
+          "label": "대구일보",
+          "url": "https://www.idaegu.com/news/articleView.html?idxno=667922"
+        },
+        {
+          "label": "브레이크뉴스",
+          "url": "http://dk.breaknews.com/sub_read.html?uid=215776"
+        },
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=735211"
+        }
+      ]
+    },
+    {
+      "title": "대구 지역주택조합 21곳 점검에서 27건 적발",
+      "links": [
+        {
+          "label": "경북신문",
+          "url": "https://www.kbsm.net/news/view.php?idx=547380"
+        },
+        {
+          "label": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026122315074826906"
+        }
+      ]
+    }
+  ]
+}

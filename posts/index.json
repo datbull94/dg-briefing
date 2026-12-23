@@ -1,5 +1,13 @@
 [
   {
+    "id": "2026-12-23-pm-briefing",
+    "kind": "briefing-pm",
+    "label": "저녁 뉴스",
+    "title": "12월 23일(수) 저녁 대구·경북 뉴스 5",
+    "date": "2026-12-23",
+    "file": "2026-12-23-pm-briefing.json"
+  },
+  {
     "id": "2026-12-23-traffic",
     "kind": "traffic",
     "label": "교통",
