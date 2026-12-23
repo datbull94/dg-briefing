@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-24-am-briefing",
+  "kind": "briefing-am",
+  "label": "아침 뉴스",
+  "title": "12월 24일(목) 아침 대구·경북 뉴스 5",
+  "date": "2026-12-24",
+  "createdAt": "2026-12-24T07:28:52+09:00",
+  "items": [
+    {
+      "title": "2차 공공기관 이전 확정…대구 8곳·경북 12곳",
+      "links": [
+        {
+          "label": "대구신문",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569379"
+        },
+        {
+          "label": "뉴스민",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLb2lWeldjd1FETjNRTkJKRTNHQTZjZElxcDZwWVZZeG9HRU1mMzA4cUpIR29GMDhSN1l3RE1Rc3VaeGIwbGJTalRhRWhtWDg?oc=5"
+        },
+        {
+          "label": "안동MBC",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XYmlYTUJPREVDU2tLZVlLUGpUX2cwb0ppM2tuaE1Bd3V4ZnlLVWRXRlZmVTZJazZQYkNZVkJwM1RzUng1S2ROV0RReUxuV21La3VsdFFiZHpMcHE3MTFwNldXaG12LXRw?oc=5"
+        },
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095497"
+        }
+      ]
+    },
+    {
+      "title": "대구가톨릭대의료원 노사, 파업 한 달 만에 잠정 합의",
+      "links": [
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095507"
+        }
+      ]
+    },
+    {
+      "title": "포항시의회, 폭언 의원에 출석정지 30일",
+      "links": [
+        {
+          "label": "경상매일신문",
+          "url": "https://www.ksmnews.co.kr/news/view.php?idx=634767"
+        },
+        {
+          "label": "경북신문",
+          "url": "https://www.kbsm.net/news/view.php?idx=547390"
+        }
+      ]
+    },
+    {
+      "title": "경북도, 내년 통합돌봄 예산 285억원으로 확대",
+      "links": [
+        {
+          "label": "경상매일신문",
+          "url": "https://www.ksmnews.co.kr/news/view.php?idx=634755"
+        },
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095480"
+        },
+        {
+          "label": "데일리대구경북뉴스",
+          "url": "https://www.dailydgnews.com/news/article.html?no=273504"
+        }
+      ]
+    },
+    {
+      "title": "KEC, 구미에 최대 5000억 투자해 반도체 파운드리 추진",
+      "links": [
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095513"
+        },
+        {
+          "label": "국제뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UWW5KN2JZdXZlQy1yYUlHcEZLUzFqWE15c2tiTHJidWk3NUpNOGZQRVo2by1HTEVSTFlDMTNzTndheDh3SU1OUmdNSGpYZmVpdXRRTG5TZzV1QWZUdXVmTV9aQzc5S0hYYzdLVTln?oc=5"
+        }
+      ]
+    }
+  ]
+}
