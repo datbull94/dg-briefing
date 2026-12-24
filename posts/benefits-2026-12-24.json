@@ -1,0 +1,64 @@
+{
+  "id": "benefits-2026-12-24",
+  "kind": "benefits",
+  "label": "혜택",
+  "title": "12월 24일 대구·경북 신청 혜택 6",
+  "date": "2026-12-24",
+  "createdAt": "2026-12-24T10:45:35+09:00",
+  "items": [
+    {
+      "title": "경북 신혼부부 임차보증금 이자지원",
+      "links": [
+        {
+          "label": "경상북도",
+          "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001982&bnefType=all&svcId=647000000126"
+        }
+      ]
+    },
+    {
+      "title": "경주시 출산축하금·출산장려금",
+      "links": [
+        {
+          "label": "경상북도 경주시",
+          "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001299&bnefType=all&svcId=505000000103"
+        }
+      ]
+    },
+    {
+      "title": "경북 한부모가족 지원",
+      "links": [
+        {
+          "label": "경상북도",
+          "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000708&bnefType=all&svcId=647000000105"
+        }
+      ]
+    },
+    {
+      "title": "대구 건강이음 서비스",
+      "links": [
+        {
+          "label": "대구광역시 달성군",
+          "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809916&bnefType=all&svcId=348000000400"
+        }
+      ]
+    },
+    {
+      "title": "달성군 시설원예 친환경농자재 지원",
+      "links": [
+        {
+          "label": "대구광역시 달성군",
+          "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002398&bnefType=all&svcId=348000000355"
+        }
+      ]
+    },
+    {
+      "title": "경북 어선장비 지원",
+      "links": [
+        {
+          "label": "경상북도 경주시",
+          "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004386&bnefType=all&svcId=505000000113"
+        }
+      ]
+    }
+  ]
+}

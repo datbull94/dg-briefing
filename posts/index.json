@@ -1,5 +1,13 @@
 [
   {
+    "id": "benefits-2026-12-24",
+    "kind": "benefits",
+    "label": "혜택",
+    "title": "12월 24일 대구·경북 신청 혜택 6",
+    "date": "2026-12-24",
+    "file": "benefits-2026-12-24.json"
+  },
+  {
     "id": "2026-12-24-am-briefing",
     "kind": "briefing-am",
     "label": "아침 뉴스",
