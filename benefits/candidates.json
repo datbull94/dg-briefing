@@ -1,5 +1,5 @@
 {
-  "today": "2026-12-24",
+  "today": "2026-12-25",
   "deadline": [
     {
       "source": "gov24",
@@ -18,7 +18,7 @@
       "region": "경북",
       "views": 756,
       "pool": "deadline",
-      "days_left": 7
+      "days_left": 6
     },
     {
       "source": "youthcenter",
@@ -37,7 +37,7 @@
       "region": "대구",
       "views": "",
       "pool": "deadline",
-      "days_left": 7
+      "days_left": 6
     },
     {
       "source": "youthcenter",
@@ -56,7 +56,7 @@
       "region": "대구",
       "views": "",
       "pool": "deadline",
-      "days_left": 7
+      "days_left": 6
     },
     {
       "source": "youthcenter",
@@ -75,7 +75,7 @@
       "region": "경북",
       "views": "",
       "pool": "deadline",
-      "days_left": 7
+      "days_left": 6
     },
     {
       "source": "youthcenter",
@@ -94,7 +94,7 @@
       "region": "경북",
       "views": "",
       "pool": "deadline",
-      "days_left": 7
+      "days_left": 6
     },
     {
       "source": "youthcenter",
@@ -113,7 +113,7 @@
       "region": "경북",
       "views": "",
       "pool": "deadline",
-      "days_left": 7
+      "days_left": 6
     },
     {
       "source": "youthcenter",
@@ -132,7 +132,7 @@
       "region": "경북",
       "views": "",
       "pool": "deadline",
-      "days_left": 7
+      "days_left": 6
     },
     {
       "source": "youthcenter",
@@ -151,30 +151,10 @@
       "region": "경북",
       "views": "",
       "pool": "deadline",
-      "days_left": 7
+      "days_left": 6
     }
   ],
   "upcoming": [
-    {
-      "source": "gov24",
-      "id": "348000000355",
-      "title": "시설원예 친환경농자재 지원",
-      "summary": "농업인에게 시설원예 친환경농자재 구입 지원",
-      "target": "○ 농업인",
-      "content": "○ 달성군 관내에 주소지를 두고 실제 거주하면서 사업대상 읍·면 농지에서 시설원예작물을 재배하는 농업인에게 시설원예 친환경농자재 지원\r\n - 군비60%, 자부담 40%, 1동당 60천원, 최대 30동까지 지원",
-      "how": "방문신청",
-      "period_raw": "매년 공고기간(1~2월) 내 신청 ",
-      "start": "",
-      "end": "",
-      "type": "불명",
-      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002398&bnefType=all&svcId=348000000355",
-      "agency": "대구광역시 달성군",
-      "region": "대구",
-      "views": 971,
-      "pool": "upcoming",
-      "start_month": 1,
-      "needs_check": true
-    },
     {
       "source": "gov24",
       "id": "348000000373",
@@ -277,26 +257,6 @@
     },
     {
       "source": "gov24",
-      "id": "505000000113",
-      "title": "어선장비지원",
-      "summary": "어선에 안전장비 및 생산비 절감장비 지원",
-      "target": "○ 연안 5개 시·군에 어선등록을 필하고 주민등록상 도내 주소를 두고 있는 자의 어선",
-      "content": "○ 안전장비(자동소화장치,구명조끼,V-pass 등) 및 생산비 절감장비(양망기,산소발생기, 위성전화기 등) 지원\r\n - 보조 60% 자부담 40%",
-      "how": "방문신청",
-      "period_raw": "연초(1-2월)",
-      "start": "",
-      "end": "",
-      "type": "불명",
-      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004386&bnefType=all&svcId=505000000113",
-      "agency": "경상북도 경주시",
-      "region": "경북",
-      "views": 835,
-      "pool": "upcoming",
-      "start_month": 1,
-      "needs_check": true
-    },
-    {
-      "source": "gov24",
       "id": "505000000132",
       "title": "한우 사료자동급이기 지원",
       "summary": "사육환경개선 및 개체관리 강화로 한우농가 노동력 절감을 위한 한우 사료자동급이기 지원",
@@ -351,6 +311,46 @@
       "agency": "경상북도 김천시",
       "region": "경북",
       "views": 851,
+      "pool": "upcoming",
+      "start_month": 1,
+      "needs_check": true
+    },
+    {
+      "source": "gov24",
+      "id": "506000000106",
+      "title": "가축 재해보험 지원",
+      "summary": "축산농가에 가축재해보험료 지원",
+      "target": "○ 축산업 허가 등록한 관내 농가",
+      "content": "○ 풍재, 수재, 설해, 화재, 각종사고 및 질병 등으로 가축 피해 발생 대비한 보험제도 이용 시 보험료 지원 \r\n\r\n○ 도비 8.8%, 시군비 26.5%, 기타 65%(자부담 15%, 국비 50%)\r\n - 400만원 한도내에서 농가 보험료의 35% 지방비 지원\r\n\r\n○ 축종 : 16종(소, 돼지, 말, 닭, 오리, 꿩, 메추리, 칠면조, 사슴, 거위, 타조, 양, 오소리, 꿀벌, 토끼, 관상조)\r\n\r\n○ 가축재해보험 취급기관 : NH농협손보, KB손보, 한화손보, DB손보, 현대해상",
+      "how": "방문신청",
+      "period_raw": " - 주민센터 : 1월~2월경 사업장소재지 읍면동 신청",
+      "start": "",
+      "end": "",
+      "type": "불명",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002181&bnefType=all&svcId=506000000106",
+      "agency": "경상북도 김천시",
+      "region": "경북",
+      "views": 4467,
+      "pool": "upcoming",
+      "start_month": 1,
+      "needs_check": true
+    },
+    {
+      "source": "gov24",
+      "id": "506000000107",
+      "title": "농가주택 수리비지원",
+      "summary": "전입한 귀농인에게 영농기반 조성자금 지원",
+      "target": "○ 농업인이 아닌 자로 타 시군에서 5년이상 거주하다가 농업경영을 주목적으로 농촌지역에 가족이 전입한지 5년이 경과하지 않은 만65세 이하 귀농인",
+      "content": "○ 농가주택 수리비지원 : 귀농인이 농촌지역에 안정적으로 정착하여 영농에 종사할 수 있도록 주거환경 개선 지원\r\n - 주택 리모델링, 지붕 및 화장실 개량 등",
+      "how": "방문신청",
+      "period_raw": "1월",
+      "start": "",
+      "end": "",
+      "type": "불명",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002201&bnefType=all&svcId=506000000107",
+      "agency": "경상북도 김천시",
+      "region": "경북",
+      "views": 1139,
       "pool": "upcoming",
       "start_month": 1,
       "needs_check": true
@@ -492,25 +492,6 @@
     },
     {
       "source": "gov24",
-      "id": "647000000126",
-      "title": "경상북도 신혼부부 임차보증금 이자지원",
-      "summary": "신혼부부에게 주택 임차보증금 대출 이자 지원",
-      "target": "○ 신청대상\r\n - 신청시 부부가 도내 주민등록이 되어 있거나 본 사업 대출실행 후 1개월 이내 도내로 전입예정인 신혼부부           \r\n - 혼인신고일 기준 7년 이내 신혼부부 혹은 추천서 신청일로부터 3개월 이내 결혼예정인 예비신혼부부\r\n - 부부합산 연소득 8천만원 이하인 자\r\n ※ 정부, 공공기관 주거(비)지원(대출포함)을 받는 자 제외\r\n - 본인, 배우자,  직계비속 무주택자\r\n\r\n○ 대상주택\r\n - 경북도 관내 임차보증금 5억원 이하 주택   \r\n - 건축물 대장상 불법건축물이거나 근린생활시설등 주택이 아닌곳은 ",
-      "content": "○ 지원내용\r\n - 대출한도 : 최대 2억원(임차보증금의 90%이내)\r\n - 이자지원금리 : 최대 연2.5% 이하\r\n  ㆍ연소득에 따른 이자지원 금리 (5천만원 이하 1.5% / 5천만원 ~7천만원 1.0% / 7천만원 ~ 8천만원 0.5%)\r\n  ㆍ추가이자지원 금리 (1자녀 0.5% / 2자녀 1%)\r\n - 이자지원기간 : 최장 6년 이내\r\n  ㆍ기본지원 2년+자녀수 따라 최장 4년(2년씩 2회) 연장\r\n\r\n ※ 예산소진 시 서비스는 종료됩니다",
-      "how": "기타 온라인신청",
-      "period_raw": "상시신청",
-      "start": "",
-      "end": "",
-      "type": "상시",
-      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001982&bnefType=all&svcId=647000000126",
-      "agency": "경상북도",
-      "region": "경북",
-      "views": 7384,
-      "pool": "popular",
-      "note": ""
-    },
-    {
-      "source": "gov24",
       "id": "502000000212",
       "title": "지역화폐(포항사랑상품권)",
       "summary": "포항사랑상품권 구매자에게 5~10% 할인혜택 지원",
@@ -525,25 +506,6 @@
       "agency": "경상북도 포항시",
       "region": "경북",
       "views": 7133,
-      "pool": "popular",
-      "note": ""
-    },
-    {
-      "source": "gov24",
-      "id": "348000000400",
-      "title": "건강이음",
-      "summary": "○건강이음 서비스: 혈압, 혈당 등 건강측정, 체성분 검사, 기초체력 측정 등",
-      "target": "○ 20세 이상 지역주민 및 관내 직장을 둔 근로자",
-      "content": "○건강이음 서비스\r\n  - 혈압·혈당·콜레스테롤 등 측정\r\n  - 체성분 검사\r\n  - 기초체력 측정\r\n  - 낙상위험도 평가 등 측정 및 검사 후 전문가를 통한 개별 맞춤형 상담 및 등록·관리",
-      "how": "직접입력",
-      "period_raw": "상시신청",
-      "start": "",
-      "end": "",
-      "type": "상시",
-      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809916&bnefType=all&svcId=348000000400",
-      "agency": "대구광역시 달성군",
-      "region": "대구",
-      "views": 7015,
       "pool": "popular",
       "note": ""
     },
@@ -587,44 +549,6 @@
     },
     {
       "source": "gov24",
-      "id": "647000000105",
-      "title": "한부모가족 지원",
-      "summary": "저소득 한부모가족에게 월동연료비, 자립정착금 등 지원",
-      "target": "○ 기준 중위소득 65%이하 저소득 한부모가족",
-      "content": "○ 월동연료비(겨울철 난방비 월 10만원, 연 4회 현금 지원)\r\n\r\n○ 자립정착금(한부모시설 2년이상 거주후 퇴소시 세대당 500만원 현금 지원)\r\n\r\n○ 교복비(초·중·고등학생 입학 자녀 일시금 30만원 현금 지원)\r\n\r\n○ 청년한부모(만35~39세 이하) 자녀양육비 지원(만18세 미만 아동 월10만원 현금지원)",
-      "how": "방문신청",
-      "period_raw": "상시신청",
-      "start": "",
-      "end": "",
-      "type": "상시",
-      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000708&bnefType=all&svcId=647000000105",
-      "agency": "경상북도",
-      "region": "경북",
-      "views": 5927,
-      "pool": "popular",
-      "note": ""
-    },
-    {
-      "source": "gov24",
-      "id": "505000000103",
-      "title": "경주시 출산축하금 및 출산장려금 지원",
-      "summary": "출산가정에 출산축하금 및 출산장려금 지원",
-      "target": "○ 출생신고를 경주시로 하고 대상자녀의 출생일로부터 지원일까지 부 또는 모가 경주시에 주민등록을 두고 거주하는 가정\r\n※ 2021년 12월 31일 이전 출생아는 출생 해당년도 조례 적용(경주시 조례 제1548호, 2021.09.23.)",
-      "content": "○ 모든 출생아 출산축하금 20만원 지원\r\n\r\n○ 첫째자녀 월 12만원씩 25회 지원(300만원)\r\n\r\n○ 둘째자녀 월 20만원씩 25회 지원(500만원)\r\n\r\n○ 셋째자녀 이상 월 50만원씩 3년간 지원(1,800만원)",
-      "how": "방문신청",
-      "period_raw": "상시신청",
-      "start": "",
-      "end": "",
-      "type": "상시",
-      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001299&bnefType=all&svcId=505000000103",
-      "agency": "경상북도 경주시",
-      "region": "경북",
-      "views": 5773,
-      "pool": "popular",
-      "note": ""
-    },
-    {
-      "source": "gov24",
       "id": "502000000209",
       "title": "출산장려금 지원",
       "summary": "출생 영아를 위해 출산장려금 및 다자녀가정 특별양육지원금 지원",
@@ -639,6 +563,82 @@
       "agency": "경상북도 포항시",
       "region": "경북",
       "views": 5756,
+      "pool": "popular",
+      "note": ""
+    },
+    {
+      "source": "gov24",
+      "id": "348000000423",
+      "title": "EM생산 및 보급사업",
+      "summary": " 주민직접 용기 지참하여 직접 수령\r\n ",
+      "target": "달성군 주민",
+      "content": "○  EM생산 및 보급\r\n - 시기 : 2026년 2월~ 12월\r\n - 장소 : 8개 읍면행정복지센터 및 서재출장소\r\n - 보급 : 화원,다사,유가,옥포,현풍,구지(매주)/가창, 하빈(격주) *화원읍사무소 공사로 농협유통센터 2층, 논공출장소 공사에 따라 현재 미보급\r\n - 방법 : 주민이 직접 2리터 용기(생수통) 지참하여 수령",
+      "how": "방문신청",
+      "period_raw": "상시신청",
+      "start": "",
+      "end": "",
+      "type": "상시",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=810006&bnefType=all&svcId=348000000423",
+      "agency": "대구광역시 달성군",
+      "region": "대구",
+      "views": 5321,
+      "pool": "popular",
+      "note": ""
+    },
+    {
+      "source": "gov24",
+      "id": "627000000137",
+      "title": "태아기형아 검사비 지원",
+      "summary": "기준중위소득 150% 이하 임산부에게 태아기형아 검사비 지원",
+      "target": "기준중위소득 150%이하의 보건소 등록 임산부(11주~18주)",
+      "content": "태아기형아 검사비용 지원\r\n - 1차검사(임신 11~13주) : 본인부담금 중 1인당 5만원 이내(태반호르몬검사, 청밀초음파검사)\r\n - 2차검사(임신 16~18주) : 본인부담금 중 1인당 3만원 이내(쿼드검사, 정밀초음파검사)",
+      "how": "방문신청",
+      "period_raw": "상시신청",
+      "start": "",
+      "end": "",
+      "type": "상시",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003736&bnefType=all&svcId=627000000137",
+      "agency": "대구광역시",
+      "region": "대구",
+      "views": 5235,
+      "pool": "popular",
+      "note": ""
+    },
+    {
+      "source": "gov24",
+      "id": "343000000127",
+      "title": "생활공구 무료대여 서비스",
+      "summary": "생활공구 무료 대여",
+      "target": "○ 무료공구대여소가 비치된 동 주민 누구나",
+      "content": "○ 전동드릴 등 생활공구 무료 대여",
+      "how": "방문신청",
+      "period_raw": "상시신청",
+      "start": "",
+      "end": "",
+      "type": "상시",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=803805&bnefType=all&svcId=343000000127",
+      "agency": "대구광역시 서구",
+      "region": "대구",
+      "views": 5013,
+      "pool": "popular",
+      "note": ""
+    },
+    {
+      "source": "gov24",
+      "id": "505000000125",
+      "title": "경주사랑 장학금(경주시 전입대학생 생활안정 지원금)",
+      "summary": "타 지역 대학(원)생이 경주시 전입 및 관내 대학에 재학할 경우 생활안정 지원금을 지급 ",
+      "target": "○ 지원대상 ※3가지 조건 모두 충족\r\n  - 사업 시행일 2020년 1월 1일 이후, 경주시로 전입한 학생\r\n  - 전입일로부터 만 3년 이내에 주민등록상 경주시 거주 이력이 없어야 됨.\r\n  - 경주시 관내대학에 재학 중인 대학(원)생\r\n   \r\n○ 제외대상 : 군 복무 및 휴학생\r\n  - 기 신청자 중 복학할 시 대외소통협력관에서 조건 조회 후, 자동으로 지급 \r\n     대상자에 포함 됨.",
+      "content": "○ 사 업 명 : 경주사랑 장학금[전입 대학생 생활안정 지원금] 지원사업\r\n - 사업기간 : 2020. 1. ∼ \r\n - 지원대상 ※3가지 조건 모두 충족\r\n  ㆍ 사업 시행일 2020년 1월 1일 이후, 경주시로 전입한 학생\r\n  ㆍ 전입일로부터 만 3년 이내에 주민등록상 경주시 거주 이력이 없어야 됨.\r\n  ㆍ 경주시 관내대학에 재학 중인 대학(원)생\r\n\r\n  - 지원금액 :  연 40만원(학기별 20만원)\r\n  ㆍ 최초 전입자 : 지원금 신청일의 다음 달 말 일 경에 지급\r\n  ㆍ 계속 유지자 : 1학기(5월 말 기준) 6월 말 경에 지급 \r\n                              2학기(10월 말 기준) 11월 말 경에 지급\r\n\r\n - 지원방법 : 경주페이[정책발행금]\r\n  ㆍ 지급일 기준 지급 대상자가 사망 또는 다른 시‧군‧구로 전출한 경우에는 지급하지 아니함.\r\n  ㆍ 예산의 범위 내에서 지원함.\r\n  ㆍ 학기 기준 : 1학기 1월∼6월,  2학기 7월∼1",
+      "how": "정부24온라인신청||방문신청",
+      "period_raw": "상시신청",
+      "start": "",
+      "end": "",
+      "type": "상시",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=810338&bnefType=all&svcId=505000000125",
+      "agency": "경상북도 경주시",
+      "region": "경북",
+      "views": 5009,
       "pool": "popular",
       "note": ""
     }
