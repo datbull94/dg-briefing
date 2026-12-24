@@ -1,5 +1,13 @@
 [
   {
+    "id": "2026-12-24-weekend",
+    "kind": "weekend",
+    "label": "주말 행사",
+    "title": "이번 주말(12월 26일(토) ~ 12월 27일(일)) 대구·경북 축제·행사",
+    "date": "2026-12-24",
+    "file": "2026-12-24-weekend.json"
+  },
+  {
     "id": "benefits-2026-12-24",
     "kind": "benefits",
     "label": "혜택",
