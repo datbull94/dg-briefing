@@ -1,5 +1,13 @@
 [
   {
+    "id": "2026-12-25-am-briefing",
+    "kind": "briefing-am",
+    "label": "아침 뉴스",
+    "title": "12월 25일(금) 아침 대구·경북 뉴스 5",
+    "date": "2026-12-25",
+    "file": "2026-12-25-am-briefing.json"
+  },
+  {
     "id": "2026-12-24-pm-briefing",
     "kind": "briefing-pm",
     "label": "저녁 뉴스",

@@ -1,0 +1,71 @@
+{
+  "id": "2026-12-25-am-briefing",
+  "kind": "briefing-am",
+  "label": "아침 뉴스",
+  "title": "12월 25일(금) 아침 대구·경북 뉴스 5",
+  "date": "2026-12-25",
+  "createdAt": "2026-12-25T07:28:02+09:00",
+  "items": [
+    {
+      "title": "TK 대학가 28~30일 학생총회, 대법원장 탄핵 반대",
+      "links": [
+        {
+          "label": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026122420434324283"
+        },
+        {
+          "label": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261224141551053"
+        },
+        {
+          "label": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVTBob0F2OTNhbHJvSGJ0SnNBSzRMTG5EYzVpdWg5MExnZVlJZEJqQ0xfNjFKbEZlRGRnb3NIQUlMOHJDZUFEODRHRC1XOUlpelJHNVZ5SU9UM3B5UVJMVHNHbzlVbU1pZXZGWEhrN1hJZE96eU10Y2s1ZWNkeGZKTm1Wd3JsQQ?oc=5"
+        },
+        {
+          "label": "경상매일신문",
+          "url": "https://www.ksmnews.co.kr/news/view.php?idx=634814"
+        }
+      ]
+    },
+    {
+      "title": "상급종합병원 재지정, 경북은 이번에도 한 곳도 없어",
+      "links": [
+        {
+          "label": "경북신문",
+          "url": "https://www.kbsm.net/news/view.php?idx=547465"
+        },
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=735314"
+        }
+      ]
+    },
+    {
+      "title": "성탄절 연휴 대구·경북 영하 13도 한파",
+      "links": [
+        {
+          "label": "대구신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXbGVTc1dlcHNMbkhGZk9mMllaOXd3M2UyQXV6VUxlY0pZMVlFajhfZ1pLT28xY0RyamN6QWxJQjRMVzNpUm9ycjcyTHNEQnpTU2Z3X3dDbTRrakdibDI1V1M1RkdDOHpWMkpr?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "경북교육청, 학교 119 비상벨에 112 신고 연계 추진",
+      "links": [
+        {
+          "label": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mQUtVVU13LUkwNnNydGJZaW9jZk8tY1JWV1NHRmJXazVsaVZBVTF3c2RsR3BfZmNXa21aVjFSQ2lfSnZ5RHpBQjJCOGlFOHl1N2R6bzFSSUxBc0XSAWBBVV95cUxNakcxVDRMRE1qQjFmN25LZlRkY081eWlCRVE4anpaUWd4eEQ5TXlZTG9TR2xqekNZS1k1anpDRlVzYXBrd1NIMW55aXY5VUxoTVMzaWhEQzVnNHRjWV85Tnc?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "대구·경북 아파트 10채 중 3채가 준공 30년 넘어",
+      "links": [
+        {
+          "label": "경북매일",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaSjFpVTNFSllCSUg2bUVQQ0tCa0VtaEhlSkdvUTZaYXlRX1prWmhSeE5ZT0lGUGlRcS1JMTJYNG1qT3VhZG91T0lBeUJKNUlPeWNReklqNjI3QQ?oc=5"
+        }
+      ]
+    }
+  ]
+}
