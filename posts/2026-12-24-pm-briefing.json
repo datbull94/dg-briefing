@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-24-pm-briefing",
+  "kind": "briefing-pm",
+  "label": "저녁 뉴스",
+  "title": "12월 24일(목) 저녁 대구·경북 뉴스 5",
+  "date": "2026-12-24",
+  "createdAt": "2026-12-24T17:27:42+09:00",
+  "items": [
+    {
+      "title": "공공기관 이전 경북 12곳 유치, 포항·경주는 배정 못 받아",
+      "links": [
+        {
+          "label": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026122316110577415"
+        },
+        {
+          "label": "위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9icVpiSzN0R18xMVUzTmdwdGJrcVdoLW1IZWN3cTVSSmdZaUczY2ZYbFdvb0NRbFNXa2tITmkxQ0h0QnlGN29qcktXTnJiUE9qcUNybFZB?oc=5"
+        },
+        {
+          "label": "데일리대구경북뉴스",
+          "url": "https://www.dailydgnews.com/news/article.html?no=273684"
+        },
+        {
+          "label": "인디포커스",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWTByZkd6WnRjN3V2MGQ5YkY1dW1PR0dVcHYxT1lvVVRBellERTBka2hCSzg2c09ZX2t0NDdWc09nTXN0NGpDeGlHQXNuYVZnT3JQcHMtSGh3N244Mkd1VGJ5RjRWcXZpNmNXOG5VYUNRMEtyN0xNQ185OUd6NFVFNjBhYlBYeEJWajRGY3YzSFdRd3BSaEpqaHZERWRTSWhDeUVMYU1WcTQ4dw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "대구 이전 기관 8곳 반영, 산업계 기대와 정치권 반발 교차",
+      "links": [
+        {
+          "label": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026122415323791559"
+        }
+      ]
+    },
+    {
+      "title": "경주 봉길리 지진 흔적 천연기념물로 지정",
+      "links": [
+        {
+          "label": "대경일보",
+          "url": "https://www.dkilbo.com/news/articleView.html?idxno=565817"
+        },
+        {
+          "label": "TBC",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3BpeGZaaW0yY0k1SzdHZnNtVEF0REpKVjJhMngtWTRvcnRkcUQ1OGtlOERCOEJQNHRoNWNmUHFNaG1HMGN0UXNuV240Y2RabEtYY3l5NFdTUUF5QjVRcktvd0R1LXk2eG4xR3VHS2hMUFFrbVFRa3cxaTc3ZllsTWNpbnpsZw?oc=5"
+        },
+        {
+          "label": "경남미디어",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VcElPSU5KTVYzZ0ZfZVJuZXNVTEh5NHJ5NnNYM1RiZXBNYTNzc0ZOV1pjb3NJdlZMSF92anVWQVF6ZnFsWXNLQ3I4UjZoYW1NVXhBTFFWMlZsaTduLUFMZmdtY0Z6cVJXd2pn?oc=5"
+        },
+        {
+          "label": "KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TUWxKSGp1eEpPbkdZOVBYQUhaM1J0MS1Tczd3cnNWMDRad29nY2pad0JrTWl0YTBkbG9veVdad2JteVhMeFJpSmFyTXFUSDdSRk5KV1dKN3pMQVk?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "대구가톨릭대병원·칠곡경북대병원 상급종합병원 지정",
+      "links": [
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=735303"
+        }
+      ]
+    },
+    {
+      "title": "포스텍 첫 학생총회, 대법원장 탄핵 규탄안 가결",
+      "links": [
+        {
+          "label": "브레이크뉴스",
+          "url": "http://dk.breaknews.com/sub_read.html?uid=215845"
+        },
+        {
+          "label": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026122411460458758"
+        },
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095542"
+        },
+        {
+          "label": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261224_0003923595"
+        }
+      ]
+    }
+  ]
+}
