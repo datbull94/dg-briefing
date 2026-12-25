@@ -1,0 +1,79 @@
+{
+  "id": "2026-12-26-am-briefing",
+  "kind": "briefing-am",
+  "label": "아침 뉴스",
+  "title": "12월 26일(토) 아침 대구·경북 뉴스 5",
+  "date": "2026-12-26",
+  "createdAt": "2026-12-26T07:28:19+09:00",
+  "items": [
+    {
+      "title": "대구·경북 한파특보, 아침 영하 13도까지 하락",
+      "links": [
+        {
+          "label": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226007100053"
+        },
+        {
+          "label": "경북신문",
+          "url": "https://www.kbsm.net/news/view.php?idx=547502"
+        },
+        {
+          "label": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261225_0003924132"
+        },
+        {
+          "label": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RbW55MlJzTF9ZVTJMX2NjOFZVYllvRWdYelhTQ2lvYWZhU3oyQS1UQUYwemI2dk9CWE8wVVU1RHdlejdmOFlDMTdESl8ycGRlUHlZUnhwTUtEbWpU?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "울릉도·독도 대설경보, 재난문자 발송",
+      "links": [
+        {
+          "label": "경북신문",
+          "url": "https://www.kbsm.net/news/view.php?idx=547499"
+        },
+        {
+          "label": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261225064700527"
+        }
+      ]
+    },
+    {
+      "title": "경북대 학생총회 사전신청 2천600명 돌파",
+      "links": [
+        {
+          "label": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026122600031050423"
+        },
+        {
+          "label": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4bm82SmJPVU1yT0JXdkhmaENnQURMNGVlUHdtczZBMG1IZXMwek9yd0ZRbmU5X201ZW03NXdQeGU4Y0oyc3Q4UllLdWY2SVYzaF85eW9sVmdJNDdDZkdN?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "영천 노인 90% “응급실 운영 공백 걱정”",
+      "links": [
+        {
+          "label": "경북신문",
+          "url": "https://www.kbsm.net/news/view.php?idx=547493"
+        }
+      ]
+    },
+    {
+      "title": "성탄절 포항서 화재 잇따라, 인명피해 없어",
+      "links": [
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=735381"
+        },
+        {
+          "label": "매일신문",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UWVNDaHRWdVlZcVg0RTZmTlZ6NUZRa1g1czJvcnBsYU5NMUdmaUF2RV9XWXhxSHQ1ZWg0UnNCa0JfTXV3QlBUcFZmZFdXZ21JUjJsck1MYTJFbW9sS0MxSFd3?oc=5"
+        }
+      ]
+    }
+  ]
+}
