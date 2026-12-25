@@ -1,0 +1,87 @@
+{
+  "id": "2026-12-25-pm-briefing",
+  "kind": "briefing-pm",
+  "label": "저녁 뉴스",
+  "title": "12월 25일(금) 저녁 대구·경북 뉴스 5",
+  "date": "2026-12-25",
+  "createdAt": "2026-12-25T17:27:58+09:00",
+  "items": [
+    {
+      "title": "경북도, 내년 저출생 예산 4134억 원 편성",
+      "links": [
+        {
+          "label": "데일리대구경북뉴스",
+          "url": "https://www.dailydgnews.com/news/article.html?no=273698"
+        },
+        {
+          "label": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFbE9DeElNYmw0X1hQdzktZGpHendOeVY0VDFLejgyMnBRS3Eyc3lJeVRjU2JpemFZb3VNY2l4cFZRcGFfWHpOLWVHeEFITHNnVzFVZTRmVHpqQWRCSnFR?oc=5"
+        },
+        {
+          "label": "국민일보",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xSHMxU0RJRzJWeXV5ZjBDaGJkMk16aWpfR3o3alB6Z0h6U1hFb29hdXl4WHBGRG5mN09objN4YjVJYXJ5WGlWMXRDQVBXWnlrb3F2c1ZLd1Y?oc=5"
+        },
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=735330"
+        }
+      ]
+    },
+    {
+      "title": "영양 행복택시 개편에 오지 주민·학부모 철회 요구",
+      "links": [
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095580"
+        }
+      ]
+    },
+    {
+      "title": "안동 종합병원서 50대 사망, 진정제 과다 투여 의혹",
+      "links": [
+        {
+          "label": "아이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5faGpUV29jc3Y2T0ZSZHpVQ3R3bXRMUmhPc2ozaGZlbFUwc0lwVFRVR0lET3RXR1pQbmgycHg2WUo1bTA0RlU1aGFYVQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "공공기관 지방이전, 경북 12곳 유치에도 경주는 배정 못 받아",
+      "links": [
+        {
+          "label": "경북신문",
+          "url": "https://www.kbsm.net/news/view.php?idx=547480"
+        },
+        {
+          "label": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jMGRTdk9ULUNGVkJYUWhYM1hQaDhybVR6bGpUeFhyRWE3Z3ZpcGFpSEU4WE9KWmFaSkF3RkM4U2pXb3ZqSXdxbEZyNkg0Vk1XaEtiZ0ptUmVrZw?oc=5"
+        },
+        {
+          "label": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBITXdrUWtJTVpGWlVFdnFRdEY2SUJnTFUyM1Z0N2JoVVF3SDJkOWgxN3poZmV1RnpENHdYWUs5X2NrMW5rQlI5WmJwNWR3SUJDa1JuVFI3emdVeG1jUTRIVtIBeEFVX3lxTE9UeGFVTk5YUTVfQjZINEh1eTg2VnlpSmZxTDE2VmF4QWxTc1JSbXA3anZwc2wwRXRia2pDZDZzcWZwajJXT2FJT0Z2MVB1UlUzaV9NVm5KRW02SDVpY1pqZGcxSjdQYzA1OE9EUWZyUzJqRkM2aWhZMw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "성탄절 밤 대구·경북 한파특보, 26일 아침 영하 13도",
+      "links": [
+        {
+          "label": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261225026800527"
+        },
+        {
+          "label": "대구MBC",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTNTVjSkQ4VkotcVkxSktJajNvWnhpSkwwRjVadndTLVFzMTV3bVFRZlhLeDFpd2hEekxJbks3ZllhVXZPV3lFV2x5cm0?oc=5"
+        },
+        {
+          "label": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tcl9DQ242R2ZsbjJyWUZmdFFvMUx4UHpjelQtdHJ6MUNiNlViYkV5UnNERVBuSXB0UnctY0tWUHdVTGVFQ2NUWVJYMUdURHU5ekUwT1BXRjRMQ2ln?oc=5"
+        },
+        {
+          "label": "경북매일",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LSDEzeWYyUVB6dVAwMzZjVXVxYkprU0hpZndBWXlwdTlrbGd5b1NCWk00M0REVkdBbWxZcFZoczdqeVdOcmE4VkR4V2p4MzdjOGUyYmJacHVOZw?oc=5"
+        }
+      ]
+    }
+  ]
+}
