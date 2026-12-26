@@ -1,0 +1,79 @@
+{
+  "id": "2026-12-27-am-briefing",
+  "kind": "briefing-am",
+  "label": "아침 뉴스",
+  "title": "12월 27일(일) 아침 대구·경북 뉴스 5",
+  "date": "2026-12-27",
+  "createdAt": "2026-12-27T07:28:33+09:00",
+  "items": [
+    {
+      "title": "DGIST 학생들 긴급 총회 열어 결의안 처리",
+      "links": [
+        {
+          "label": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261227002600053"
+        },
+        {
+          "label": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026122701272992009"
+        },
+        {
+          "label": "영남일보",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBENjVlOGlhQ2xCVTJicmt5cGtvazdWRDBnSlRjSXhkT0ZiUFFfYmZUenpOeGllVHNMcm54M1NZMk1tamJ0VW0zalhUOVlkbS02dzREdWJ4cGZVVEUxOC16Si1yaDhNVnp5NFJv?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "안동 시내버스 이동 중 불, 차량 전소",
+      "links": [
+        {
+          "label": "경북신문",
+          "url": "https://www.kbsm.net/news/view.php?idx=547525"
+        },
+        {
+          "label": "대구신문",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569531"
+        },
+        {
+          "label": "OBC 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GWVVaS2hweHc3RnpBMVc5V1RqQWU5THJZLTZnRHRaRzdhOExmVnNKWkltOXlIQVVpS1h0b1FIcV9UNjBVcDc1eDgxekhEaDc2ejlrenYxb185NXlkbW9KRml2NzVZUzNfVGc?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "노로바이러스 환자 7주째 늘어, 대구·경북도 증가",
+      "links": [
+        {
+          "label": "경북신문",
+          "url": "https://www.kbsm.net/news/view.php?idx=547510"
+        }
+      ]
+    },
+    {
+      "title": "신천에서 낙동강·안심습지까지 자전거길 잇는다",
+      "links": [
+        {
+          "label": "데일리안",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNY1BaNnktSnpRX0FUcmhsSWxoWFF1WGlNVWxZV2dEdS1oUnh5RFZnZWNxa1dSWndnZjd6a2pCRnd2bE5KaWNXcVFhT0tycXR1bkZoSFVpdmNWVzRWb0VwVHM4ZDhuMlNUN1BjeW1sak5FRXJoV1BSUWxRM0txaVNLOHpjRTExVDgwV2xWazhNZTZnX2w0MUNiemdnWGFFQjFGMTdSTzRZOE9KOFh0RkU5NnlqWXYzVEkybjZDM2wwNzNkRnlmc3BDbHJoUzFITE52T1BrVmxMUVZQcEd3Yk5oNF9kbWtPYjZELWtHOTk4N1FYSmdrTGY3azRDbEF0eWFvcEFCSXhvbm0tOG1uaTV0dGhCWWdmOU96?oc=5"
+        },
+        {
+          "label": "더피플매거진",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTLXVJQVRCWFU5dVcxcVpTMzF4ME9HV2ZJcWVuSExzYThFakhkUFRudjNJRExrbTlOeU5PUml6d3Y2SGVnckl4aC1VLVgyak9vemRfRjU0a1VjLTNSR0JEYWs2d3BBTTdjeWpMQjVOenVHbEhkZnVPNQ?oc=5"
+        },
+        {
+          "label": "이데일리",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX3FDaUM0Ti1PNU1wUzR3RzdCWm1nLXRNa1lFTVE0V29PZTVtT0xheDJRSVM4T2N5UXQ3TjNUaExVMDZ2RHd6RVVHWmhWYUdLdC1pYmJyeEV6OS1ueXpfTjNTSGpIcDUtRklOZ2JLUkkwRF9LazBnSnhUUmRsZTUxYw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "대구·경북 겨울 간식값 줄줄이 상승",
+      "links": [
+        {
+          "label": "경북신문",
+          "url": "https://www.kbsm.net/news/view.php?idx=547511"
+        }
+      ]
+    }
+  ]
+}
