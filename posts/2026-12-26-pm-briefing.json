@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-26-pm-briefing",
+  "kind": "briefing-pm",
+  "label": "저녁 뉴스",
+  "title": "12월 26일(토) 저녁 대구·경북 뉴스 5",
+  "date": "2026-12-26",
+  "createdAt": "2026-12-26T17:28:13+09:00",
+  "items": [
+    {
+      "title": "울릉도 폭설에 재난대책본부 2단계 가동",
+      "links": [
+        {
+          "label": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261226_0003924321"
+        },
+        {
+          "label": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026122609440951769"
+        }
+      ]
+    },
+    {
+      "title": "울릉서 20대 신규 공무원 숨진 채 발견",
+      "links": [
+        {
+          "label": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226041400053"
+        },
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=735427"
+        }
+      ]
+    },
+    {
+      "title": "안동 시내버스 불로 전소, 인명 피해 없어",
+      "links": [
+        {
+          "label": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261226_0003924406"
+        },
+        {
+          "label": "경북TV",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmcGpyYmF0anpmWXg5OTRHMmpoanYzdk1pVnVHMVhDTE0zLW5kZlNmS1NSTFdlQjlnZWZwOWI5eEVrem5JbDgySmhzeU5BRnd2WmEyNExpeGVOaE9Ib01uc0FSdmk?oc=5"
+        },
+        {
+          "label": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByWmZnZnVXaFVvU0Y5UjVIWjc0OGg2ZktQQjkxUmFuTXpPalFGZ0VVbng3VkZFQ3lkY19NZTJzZUg2ejQxaTNOMm1SOWk2X1BiSXdhNzRWOGtIbmZO?oc=5"
+        },
+        {
+          "label": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226042000053"
+        }
+      ]
+    },
+    {
+      "title": "포항 장성동 세탁소 화재로 건물 전소",
+      "links": [
+        {
+          "label": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226032100053"
+        },
+        {
+          "label": "news.sbs.co.kr",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbktCak1wTkZaQ1pMdDFGdlJDSEMyQU1wWkczZklES0NsamctOEFzeWEwa2FtcEpQWWV4U2RzTnlDZXJhNHdfdlV2dHh2UUtYSG9BOW1UUWdNSTQ1SVFBNWxkMmM5VHFBb29OcnpIeGJBMnVqS3NEREt0MlZjeFIwUjR3M1FvUQ?oc=5"
+        },
+        {
+          "label": "대구신문",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569526"
+        },
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=735417"
+        }
+      ]
+    },
+    {
+      "title": "경산 임당동서 달리던 BMW 불, 차량 전소",
+      "links": [
+        {
+          "label": "대경일보",
+          "url": "https://www.dkilbo.com/news/articleView.html?idxno=565849"
+        },
+        {
+          "label": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226030100053"
+        },
+        {
+          "label": "대구신문",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569527"
+        },
+        {
+          "label": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261226_0003924310"
+        }
+      ]
+    }
+  ]
+}
