@@ -1,0 +1,1412 @@
+{
+  "date": "2026-12-26",
+  "slot": "pm",
+  "generatedAt": "2026-12-26T17:27:07+09:00",
+  "coverage": {
+    "from": "2026-12-26T07:26:16+09:00",
+    "to": "2026-12-26T17:25:50+09:00"
+  },
+  "headline": "울릉도 이틀간 38.8㎝ 폭설로 뱃길·도로 마비, 안동 시내버스·경산 승용차·포항 세탁소 화재 잇따라",
+  "top": [
+    {
+      "title": "울릉도 폭설에 재난대책본부 2단계 가동",
+      "summary": "울릉도에 이틀 동안 38.8㎝의 눈이 쌓이자 울릉군이 재난안전대책본부를 2단계로 운영 중이다. 여객선과 화물선 운항이 끊기고 육상 교통도 차질을 빚고 있다.",
+      "category": "사건·사고",
+      "region": "경북",
+      "sources": [
+        {
+          "press": "뉴시스",
+          "title": "울릉도 이틀간 38.8㎝ 폭설…기상 악화에 육·해상 교통 차질(종합)",
+          "url": "https://www.newsis.com/view/NISX20261226_0003924321"
+        },
+        {
+          "press": "매일신문",
+          "title": "울릉도 대설경보…눈 22.6㎝ 쌓여 여객선·화물선 운항 중단",
+          "url": "https://www.imaeil.com/page/view/2026122609440951769"
+        }
+      ]
+    },
+    {
+      "title": "울릉서 20대 신규 공무원 숨진 채 발견",
+      "summary": "울릉 지역의 신규 임용 20대 공무원이 사망한 상태로 발견됐다. 경찰이 수사에 착수했다.",
+      "category": "사건·사고",
+      "region": "경북",
+      "sources": [
+        {
+          "press": "연합뉴스",
+          "title": "울릉서 20대 신규 공무원 숨진 채 발견…경찰 조사 중",
+          "url": "https://www.yna.co.kr/view/AKR20261226041400053"
+        },
+        {
+          "press": "경북도민일보",
+          "title": "울릉군 20대 신규 공무원, 임용 두 달도 안 돼 숨진 채 발견",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=735427"
+        }
+      ]
+    },
+    {
+      "title": "안동 시내버스 불로 전소, 인명 피해 없어",
+      "summary": "26일 낮 12시 21분께 안동시 정하동 도로에서 수리받으러 가던 시내버스 뒤쪽 타이어에서 불이 나 차량이 모두 탔다. 다친 사람은 없었다.",
+      "category": "사건·사고",
+      "region": "경북",
+      "sources": [
+        {
+          "press": "뉴시스",
+          "title": "경북 안동서 시내버스 전소…인명 피해 없어",
+          "url": "https://www.newsis.com/view/NISX20261226_0003924406"
+        },
+        {
+          "press": "경북TV",
+          "title": "안동 정하동서 시내버스 화재…버스 1대 전소, 인명피해 없어",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmcGpyYmF0anpmWXg5OTRHMmpoanYzdk1pVnVHMVhDTE0zLW5kZlNmS1NSTFdlQjlnZWZwOWI5eEVrem5JbDgySmhzeU5BRnd2WmEyNExpeGVOaE9Ib01uc0FSdmk?oc=5"
+        },
+        {
+          "press": "뉴스핌",
+          "title": "안동 정하동서 시내버스 화재...인명피해 없어",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByWmZnZnVXaFVvU0Y5UjVIWjc0OGg2ZktQQjkxUmFuTXpPalFGZ0VVbng3VkZFQ3lkY19NZTJzZUg2ejQxaTNOMm1SOWk2X1BiSXdhNzRWOGtIbmZO?oc=5"
+        },
+        {
+          "press": "연합뉴스",
+          "title": "안동서 수리받으러 가던 시내버스 불…차량 모두 타",
+          "url": "https://www.yna.co.kr/view/AKR20261226042000053"
+        },
+        {
+          "press": "매일신문",
+          "title": "경북 안동서 주행 중이던 시내버스 화재… 진화 중",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvUXNXZkVCMDRsajl1R2hiR1Ywa1BmN3NQdGg4Qjg5UzR3VnFkTC1PV0w2bHVhamhscVZYWERBOGZpak9oS1dUdUVhNjBoajhNOGFmWHczRUJyMDZORV9uclBR?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "포항 장성동 세탁소 화재로 건물 전소",
+      "summary": "26일 아침 포항 북구 장성동의 세탁소에서 화재가 발생해 건물 1동과 세탁 설비가 소실됐다. 진화에 2시간 50분가량 걸렸으며 다친 사람은 없다.",
+      "category": "사건·사고",
+      "region": "경북",
+      "sources": [
+        {
+          "press": "연합뉴스",
+          "title": "포항 세탁소서 화재…건물·세탁기계 등 타",
+          "url": "https://www.yna.co.kr/view/AKR20261226032100053"
+        },
+        {
+          "press": "news.sbs.co.kr",
+          "title": "포항 세탁소서 화재…건물·세탁기계 등 전소",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbktCak1wTkZaQ1pMdDFGdlJDSEMyQU1wWkczZklES0NsamctOEFzeWEwa2FtcEpQWWV4U2RzTnlDZXJhNHdfdlV2dHh2UUtYSG9BOW1UUWdNSTQ1SVFBNWxkMmM5VHFBb29OcnpIeGJBMnVqS3NEREt0MlZjeFIwUjR3M1FvUQ?oc=5"
+        },
+        {
+          "press": "대구신문",
+          "title": "포항 북구 장성동 세탁소 화재…2시간 50분 만에 진화",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569526"
+        },
+        {
+          "press": "경북도민일보",
+          "title": "포항 장성동 세탁소 화재… 약 2시간 48분 만에 진화",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=735417"
+        },
+        {
+          "press": "뉴스핌",
+          "title": "포항 장성동 세탁소 불… 인명피해 없어",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2RVNsMnRrXzNBMzBXUW5ET2h0T0UydUFYRFFTWElpay1LY2Fia0tXMVN0YmJQNEgxaTdBRlBLeUVwcEV1UFB5ZDNuVjBQZnRwcFkyaUtkOVhYQ09h?oc=5"
+        },
+        {
+          "press": "경북매일",
+          "title": "포항 장성동 세탁소 화재…50평 전소, 인명피해 없어",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40d0FYTHExRGhkYWFaWHRsaG1iRzJUdm5pOWlGSWNIOXRhSjhPNzZ5MjhybVUzVkoxMm53T1VXbE5zYzVob05MOTRfcW5TX01mNFE1U0hQbW9zQQ?oc=5"
+        },
+        {
+          "press": "뉴시스",
+          "title": "포항 세탁소서 불…건물 1동 전소",
+          "url": "https://www.newsis.com/view/NISX20261226_0003924325"
+        }
+      ]
+    },
+    {
+      "title": "경산 임당동서 달리던 BMW 불, 차량 전소",
+      "summary": "경산시 임당동에서 주행하던 BMW 차량의 엔진룸에서 26일 오전 불길이 치솟아 차가 전부 불탔다. 소방차 8대가 출동했고 다친 사람은 없었다.",
+      "category": "사건·사고",
+      "region": "경북",
+      "sources": [
+        {
+          "press": "대경일보",
+          "title": "경산 임당동 도로 달리던 승용차 엔진룸서 불··· 차량 전소",
+          "url": "https://www.dkilbo.com/news/articleView.html?idxno=565849"
+        },
+        {
+          "press": "연합뉴스",
+          "title": "경산 도로서 달리던 승용차 불…차량 전소",
+          "url": "https://www.yna.co.kr/view/AKR20261226030100053"
+        },
+        {
+          "press": "대구신문",
+          "title": "경산 임당동 도로 달리던 BMW 승용차 화재…인명피해 없어",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569527"
+        },
+        {
+          "press": "뉴시스",
+          "title": "경산서 달리던 차량서 불…인명피해 없어",
+          "url": "https://www.newsis.com/view/NISX20261226_0003924310"
+        },
+        {
+          "press": "경북매일",
+          "title": "경산서 달리던 BMW 승용차 화재…차량 전소",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Nc1JNMXE2R1p2VThCRXFNWU5kQUhVcFBES1NxVURXR2dRZnVaaGNSUXZrU2Z6Y1E3WXFRcWl1ZWJxV0VReFUwMXpsRDdJbDQ5cDJFcllFRVBPdw?oc=5"
+        }
+      ]
+    }
+  ],
+  "briefs": [],
+  "all": [
+    {
+      "title": "경북 상주 단독주택서 불···다친 사람 없어",
+      "press": "대구MBC",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FUHkySEwxNXZaWGNDc2d0SzhlV1AwbUVXajFCV2I2b0swRWxSR2FIN0FubFo0cm54WmtkWFAtOU1oMDdVY2VjVXFUekw?oc=5",
+      "more": [],
+      "published": "2026-12-26T01:41:15+00:00",
+      "score": 7,
+      "flag": "단독",
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "상주"
+    },
+    {
+      "title": "군산서 추돌 후 도주…차량 주인 '현직 경감' 입건",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261226042300055",
+      "more": [],
+      "published": "2026-12-26T17:09:20+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "사건·사고",
+      "region": "경북",
+      "city": "문경"
+    },
+    {
+      "title": "\"위험 감지부터 현장 대응까지\"...대구 수성구, 내관지 스마트 안전망 구축",
+      "press": "경북도민일보",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=735438",
+      "more": [],
+      "published": "2026-12-26T16:52:00+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "사건·사고",
+      "region": "대구",
+      "city": "수성구"
+    },
+    {
+      "title": "우회전 일시정지 4년째...대구 횡단보도 앞 준수율 7개 특·광역시 중 '꼴찌'",
+      "press": "경북도민일보",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=735435",
+      "more": [],
+      "published": "2026-12-26T16:18:42+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "사건·사고",
+      "region": "대구",
+      "city": null
+    },
+    {
+      "title": "'성탄절 삼남매 참변' 장흥 주택 화재 현장감식 [뉴시스Pic]",
+      "press": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261226_0003924381",
+      "more": [],
+      "published": "2026-12-26T15:58:20+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "사건·사고",
+      "region": "경북",
+      "city": "영주"
+    },
+    {
+      "title": "경북 울릉도·독도에 대설주의보…봉화 산지에 한파경보 유지",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261226037900527",
+      "more": [],
+      "published": "2026-12-26T15:10:42+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구·경북",
+      "city": "봉화"
+    },
+    {
+      "title": "대구소방, 겨울철 대형 판매시설 화재 안전 현장 점검...초기 대응 체계 강화 당부",
+      "press": "경북도민일보",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=735430",
+      "more": [],
+      "published": "2026-12-26T14:50:00+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "사건·사고",
+      "region": "대구",
+      "city": null
+    },
+    {
+      "title": "경북대 학생총회 사전신청 3천명 돌파…졸업생들 대규모 물품 지원 \"몸만 와라\", 대학가 선결제도",
+      "press": "매일신문",
+      "url": "https://www.imaeil.com/page/view/2026122614393277368",
+      "more": [],
+      "published": "2026-12-26T14:40:02+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "교육",
+      "region": "경북",
+      "city": null
+    },
+    {
+      "title": "성주군, 이웃돕기 유공자 포상",
+      "press": "대경일보",
+      "url": "https://www.dkilbo.com/news/articleView.html?idxno=565848",
+      "more": [],
+      "published": "2026-12-26T14:06:29+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "성주"
+    },
+    {
+      "title": "\"성탄절 장난감 사러갔는데\"…'삼남매 참사' 비통에 잠긴 빈소(종합)",
+      "press": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261226_0003924327",
+      "more": [],
+      "published": "2026-12-26T14:03:01+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "사건·사고",
+      "region": "경북",
+      "city": "영주"
+    },
+    {
+      "title": "\"엄마처럼 듬직했던 첫째, 율동 좋아하는 셋째\"…침통한 삼남매 빈소",
+      "press": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261226_0003924319",
+      "more": [],
+      "published": "2026-12-26T13:08:17+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "사건·사고",
+      "region": "경북",
+      "city": "영주"
+    },
+    {
+      "title": "영주시의회, 산림 관련 공공기관 영주 유치 촉구",
+      "press": "경북도민일보",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=735420",
+      "more": [],
+      "published": "2026-12-26T12:26:05+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "영주"
+    },
+    {
+      "title": "경북 안동동남부에 한파경보 해제…포항 등 한파주의보 해제",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261226026300527",
+      "more": [],
+      "published": "2026-12-26T11:14:38+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구·경북",
+      "city": "포항"
+    },
+    {
+      "title": "달성남부 등 대구 3곳 한파주의보 해제",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261226026400527",
+      "more": [],
+      "published": "2026-12-26T11:14:21+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구",
+      "city": "달성군"
+    },
+    {
+      "title": "폐헤드라이트 365개로 빚은 달항아리…대구 수성못 밝힌다",
+      "press": "경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84TGF5Rk1wT09UTWdETjRhQ1EwU3Rad2FWQzFtNmN5c1Y0dmwtRWpMM2xObENLSXRldkl5UFJadW5SdExMUTdodnRzMlRTVkRtbTlmZEpmRVd6UQ?oc=5",
+      "more": [
+        "연합뉴스"
+      ],
+      "published": "2026-12-26T01:32:00+00:00",
+      "score": 6,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구",
+      "city": null
+    },
+    {
+      "title": "포항·경주시민, 새해부터 울주군립야영장 10% 할인",
+      "press": "경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mbHhwZHRYTkFxNnI2M24yb0prLUpkRWNyMGU5VWZxN1A2eXhVNkJXUUxPcVFCMVJQOXF6SldhV2hNOTBld0tBa3U3UkhaWFVfc05XMjR6U1dqQQ?oc=5",
+      "more": [
+        "연합뉴스"
+      ],
+      "published": "2026-12-25T23:39:00+00:00",
+      "score": 6,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "포항"
+    },
+    {
+      "title": "경상북도, 2027년 저출생 예산 4,134억 원 편성",
+      "press": "예천 e희망뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1scUlmbWdoNVJRcjd5NU5vbDZTYmVQSDBPU1FOSGRydmlROW1rdExFMy1VNlpMUkF4d1QzY1hUc1NCN1NMclFHeTJob0xqUFljbEEzeVhoel9hZkR6dWM4M0d3?oc=5",
+      "more": [],
+      "published": "2026-12-26T07:30:37+00:00",
+      "score": 5,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": null
+    },
+    {
+      "title": "대구 행복북구문화재단, 문화예술담론지 ‘함지’ 10호 발간",
+      "press": "경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfNUg5clMwNDdMTWVYWERrZG84X1RxTXY0Nm5Ib3dmZWN2X0tkR2VWY1VnMFpQUG1wdmtzdU1pdmVEU2E4X0RVcDIzWXpCMEpHNnZfaUdOOG5kUQ?oc=5",
+      "more": [],
+      "published": "2026-12-26T06:58:00+00:00",
+      "score": 5,
+      "flag": null,
+      "category": "사건·사고",
+      "region": "대구",
+      "city": null
+    },
+    {
+      "title": "경북 내년 저출생 예산 4,134억...출산·혼인지원 신설",
+      "press": "BBS불교방송",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wRExyLXJXWm5jVGdobXJqczBNSnpIcWhkODhEUFZFTjY3TUk4YjRlejg0UGRxU1BYYTVzSUZSNG4yX1l2cldrUHNTZWUzdnVhb3pWR0VIeWk1RHNsM0JIaVZjM0FUOFhUWmNn?oc=5",
+      "more": [],
+      "published": "2026-12-26T05:14:53+00:00",
+      "score": 5,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": null
+    },
+    {
+      "title": "경북도, 2027년 저출산 극복 4,134억 원 투입… 출산·혼인지원금 신설",
+      "press": "메트로신문",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94MlBTQ0t2NGJpeEstXy1XdjhmeTNteWV0V2w5eld6NEtvS053MW1uR21NWDBwUGo3OC1BVk8tOEc5bWx6WGNBU1dmbjUyQktkRDBGNi1hS2lwX3pDWjB2LQ?oc=5",
+      "more": [],
+      "published": "2026-12-26T04:53:52+00:00",
+      "score": 5,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": null
+    },
+    {
+      "title": "(사)안동시관광협의회, ‘2026 안동 관광 포럼 및 관광인의 밤’ 개최",
+      "press": "영남경제",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82aXBhcmFsd0J6czJUU1dieXFKVldHbU5QeUpOd2pXZnRtLXhYbjZwYS1PSHNIbXVNYTVzR0dSOENRUU9yUWhyZFR2YUJSOXlRMXhxel9rNW9OdExGXzBucS0yenBBTVk?oc=5",
+      "more": [],
+      "published": "2026-12-26T03:54:53+00:00",
+      "score": 5,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "안동"
+    },
+    {
+      "title": "경산서 달리던 BMW 불타고 포항서 세탁소 전소…인명피해 없어",
+      "press": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hQWp4OXdnWGkzU1RTOUVLYjZBdThDOEZLdUpQVE1MamZFNktPWV92Z3g0cWZjbVlrZ3EzOFg0eXVPY1c5RDQ4Z1Q0MklQUUw5eXN0WV9lMTAyUDRaWDBr?oc=5",
+      "more": [],
+      "published": "2026-12-26T03:04:35+00:00",
+      "score": 5,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "포항"
+    },
+    {
+      "title": "포항·경주 등 경북 22곳 한파주의보 해제",
+      "press": "경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FVGVoVTViendkcVdYTkdkMEtRZHpCYVBaUHVfbTd2NUlWUVhnb3d1dDJTZHVXT3U4X2NwT0hzbE1JWEJ5MnotdVpkRWVGQUJFVldlV20yOUZ4Zw?oc=5",
+      "more": [],
+      "published": "2026-12-26T02:32:00+00:00",
+      "score": 5,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "포항"
+    },
+    {
+      "title": "경북 상주 농가 창고 화재···3시간여 만에 꺼져",
+      "press": "대구MBC",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nMUtldDhDM1ZMc2NvdENnRm5VcHlwdlVReDlPVFpKZTByX1huUndDdFJmWjVfQVRZQTEzU1hMd0tfQVkyV19ub2dNZE0?oc=5",
+      "more": [],
+      "published": "2026-12-26T01:43:24+00:00",
+      "score": 5,
+      "flag": null,
+      "category": "사건·사고",
+      "region": "경북",
+      "city": "상주"
+    },
+    {
+      "title": "대구·경북 한파특보···한낮도 영하권",
+      "press": "대구MBC",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5hUjhkWHQzZVlmb1h4cG9abHVseHdGRXV5UVB6Q1BOd25PTk9CRkd1Ump0ZEVmTmpmRjlNbXh3NDQtWk11TnljZEpqR2E?oc=5",
+      "more": [],
+      "published": "2026-12-26T01:23:00+00:00",
+      "score": 5,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구·경북",
+      "city": null
+    },
+    {
+      "title": "포항 아파트값 106주째 하락…전셋값 하락률도 전국 1·2위",
+      "press": "경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yNXhHNjBUQnlkVTlvUHFBTXU5dUhCTkNpU0JweFpFLXpJcHhDelRJZmpGUWVJN2pudVR6cVR6NXpScTJjMjNNcnJ5ampIbVQ2ak1Qd2Fna3Y2QQ?oc=5",
+      "more": [],
+      "published": "2026-12-26T01:04:00+00:00",
+      "score": 5,
+      "flag": null,
+      "category": "부동산·개발",
+      "region": "경북",
+      "city": "포항"
+    },
+    {
+      "title": "경북도, 내년 저출생 대응 예산 4134억 원…역대 최대",
+      "press": "베이비뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oaE5RM2RmWU4tWjFVeFhlWHZUcjdoVWtZYkZUMGt5eVhpT2szdXZaMm14V0RDNGRfSHJhenpOdXB1QXlMZm1yRzNUcUcyQ3B0ZmppQUFaS2lHNXVrQTdSamU2VXZQQW1CZVM0eA?oc=5",
+      "more": [],
+      "published": "2026-12-26T00:49:58+00:00",
+      "score": 5,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": null
+    },
+    {
+      "title": "문화재 약탈한 일본인과 경주 조선인들, 한 목소리 낸 사연은",
+      "press": "프레시안",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3SnJ5RFFYa3NTalF5dXVDb215eE5UT05pRnk1RngtMGN4OWoxSy1JMEcyUGV4bVRnbGZTeldzVlZJY1Z3cmNuQ3JUUS16RzZZNFZwd1BmbWsxMkRpcEhBVkpvZjNhcjM2TkpQd1FkOHlfWElSTVlVTWpISDJZMVE?oc=5",
+      "more": [],
+      "published": "2026-12-26T00:29:00+00:00",
+      "score": 5,
+      "flag": null,
+      "category": "사건·사고",
+      "region": "경북",
+      "city": "경주"
+    },
+    {
+      "title": "“한국은행이 대구·세종에 어울리냐고? 지방에 대한 천박한 인식” … 한은 노조 ‘이전 반발’ 직격한 여당",
+      "press": "문화일보",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXTnZJTkJwaDVacVR0ejVFckUzRGtCZUJ5a2NLcng1eHl1TXN4WHc4OHFwTXZ0aGY0dnFZM2FFSC1RLVRSUHlZRk9nU3NCN1Nw?oc=5",
+      "more": [],
+      "published": "2026-12-25T23:35:17+00:00",
+      "score": 5,
+      "flag": null,
+      "category": "경제·산업",
+      "region": "대구",
+      "city": null
+    },
+    {
+      "title": "11월 대구 아파트 '3억 원 미만' 거래 비중 48.2%···가격은 내림세 전환",
+      "press": "대구MBC",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jVmFJek16WDZvOGl5ZjZxRWJmRzF1dF9penVUeW5rZlRnVTVQZHNwbkJHbGUwSjJXZm4xQUh2cjI0UmZWMFB5WVN5Z24?oc=5",
+      "more": [],
+      "published": "2026-12-25T23:01:07+00:00",
+      "score": 5,
+      "flag": null,
+      "category": "부동산·개발",
+      "region": "대구",
+      "city": null
+    },
+    {
+      "title": "대구경북 26일 아침 기온 10도 ‘뚝’ 한파…낮에도 영하권, 울릉도 최대 30㎝ 폭설",
+      "press": "경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yTkczM0xhMWJ2OVFxaGVDYXlzeHlsMTU5TEZ0S2dNeDZhb3lDR2o1VS1OVGRuSHVzZHNwWlcyYTRHeFVNM2J4OVlnU2VDZXlXN01lU3pDMDRJdw?oc=5",
+      "more": [],
+      "published": "2026-12-25T22:59:00+00:00",
+      "score": 5,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구·경북",
+      "city": "울릉"
+    },
+    {
+      "title": "진중권, 장동혁 합성한 '각설이패' 사진 올리고 \"그로테스크\"…하루만에 삭제됐지만",
+      "press": "매일신문",
+      "url": "https://www.imaeil.com/page/view/2026122616292957238",
+      "more": [],
+      "published": "2026-12-26T16:42:39+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "대구·경북",
+      "city": null
+    },
+    {
+      "title": "군산시(옥도면 제외) 등 전북 3곳 대설주의보 해제",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261226039500527",
+      "more": [],
+      "published": "2026-12-26T15:44:15+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "청도"
+    },
+    {
+      "title": "포항시체육회장에 정영생 전 핸드볼협회장 당선",
+      "press": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261226_0003924342",
+      "more": [],
+      "published": "2026-12-26T14:08:35+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "포항"
+    },
+    {
+      "title": "포항북구선관위 '내달 11일 전국조합장선거 입후보' 설명회",
+      "press": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261226_0003924333",
+      "more": [],
+      "published": "2026-12-26T13:45:13+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "포항"
+    },
+    {
+      "title": "[프로농구] \"연승은 있어도 연패는 없다\" 한국가스공사, 홈에서 2연승 도전",
+      "press": "경북도민일보",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=735423",
+      "more": [],
+      "published": "2026-12-26T13:05:45+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구",
+      "city": null
+    },
+    {
+      "title": "경북 앞바다 등 풍랑주의보…동해남부먼바다 풍랑경보 유지",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261226030500527",
+      "more": [],
+      "published": "2026-12-26T12:05:27+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": null
+    },
+    {
+      "title": "인천영종 등 4곳 강풍주의보 해제",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261226030600527",
+      "more": [],
+      "published": "2026-12-26T12:05:03+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "청도"
+    },
+    {
+      "title": "칠곡군장애인종합복지관, 발달장애인과 크리스마스 케이크 만들기",
+      "press": "경북도민일보",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=735413",
+      "more": [],
+      "published": "2026-12-26T11:23:11+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "칠곡"
+    },
+    {
+      "title": "해양조사원, 포항 호미곶 인근 해저서 미등록 침몰 배 2척 발견",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261226024200053",
+      "more": [],
+      "published": "2026-12-26T10:49:40+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "포항"
+    },
+    {
+      "title": "주낙영 경주시장 “원전도시 경주 홀대”…공공기관 지방이전 재고 촉구",
+      "press": "경북신문",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jYnhDRW9RTFNfUGtRUnk4UUN6dEZGRWQ4dDVrUGttSTM4RVYwRDhPdncwaUFjcXo0eEZ0akdNWEFmOHR6RlYzS050LVdrOGl4MGZWRWJzdGg?oc=5",
+      "more": [],
+      "published": "2026-12-26T08:23:20+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "경주"
+    },
+    {
+      "title": "경북연구원www.gdi.re.kr, 원장 유철균) 박선율 박사는 12월 26일「CEO Briefing」제788호를 통해 라는 주제로 연구결과를 발표하였다. 이를 요약하면 다음과 같다.",
+      "press": "GBN 경북방송",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NaFI3aUxwQS1wZ2RhTkNNZzdyUVZyTnBKbkV5VjdORWc1TVcxOEd3a0JmTU0wcVFQR2xFaUg3UDBVa3Zwd2VRNERjZWIwZw?oc=5",
+      "more": [],
+      "published": "2026-12-26T08:19:17+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": null
+    },
+    {
+      "title": "박싱데이 오리 경주 영국 케닐워스, 노란 플라스틱 오리 1500마리 개울로…84마리 꾸민 오리 먼저 뜬다",
+      "press": "제민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZc3g4VmdaNkJOVjFTVk85WG9yZ2RGVm50OGlNOEV3TjQ4X3oybkxHWHdvMDVQODV0eVdGTkFzckJpY3FqZUVJbWd6aktaV2tjSkVYMXZEaTl0djRFMDM4M0JkdzhIYTQ?oc=5",
+      "more": [],
+      "published": "2026-12-26T07:58:01+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "경주"
+    },
+    {
+      "title": "더불어민주당 경북도당 “한국마사회 영천 이전 등 2차 공공기관 이전 계획 환영”",
+      "press": "다경뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE43bFlDcUpaX3FieVNpNTZJbUVvTEp6UzhKZE8zRktrc0hlbGlxWFY3Rl80Z1NxbzEtSUNOMDdRN1NFQ2pw?oc=5",
+      "more": [],
+      "published": "2026-12-26T07:48:00+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "영천"
+    },
+    {
+      "title": "대구 동구, 2차 공공기관 4개 핵심기관 중점 유치",
+      "press": "브릿지경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91c05LV2NuNzRCUm5RNU1pbUptWVFPYjh1NjJ0NlhTYmJGbWNsNlR5RnNmbVlHR20ydlFvUzdVb3BGdnh3R0xzcGJkeXU2QzBoZjc4VlVfanZwUQ?oc=5",
+      "more": [],
+      "published": "2026-12-26T07:43:00+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구",
+      "city": "동구"
+    },
+    {
+      "title": "구미시공무원노동조합, 연말 맞아 따뜻한 이웃사랑 실천",
+      "press": "경북IT뉴스",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82TnRJUFFIaV9sQllsSHBwRDV0ME5uU1dpNmZCeVpQRXJfalJNanQtSmtXY2Jjdl9DQ1JzUHh4dmVDdEFOdGZMUWFHWWItWGFXNWFYWEZIYUNOaGhpV2RGdXFKNC1sUFpvUzJUenhvVUx4LWd6dENKcE04cw?oc=5",
+      "more": [],
+      "published": "2026-12-26T07:38:51+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "구미"
+    },
+    {
+      "title": "대구 신천~금호강~낙동강 수변공간 조성",
+      "press": "브릿지경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1za2ZJWm1iTURYQnZPQ1hXT19HUldPY2REZ2RaSF92ZmJGeWYxYXJwNUJXcFk2ZEFJMWRWUWxNM1NFUTgxcGpCQVVjV194Vy1fT1RWdElsNG9QQQ?oc=5",
+      "more": [],
+      "published": "2026-12-26T07:24:00+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구",
+      "city": null
+    },
+    {
+      "title": "경산시, 경북 중소기업 육성시책 평가서 4년 연속 수상",
+      "press": "아시아뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUQkQ2S29qemhYTmQ1VHctelZIeVRPVUNKUHpPRWVBd3JfN01EQTBaUzRaREF0OFlGM3pLRXRKV0hhNjN2WjR1cXhrRzctTVUwcUtMNlY2MVVrdWladmlYSVFUeDdfSEFrNU1CMjZCdnRQWGZ6?oc=5",
+      "more": [
+        "경북신문"
+      ],
+      "published": "2026-12-26T07:19:31+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "경제·산업",
+      "region": "경북",
+      "city": "경산"
+    },
+    {
+      "title": "대구도시개발공사·LH 대구경북지역본부, 희망성장 멘토링 수료식 및 취업 멘토링 개최",
+      "press": "아시아뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLUjlyOXBwWmN2QnB2WUNKUDBfUi04anM2eDhjWWxKb0lOWlB2d2VWRHhvdEIyRXZuaHR1THBMT2VuMms0UW9Fd1RTRmFkTUxrTTR4VF9vZ3A4YlVrZ0h1NGwwQjJrTkt0eWpoOW0wNmM1aDNQ?oc=5",
+      "more": [],
+      "published": "2026-12-26T07:18:46+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구·경북",
+      "city": null
+    },
+    {
+      "title": "대구도시개발공사, 경상북도개발공사와 함께 사랑의 꾸러미로 온정 전해",
+      "press": "아시아뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwRVJOUXFGbVNSMmxqUkdtT1JRcEgteVUtaTZtMzRxRGlRdlctdkxYWlI4WURvd2xZYV94eldXYk5icnFhS3ZTYkVHUUcyODhxNTB4cHVTdWxLbTJR?oc=5",
+      "more": [],
+      "published": "2026-12-26T07:18:12+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구·경북",
+      "city": null
+    },
+    {
+      "title": "대구 북구 강남·강북에 잇단 창고형 약국…구진경 의원, 대책 마련 촉구",
+      "press": "경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFUWRwVHktSUZZbXprRzYwcDhLRlA3SVgtcDlWeHJxb09FWTUyQnhBLWxWRHp1bmI3bnYzcmZveGg1OWllVm1PcDlZSm9ERVRZTjllMEhPcFQxdw?oc=5",
+      "more": [],
+      "published": "2026-12-26T07:05:00+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "대구",
+      "city": "북구"
+    },
+    {
+      "title": "한상열 대구 북구의원 “소나무재선충병 도심 확산…선제 방제 필요”",
+      "press": "경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwM2N1UWxlQUtMS1ZSVlY4bWlCMndkajV4SmF0UFAzeWRfaHB1Q0JPMHJhMmwtT3Q4S19xV0NwZTJ2elY3NVlLb09QaUY4dVRma2dlTFVGeVp2Zw?oc=5",
+      "more": [],
+      "published": "2026-12-26T07:04:00+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "대구",
+      "city": "북구"
+    },
+    {
+      "title": "조희대 탄핵 후폭풍, 지방 대학가로 확산…대구·경북도 12개 대학 움직임",
+      "press": "뉴스투데이",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lZ0hzSXFzTHVJTWJIb0s3b0lobHZvUG4zVjJqdVpfSWF4QmZfbG8yQXgzcFRrMzduSHdkc0ZKT0dJWDVLRmZfYTUwdXVKd3gyNmJnMENqVXA3bE9FZVE?oc=5",
+      "more": [],
+      "published": "2026-12-26T06:25:00+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "교육",
+      "region": "대구·경북",
+      "city": null
+    },
+    {
+      "title": "에코프로비엠, 포항 4732억원 투자계획 유지…시황 관리 속도 조절",
+      "press": "경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yd2JZY0g3NlQ5MS01dlNmOFNfTl9Vck1qS2tmM0ZHSDM1aFVzenllS1hLM29TZ2stdFVQTFlEMFZSeVZXMDJBRHA1QVUxb2ZOQi1BZ0dvSXFrdw?oc=5",
+      "more": [],
+      "published": "2026-12-26T06:05:00+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "경제·산업",
+      "region": "경북",
+      "city": "포항"
+    },
+    {
+      "title": "경북교육청, 경북형 직업교육 모델...우즈베키스탄에 수출",
+      "press": "경북구미신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QYTVGc2RsSm1MNzZ5dGdOLV94YVBxczRUS2ppWU5ERjZqVkIwRV9zdmp4emdranczUWxWVHZ5d3NPOGQ0QXM0c0lUeTdlSGZmek96NlA5WXRaTmlsMkQzaUhRallrZWpGb1E?oc=5",
+      "more": [],
+      "published": "2026-12-26T05:58:49+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "교육",
+      "region": "경북",
+      "city": null
+    },
+    {
+      "title": "경북 고령 내년 4월 ‘3개 보궐선거’ 가능성…노성환 도의원 거취에 쏠리는 시선",
+      "press": "뉴스투데이",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yYjBHM1V6d2oyNzBwNVllNEc2MjVWa3VLMHNuc2c5S3NHQ1hQMVBmUy05MFNCNHRKbF82Z2huSEljc2JaSzRBb0YyMWxIVUFYcjZXc2FsNWlNX3BEc3c?oc=5",
+      "more": [],
+      "published": "2026-12-26T05:54:00+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "고령"
+    },
+    {
+      "title": "[포커스人] 김주원 경북농협 본부장, 농업인과 울고 웃었던 2년…현장과 상생의 발자취를 남기다",
+      "press": "웹플러스뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6dUVYZjJZTmVHdVg2ejRDcU82dmxMc0V3aFNZRDFiejBEUDJQZThfazIwYXJlN1lTWEFQejY5cjdaTGFlTEFPRXcxZXdPTVRhSnZzeC1FY0R1NENSUkt3OWt5cUUteDI0UUVB?oc=5",
+      "more": [],
+      "published": "2026-12-26T05:14:11+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "경제·산업",
+      "region": "경북",
+      "city": null
+    },
+    {
+      "title": "[심층] 대구 대기업·중견기업 직장인 10명 중 3명만 제자리…대구·경북 일자리 9년 추적해 보니",
+      "press": "대구MBC",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WNGhlVHZwN3ViSEJYQjE3U0RwNjNFa2tid01lUC1ORnNES0tYNUR0dHVpakx3X2hwYjQtSWxNUHRkTUNkc2Y5b21rb0Q?oc=5",
+      "more": [],
+      "published": "2026-12-26T05:00:00+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "경제·산업",
+      "region": "대구·경북",
+      "city": null
+    },
+    {
+      "title": "대구에 비수도권 첫 '단풍잎 놀이터'…넥슨재단, 9억 들여 조성",
+      "press": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwUjNmb2FMcnNGal9JQUN2OGxSVGtnbHNuU0JMQlFUWTNtMkFBcUxOSWI1NFZiamVFRUFUUzdSblhDd1JMTmRTaHpjYW1wSGxFdndCcXhMbWoyMWpoQjZZ?oc=5",
+      "more": [],
+      "published": "2026-12-26T04:10:01+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구",
+      "city": null
+    },
+    {
+      "title": "구미시청 건너편 송정맛길에 화려한 성탄트리",
+      "press": "경북구미신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01eFNYX2NHTjdsUEViZ0V5NElrWUJCbGZOYU5tb04zNnRuUjJ2YmlKS3VQcjAwbllLMzlvaFdVLUF0el8wdWZralFGTTRUS3Ezc0Yzeko4YUMtNkNuWXU4TzYzZnBMZzhOR1E?oc=5",
+      "more": [],
+      "published": "2026-12-26T03:48:37+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "구미"
+    },
+    {
+      "title": "경북 토양오염 취약지역 246곳 중 3곳, 중금속 우려기준 초과, 정밀조사 추진",
+      "press": "경북투데이",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vM2VDYllkek1VQ3hXQU84M0pkb0hzekpxY1ZqbWE0cHBrS2dyWEdDQnV4UUY0dW5UOHplYjl0ZHVVTFNiRnhuanpSQmtzMUtFcmFlbHpJVmlCZ2h3S18wVA?oc=5",
+      "more": [],
+      "published": "2026-12-26T03:27:38+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": null
+    },
+    {
+      "title": "구미 송정초등학교, 교내 바자회 수익금 71만원 기부",
+      "press": "경북도민일보",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=735419",
+      "more": [],
+      "published": "2026-12-26T12:15:25+09:00",
+      "score": 3,
+      "flag": null,
+      "category": "교육",
+      "region": "경북",
+      "city": "구미"
+    },
+    {
+      "title": "송정맛길에 트리 숲과 은하수 조명 - 구미 '윈터빌리지' 22일 개장, 내년 2월 9일까지",
+      "press": "한국AI부동산신문",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93dGVlN0NoZUw0VVhrWms4a0hIZGRIWHZkYmZBc0pKZFJnbVZvQ3JoNWZGMlpmMGVvRDZQVTRFU0tUNDR6UFgzZkJnaFU?oc=5",
+      "more": [],
+      "published": "2026-12-26T02:50:34+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "구미"
+    },
+    {
+      "title": "경북 경산서 달리던 차에 불…다친 사람 없어",
+      "press": "대구MBC",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tUVA1eWN6M1YwdDdwRmlUUkhVdndhdC1WMHJBNTVwd2ZHbHBGb1BTVzNVTW9aV0NZWEZDN091NHNoRDduYkxLY2hCUGQ?oc=5",
+      "more": [],
+      "published": "2026-12-26T02:44:58+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "경산"
+    },
+    {
+      "title": "가구로 예술과 일상 경계 허문 스위스 거장 회고전 경주서",
+      "press": "Korearetro",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93Q1Q2Zlk2TnZRaVNudTVuZWNOXzJvbDFvekNlMm84RjlZM3BCOEZTS3BhZW5QaEJsS0UtbWxhb1ZIZHZGSi1Ta3M3ZnBuVHNpbUszYU1HUVAyek9jWDNVdjB5bzNqUUZwUGZz?oc=5",
+      "more": [],
+      "published": "2026-12-26T02:37:45+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "경주"
+    },
+    {
+      "title": "문경시보건소, 경북도 공공의료 평가 우수상 수상",
+      "press": "경북도민일보",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=735412",
+      "more": [],
+      "published": "2026-12-26T11:14:54+09:00",
+      "score": 3,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "문경"
+    },
+    {
+      "title": "대구미술관, 고야 ‘전쟁의 참화’ 등 기증작 100점 예우…29일 행사",
+      "press": "경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxY29HSzRrMmNreHF5X29ZdlVGVzV6T0hGdDdFeExCeDBSMFJFNXhiaGRFeWtoUjI5YW5YcmtpbTdybHlZd3M4NUM4YWtsU18zZk45RXVlaExtdw?oc=5",
+      "more": [],
+      "published": "2026-12-26T02:05:00+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구·경북",
+      "city": "구미"
+    },
+    {
+      "title": "포항 청하농공단지 상장사 시노펙스, 본점 옮기나",
+      "press": "경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CRUxQRE8zTXBHbUdEWEhKN1NYMWllTU53ckZPVzRKQmJ5YXBZUDhsemlKYnBIUmlpRXlyZXNSQXJQZ0J4MktBVjllVWp1dHJUR0x2NWlOUTdzQQ?oc=5",
+      "more": [],
+      "published": "2026-12-26T02:04:00+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "포항"
+    },
+    {
+      "title": "엔비디아 연구진, AI로 3D 자동차 경주 영상 제작…602만 원 들어",
+      "press": "AI 매터스",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYZnVmNFhlZTNnMVBKTHZGWXhRcWMwZnM0aVA5YXI2Ymhod1Z0SG1mRjQ2QlNfcGxJZndKd3VRM2dST05hWFBSUWgzYXMwdUcwWGh0WA?oc=5",
+      "more": [],
+      "published": "2026-12-26T01:33:54+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "경주"
+    },
+    {
+      "title": "대구경북병무청, 내년 4월 입영 현역병 모집…28일부터 접수",
+      "press": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFaXAtX1dfYXlNXy1rTzQtcHlFTUJrX0kxTG9PU2s2b0t5eGRHV1BwYVdyUGVuNndTM3lPQ0ZlTzVEUW8tbGZqNkJSdjdkZUY2dzFEQ0xfbXRqQ1pPaDZxcNIBeEFVX3lxTE5UQlFCb0hhRy1LbFVfY3dFWkVSTzhBR1FvaWx5dWFCNDRucDIxTFVxU2dWTXpodGdrWVRVem85elg3d25HS3E3U2x2SWZ0a29DODd6aEw0VVplTXNBSVF1ZU54Nl8xcV92MWJSdlA1dmtkdFN2d3I1Yw?oc=5",
+      "more": [],
+      "published": "2026-12-26T01:25:46+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구·경북",
+      "city": null
+    },
+    {
+      "title": "해오름동맹 혜택 확대…내년부터 경주·포항시민도 울주 야영장 할인",
+      "press": "울산시민신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tTHdiZ3VFek5PNVBhbWt1ZFhBZFRJSDdRZEROMHNfWGtPRWhQWU9ha1JVaUotNDV1QTVoRFhpWldsRF9oYlpNS1JxOHg3OVd2MXFTNnhTMmtOOTlXaGJ0SXcwS2lvZHc?oc=5",
+      "more": [],
+      "published": "2026-12-26T01:16:04+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "포항"
+    },
+    {
+      "title": "경북도청 신도시에 공공건축 잇따라…'인구 가속' 기대",
+      "press": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pSEpqbEVJQm03LUlva1BlNFp3QXk0Y1ZwSlViU0hhVi15aHFmSG1tcWxqTFowMGMxQWhzNElHNkZEZUJacHZFOW1mYzRLUjg0TnZ6XzZFLUNXUTdIS0FwVdIBeEFVX3lxTFBzMHFreW55bFhHa1Q1a25RSlRLX3hMUERKUGs2U0NpcFBTc2NneUhmQ3Itb0M2VWFyZHZTOVNNcm5tLTdIUXdudHJ1OS14ZE5KV0U5a0lnWGtIZFF1M05VV3h5Ry1XQnFBWk5ZR2kzZVFxRkRCTGVBRQ?oc=5",
+      "more": [],
+      "published": "2026-12-26T01:11:48+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": null
+    },
+    {
+      "title": "[경계지역의 비애③]대구 최초 서원 ‘연경서원’ 복원사업 답보…동·북구 경계서 관할 지자체 ‘동상이몽’",
+      "press": "영남일보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wQmY2Y200OUlUNndZRS1qa2RBWDlkQkk5eE1uSXdyUXBXNmQ2S1otcVZNMEtvZW4yd1JtMkZ2VVRfU3F3LTlEajU1ZWliQ3VMNXV6Qnd1MU9kUmRfbVM3SVl5NGpNREpVbnc0?oc=5",
+      "more": [],
+      "published": "2026-12-26T01:09:50+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구",
+      "city": null
+    },
+    {
+      "title": "경북 농촌빈집 1만 3,250호, ‘점(點)’에서 ‘면(面)’으로… 경북연구원 ‘마을한채 프로젝트’ 제안",
+      "press": "다경뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBWWllzTlBQOElNazFSekRGZGFBSVQ5U2dYNG05ZWtQaXpvcXJIR2lsVXJnUnNxVW1wQUhicnVVdW8yZ2N6?oc=5",
+      "more": [],
+      "published": "2026-12-26T01:04:00+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": null
+    },
+    {
+      "title": "[백투더투데이] 2007년 경북 김천 혁신도시 기공식",
+      "press": "대구MBC",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nek5wUFZObFM2VFBHSkhFZVNFY0dpd2NuaWlkNWRxdjBTdllFLWMyc1ZjR2tLV2pVU3lHUmU0YmQ0Q1c2QkktbzBFWmE?oc=5",
+      "more": [],
+      "published": "2026-12-26T01:00:00+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "김천"
+    },
+    {
+      "title": "경북연구원 “북극항로 시대, 경북은 포항항 중심 북극권 핵심광물 개발 주목해야”",
+      "press": "다경뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE42VlNTUlNONmhqb0k5SGV3RVVjZ1RrSDU0Zkt1TkJXRWxUaFk0bTJhcnUwSmtURHRYeEpmaEtVUHBveFFk?oc=5",
+      "more": [],
+      "published": "2026-12-26T00:59:00+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "포항"
+    },
+    {
+      "title": "우대창구·점자 안내서 평가받아…구미시청, ‘국민감동민원실’ 승격",
+      "press": "오늘경제",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOQllZbW5FUTM0bm1kT0pDV3Jmdzd2eU5sTUpfVVdJc2xMUGZOZjVlaF84anF1aDFJb240OVkxTzRBdlhkamF5N2N1N3pGb01ELW5JV2ZXczlnN2s1TWlYa1VsOG0zRWxWaWExenp0WUJaNnM?oc=5",
+      "more": [],
+      "published": "2026-12-26T00:41:51+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "구미"
+    },
+    {
+      "title": "계속되는 대학가 ’탄핵규탄’…주말부터 동국·경북·전북대 등 총회",
+      "press": "채널A",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjLXNCb1EtMTZYNjhJM2JVVUNiZTF2Y3pSUjh5NExnNlM1dExZQXliMUwxTkI1U3BHa2tnQmdabVZ5ck10dUFpZl9sX21TbTg3YXVXWk1lYk53MHoyZUHSAWNBVV95cUxPQVY0S21jWDRvSG01cVNPYjVWYjEwOVlPYUtvUldOY1VieWFmY0Z1dGhFRDlCbGwtcm1DRnZTbnR5TEZWSUo4c04ySzEzdS13dXBic3JleE9PTDRVWEpCTV9OMTg?oc=5",
+      "more": [],
+      "published": "2026-12-26T00:31:00+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "교육",
+      "region": "경북",
+      "city": null
+    },
+    {
+      "title": "밤사이 강풍에 철제 패널 날아가고 나무 쓰러져…대구 덮친 강풍",
+      "press": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZdjR5WWF3QWEtYjktN1h3ejh6bm9UUHNNV291cEd5UlZMMkRxa0xVRHk1WTczMUpmNm9NbUc5MzdaWTZWUU1RcHVtbW85TWhJdGo2NjVISFlEUWZ4N0Rv?oc=5",
+      "more": [],
+      "published": "2026-12-26T00:07:50+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구",
+      "city": null
+    },
+    {
+      "title": "쌍산 김동욱, 성탄절 맞아 포항 송도해변서 사랑과 평화 기원",
+      "press": "경북신문",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01Ym9va01VZnJVZFZyQ1Z2bTFsVm5TRTJGNVM2cFRPYW00VEw0VTJacjZZMWxOT0lLYms1Rko5dXBhTklXODBtYzhwRkhXQllJeTBYMVZubmE?oc=5",
+      "more": [],
+      "published": "2026-12-25T23:52:52+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "포항"
+    },
+    {
+      "title": "경북교육청, 미신청자 교육 급여 바우처 방문 접수",
+      "press": "대구MBC",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4wYXJWOXEwUGlrdzlEcXdwcV9NVGpZeHc1LXY0YUNEdE9XR3dFWmk2djhIak5LczFxVXhOSVlFV25mMWp3TXp3d01KSU0?oc=5",
+      "more": [],
+      "published": "2026-12-25T23:01:07+00:00",
+      "score": 3,
+      "flag": null,
+      "category": "교육",
+      "region": "경북",
+      "city": null
+    },
+    {
+      "title": "대구시의사회·대구지방세무사회, 의료기관 세무·회계 지원 업무협약",
+      "press": "경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42emhTMDJxN3gwN2RqVl9LWnYwc09jaGhsTmRETGJoU0ZsTTQ5UjJNcjg1dDFXY2NTakNORGM0UlJEV0FWREpJd1hkYXlYZlBla3daMlhUdkYzUQ?oc=5",
+      "more": [],
+      "published": "2026-12-26T07:12:00+00:00",
+      "score": 2,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구",
+      "city": null
+    },
+    {
+      "title": "김칠상 대구 북구의원, 동별 한마음 축제 예산 사전 검토 부족 지적",
+      "press": "경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UVVJQMmxqakdwOEdhTUpLNjBKZVhuVWJrbk0tdXVKOXBVMEdJSFI5WU41UlJ6dXk4S1Y5a3p3TTZOX0JBcDVIYndfSm0zUFlGX0dxMXlQcVhzdw?oc=5",
+      "more": [],
+      "published": "2026-12-26T07:04:00+00:00",
+      "score": 2,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "대구",
+      "city": "북구"
+    },
+    {
+      "title": "김주원 농협 경북본부장, 이웃사랑 성금 500만원 기탁",
+      "press": "경북도민일보",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=735415",
+      "more": [],
+      "published": "2026-12-26T11:37:38+09:00",
+      "score": 1,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": null
+    },
+    {
+      "title": "문경시, 경북도 주택행정 평가 최우수상 수상",
+      "press": "경북도민일보",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=735410",
+      "more": [],
+      "published": "2026-12-26T11:09:15+09:00",
+      "score": 1,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "문경"
+    },
+    {
+      "title": "문경시, 농산물 산지유통 시책평가 3년 연속 수상",
+      "press": "경북도민일보",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=735408",
+      "more": [],
+      "published": "2026-12-26T10:47:48+09:00",
+      "score": 1,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "경주"
+    },
+    {
+      "title": "예천군, 경북도 환경 분야 3개 평가 수상 쾌거",
+      "press": "예천 e희망뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJbnl0S3ppVllWX2dkdDk4N2dDbmZmTmplYzRSTEd5UGNuMjVkQ19xX3ZGWGpmd1ViMTJFY282Tmh5ajZ6Mld2d1BTUk1VWVI3SHI1eVZCb1JvLS1pY2xZSEZkTVM?oc=5",
+      "more": [],
+      "published": "2026-12-26T07:29:05+00:00",
+      "score": 0,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "예천"
+    },
+    {
+      "title": "가스公, 대구·경북 10개 대학과 R&D 업무협약 체결",
+      "press": "아시아뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UT0RWdElDbnhNNWNPVGZTWWpwV0psSjNub1ZjbGZweXIzWDJkM25fWTU0RWpjQUVhWmx3S1JpTzdMU3pxT3ZTNmZGbDc2QUNHSkh4V2RKVlJDekswQnFfeXltZ1FFZnU0SVBKWFNTTjUwakQ2?oc=5",
+      "more": [],
+      "published": "2026-12-26T07:16:57+00:00",
+      "score": 0,
+      "flag": null,
+      "category": "교육",
+      "region": "대구·경북",
+      "city": null
+    },
+    {
+      "title": "계명대 장준호 교수, 대한토목학회 대구·경북지회장 취임",
+      "press": "대구MBC",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE50cUZvOXhrTkVLNTdxdjZOQzBFU2ZTWmdoNUpzbE5oeTh6UlJaSlF4cGo5UC1HeDU1UzdtQVltWmFSWXdadklaLVhJQVg?oc=5",
+      "more": [],
+      "published": "2026-12-26T04:36:17+00:00",
+      "score": 0,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구·경북",
+      "city": null
+    },
+    {
+      "title": "구미시공무원노동조합, 구미종합사회복지관에 성금 100만 원 기탁·급식 봉사",
+      "press": "다경뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1HN2pLN3J0akRobDZHVFUwU3ZmNnBwYkd1VDNTOEtDcWdzZ2ZnSm5XaE51R0ZheHUxWENCR0xHWVlkejRK?oc=5",
+      "more": [],
+      "published": "2026-12-26T01:24:00+00:00",
+      "score": 0,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "구미"
+    },
+    {
+      "title": "영주시, 경북도 시·군 일자리 창출 추진실적 평가 우수상 수상",
+      "press": "글로벌뉴스통신GNA",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqaHdkSTkweWhPbmdwSXJoUVZKa2p1azlHMHlmU2h5dzJPWGlYMUNqZW5hYndOaEVHdUxvcGM0U0Z4UDY4OU5oQTRKTm51MVJJVDg1SHBsLXV4RWd5MWd1aXlIbW02WjBrekhqSkZrMXlfRHYx?oc=5",
+      "more": [],
+      "published": "2026-12-26T00:29:51+00:00",
+      "score": 0,
+      "flag": null,
+      "category": "경제·산업",
+      "region": "경북",
+      "city": "영주"
+    },
+    {
+      "title": "경주 지역 인재 육성과 교육발전을 위해 장학금 기탁 이어져",
+      "press": "경북신문",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wZkNMMVl4TnRRUDc3eEFNR2xGQWFVdEZZRnJDSTZmdFFuUVNLSnJ3SVJIZ3EwVTl0aEtXclZNaGcyeGowMEE0elFOTWJTbmhxSktIeWVoTnQ?oc=5",
+      "more": [],
+      "published": "2026-12-25T23:52:46+00:00",
+      "score": 0,
+      "flag": null,
+      "category": "교육",
+      "region": "경북",
+      "city": "경주"
+    }
+  ],
+  "national": [
+    {
+      "topic": "국내",
+      "items": [
+        {
+          "title": "이 대통령, 국힘에 “청년고용촉진법안 필리버스터 철회해달라”",
+          "press": "한겨레",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFYkVXTEs1bElTVGxOV2RPOUlVUGg3UVpubU5oRXAxdGplNi1GVEZ3U1dXVmZNOEx3Q2VsZzlzMU56Y0hHWnNrY0tIRXpmWmEwcWRGbllycVdIU2xCZnp5MEc2ZDVVLWJjT0dr?oc=5"
+        },
+        {
+          "title": "이 대통령 \"핵잠 건조절차 이미 시작‥핵연료 도입 협의 중\"",
+          "press": "MBC 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tQ0dlendfMWItazJicEEyVkhFQThfakNRZm40MXFaRWFzYVRzNmRDTW1TenRqWDJkSU9mZ0FfN3dfSUI0Q0stMzdJY3NaeWlTVWlLOEZiYWlSUi1HRmQ2bUxjUkF5bnQ0aEZHM3lNX0R5anRVVUdQeUFR0gF6QVVfeXFMT0FHNnlfSXY1d0R3aFdzRDM3MmJQR0I3Mkw4TGp2eVhmQnlCczVUdTN6d1BXVFVQLTJHVlZMNGpnajJPTldMbWI5UVBDMzZmcFhZUF9SaklKZFhKeC1EejRQZzVpYUhQWXE3dzFMNnV3QUFsZEFiQ1lDbHc?oc=5"
+        },
+        {
+          "title": "이 대통령 “국힘, 한은 ‘춘천 이전’ 공약…세종은 왜 반대?” 공개질의",
+          "press": "한겨레",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WWXlMOXVVY1V0WFFRZllCQnZ3RjdqR3RvY1VkUWdmeERNbk5jT1FwWnE2UGRVSGdFWXVoMTdBbnhqSXJGM2RnZUY2Ync5Sk8zdnNRU1Uzd1NUd244YjNkeFBGc2JLNmFDYjlB?oc=5"
+        }
+      ]
+    },
+    {
+      "topic": "경제",
+      "items": [
+        {
+          "title": "삼성전자 주주들 기다리는 1월…75조 '돈 보따리' 풀리나 [분석+]",
+          "press": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFWllJa3pwRVJvd2xKMTF3N2pocFhrLXNKRjJSbVFQWElCcGdmeS1BSXFVcXRlOWdTWXhFc3VVRjg2VDZwX1l3d0I0T1F5MEFXV2hjZ3RSZjNvUQ?oc=5"
+        },
+        {
+          "title": "“왕창 물린 채 해 넘어가네요”…증권가는 내년 코스피 전망 슬그머니 낮춰",
+          "press": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93NTF5VzdrSjJTTnY0V3NzWEtWbUdjajZpcFN5Z1ZDR2xRbW9CU2hTUGx1Q1ZTSzZfX0ZodWs1QkZEaXZqei1UVk1BY0FsLWlhZHc?oc=5"
+        },
+        {
+          "title": "中 추격에 좁혀진 AI 격차…美 반도체 수출 규제로 반전하나",
+          "press": "연합인포맥스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YNjZkZExpY2o5eV9JUWZvemJuMy15QjhrWlFaYU5CX0FUSjNhU2VTY1Q0c3NxVUNKQUhicXlFSFJQXzd5MThodnhTbWdrLXZUME1pcnh1cGUtc2tXU00yMHEwY2o1NVJlWERGa0hUWXI?oc=5"
+        }
+      ]
+    },
+    {
+      "topic": "국제",
+      "items": [
+        {
+          "title": "러시아, 크리스마스 휴전 종료 후 우크라이나 키이우에 미사일 공격",
+          "press": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lRnVvM1J6WkQwamdwYWRHM2Fhb2lPeThpajRFM3F0MTlCcWJ1Rnk5QU9lcjNIQkQ1aXZGZmxlQkI1M3hhekNGcS1OS3ZwaTdub3pWc3NRRVZFN0JkTEHSAWNBVV95cUxPdmFJNmFJSVdMS0VfdmdFMzNmOHVaa1ppRzgzSmt6c3JKUXZDV0JxZWtvZ2F0RDhSRlJnaWlqbU5rU2NuS3pCdVN3MlY1Um9wQ3Y2VnV5U1UxODB4c0RqN2Q2OHM?oc=5"
+        },
+        {
+          "title": "핀란드 \"영공서 격추한 비행체, 폭발물 탑재 러 미사일인 듯\"",
+          "press": "MBC 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02bDV5b2NDSGgtRWRERVJJUUJockUtUDY5SWlHX1ZITU5makNZbFozWTc5ZjlMMzBXcEJ4c2ZxWFhWZHR5RFdMakxYc1lEMnFhUnE4NFBST1RZdjFRUjNCTEs5X2lENm1oM211WEIwZ1NNRDJkS1HSAXZBVV95cUxNUXBwTzhlamVtaEF4M042NjBaQ1UteFZmdFNuZkpyYzNOZlNxR2JCTEwwb3pqUzgwekkzdUJ3SDd4YVAxcFN5VTVHbmw1MG1tMEl6OXdZZkNLNVV0OXFaU09Oa3hIREMyalZiY2lULUswZzM5eVF3?oc=5"
+        },
+        {
+          "title": "쿠바 연안 12㎞ 해상 美 군함 포착…유람선 승객 촬영",
+          "press": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52ZEw2dTZqMWZWV3RhWWRxOFJWLXJYaVRrZzNKbTJWME5aMFdENFNmS2ItQlM1ZnVFa20wVnJfM1duLXowMndXdFNrWUNlNVpSd1hveWpuT2RtZ0E3?oc=5"
+        }
+      ]
+    },
+    {
+      "topic": "IT·과학",
+      "items": [
+        {
+          "title": "“반도체 334조원어치 살게요”…젠슨황 진짜 깐부의 통큰 결제",
+          "press": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lbENiLUQ3MTl4NWdnV0J0bjhwZ25wYTl1VkYtTC05NUdDUFcxQTl2OVhlbjhpa0FaYjBWbFdkYnlDVWVFZElPYy1QTy16dw?oc=5"
+        },
+        {
+          "title": "손정의 700조 AI 승부수 제동…美 AI 데이터센터 자회사 상장 보류",
+          "press": "이데일리",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTFhOV2EyWmJlVE9sdGViNUphcEZuVkY1SFZ4RFVfWXhCQ0NFeVc4OXFLeDZRb3Y1aVpCa1RBLXlmWnlwWks0M1JVVjBTeXE1V09zRmFyUGtOZU53azdyY191eW5rc1U2TFU1QWFQNm5pQ3U1ZVRFcjV4eTlZa0hJcA?oc=5"
+        },
+        {
+          "title": "차주 집까지 스스로 달려갔다…테슬라 ‘사이버캡’ 개인에 첫 인도",
+          "press": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iYU5HSHZjV013QTZCWTd3UGlmLXFVNXlvZGw4M2NqWl9HanFtTzRsbVVWQWM1TFE3dVYwTTdhV0szODExWk1oMEwzbVdMdw?oc=5"
+        }
+      ]
+    },
+    {
+      "topic": "건강",
+      "items": [
+        {
+          "title": "매일 먹는 반찬만 바꿔도 치매 예방에 효과…햄·젓갈부터 줄여보세요",
+          "press": "세계일보",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Xc0kyY3NRUXQyY0oxSFVwbGhyNERQbEZ0VEFwWjlBMnd5OXJWN0R1ZFBQR3Z3d1RBeXUxdVlCRXpPZnJzMEg2ZzlqSFctX1dK?oc=5"
+        },
+        {
+          "title": "“젊으니 괜찮다?“…20대 10명 중 7명 ’비타민D’ 부족",
+          "press": "연합뉴스TV",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zZnZlX2FRZnhMVUsyZkVrZ29FNXQ0c3I0WHoyYkE2QlFxRFB1TklwUzhBWmpISkVMNy0wLTBrV0NrdGNFSkRlVFNUUC1RbW9aSmhGY3lXc3BwSDhlV1ZrQV9yejA0Um8?oc=5"
+        },
+        {
+          "title": "열아홉 살에 ‘미니 뇌졸중’… 3년간 먹은 ‘흔한 이 약’이 화근",
+          "press": "헬스조선",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HV1JOeW15SG9raXBqNFdFUC1kZV9ET1dJTFNRMllMZTZIbFlGTmduT2JMUHVSX0ZsbXFiMVFiZnNmTWJ4VU1sQlR4T0VSQS1DaTVXNkFmcHdXSXFJeXNVSUxuWDMzVmE4a1FjM0JvWnFWNWZYNnNqcmtQM19Tc0U?oc=5"
+        }
+      ]
+    },
+    {
+      "topic": "스포츠",
+      "items": [
+        {
+          "title": "[프로농구] \"연승은 있어도 연패는 없다\" 한국가스공사, 홈에서 2연승 도전",
+          "press": "경북도민일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wUkxFZkpwOUFxRHBLTkpfOXlJZzdDTElmSEszSVM0TVpvTUFsWnBSbFBaNVhJMXdGWVg5WHMwSl9ISnJteUtwMFRUTmdWVWhPazNTNnQydFNtaGdUYWtKamtzMEJwOFZyOGc?oc=5"
+        },
+        {
+          "title": "[사진]엘레나 리바키나 꺾고 미소 짓는 아리나 사발렌카",
+          "press": "Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNFVYazRFWFQ4a2ZDeDZFQ0dQZW04eXBuUDBDV2VOVk5DX3FNaUdQQ0RLd1NXSVpLREdaQ0NmS2IzZVJQaThXeExUT3RLVlYzdGpUa2Q1MzAzVmN0ZDVIZTFab2cxZGNIS0kyNnFBWlFYU1hrUDFtODZUdVhXbGdWb18zYVpoZEN50gGcAUFVX3lxTFBNQ2lXdUs4aGVwS0Y2MV8xcmhRYlFLS243QWp1ck1TWWFVOW1tdGFrYl9HbHFOZ0NLYk1SQ21TeGFsWmtFcE5FaHF6RUpJeUVhQ0NQaFJVRkZQMDJtS2NKUDVIRktQNk9RTEhtdF9DVHRaa2dOLUJGSlRDRXd0MVVqbzhIY1kzTnY5a3RBbnRLNHlGTGJhQ2VEUXRZUA?oc=5"
+        },
+        {
+          "title": "한국은 '2년 연속' 최고 선수, 스페인은 \"그리즈만 축구화 닦는 수준\"...에이스의 성장통? '찬사와 혹평 사이' 이강인의 2026년",
+          "press": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xc29YQkFqZnBhMUdLMXRhZjlsdmJXNFNrV29meFdHS3lDUWdEc0lhRlB4Z0dUeHhsLUx3b0RkTFM4Q2UyU2duZkV0Vm1QVmxyYWN4QWZxcHVfQ3VWcGlNVUNSNXMxQnBQRXfSAW9BVV95cUxOLUJ0cEFpRTZTTTRMU2tnTlJObkRhV2FUTkdwTzdyeXpKWl8xa3c4ci1HSEpSX1p2elQ3RjRPdXpZX3BvX05velJGVEtvb1VRalAyVzFSMkxKdU52dHdMMzdpZ0lnYVB1T0tnNDVENjQ?oc=5"
+        }
+      ]
+    },
+    {
+      "topic": "연예",
+      "items": [
+        {
+          "title": "[브라보 문화 이슈] “오십 전 결혼 성공” 노총각 허경환, 결혼·2세 겹경사",
+          "press": "이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LNUVVM0txSWxrT3FGOEpBbjhxcWRpUFFfZHhrNHFkek1VMUo1SHlsSjBDV3dCLV92cnBjMEh6YlA2UjlqWDVMcHo3WEhFWlhjRjNNTlZFU01iUQ?oc=5"
+        },
+        {
+          "title": "[스브스夜] '굿파트너2' 장나라, 김혜윤에 \"알아야 할 게 있다, 권해효 내 친부다\"",
+          "press": "SBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qeTFRQURWNnF0MVFwaVdWUmxaMzRQdUgxU09GSlhBcGhOMTdlMXpib0RTanRVWk1PLUlMbmZWVlRrOFlCaTVkUDBMTjRkbzJfWnZHZEFsTUZNS2dYcGNSNTU5bnNvUk1HM0E?oc=5"
+        },
+        {
+          "title": "백지영♥정석원, '국제학교' 학부모 현실..\"3천만원 생기면? 딸 등록금 내야\"",
+          "press": "Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb1VRbWk0SEtXN2FZQzMxeXh6LUVHWXJibjlleG1UdVdqMnFtb0lUYy1jRTZ1UzlNTUVaZEt4ZkZoT3Jxd2hSeVVpdUpZMkVzS1lkVURDVHpzcjgtOTF6ZjM0WDRGeE1NOWlmMWk2R3BvNDNQMEVLSGhBenNybWRwMjRDakxUa3ZISTFSSmhUMlVFS0HSAacBQVVfeXFMTk11VGdQdzdsS1dxR3F2TTlFQlhfWkxIUzc0S0diWmpQRFNJeU5hMXkxa2h1VzZNeWY5STlGMDlCZHMxZTd3QzdpYjdwM0FtNFJNdzJiT0w5YnBiS1Q4bTFrel83RnN2amY1NWlWeFpuSEFlbFBseENDZ0luaHhXMExkV0tUaFFOWmJDYl9vZ1hRS1FsejZLUjdDdVhhZEt0aG41bUViWVU?oc=5"
+        }
+      ]
+    }
+  ]
+}
