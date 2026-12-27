@@ -1,8 +1,8 @@
 {
-  "name": "2026-12-27-am",
+  "name": "2026-12-27-pm",
   "status": "ok",
-  "clusters": 58,
-  "okFeeds": 15,
+  "clusters": 411,
+  "okFeeds": 17,
   "totalFeeds": 17,
-  "collectedAt": "2026-12-27T07:25:52+09:00"
+  "collectedAt": "2026-12-27T17:25:42+09:00"
 }
