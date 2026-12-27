@@ -1,0 +1,79 @@
+{
+  "id": "2026-12-28-am-briefing",
+  "kind": "briefing-am",
+  "label": "아침 뉴스",
+  "title": "12월 28일(월) 아침 대구·경북 뉴스 5",
+  "date": "2026-12-28",
+  "createdAt": "2026-12-28T07:28:12+09:00",
+  "items": [
+    {
+      "title": "대법원장 탄핵 반발 학생총회, 대구·경북 대학가로 확산",
+      "links": [
+        {
+          "label": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261227063300063"
+        },
+        {
+          "label": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026122722115924656"
+        },
+        {
+          "label": "Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZzZrUzZyY25ncWlhcTQtTXRrUkNOS1UycXBub0JKamE2X2JjWlEtYUtta0hmV256WkFVdVUwSjZRZFdjbElzOERYNmFPcE92NWR1cUVVakhLalRnWWFlaDJyZDNWbzFUc3FodFBnRExtbTlveGtsS3VNMDVNMDFldjkydVZteE1lX3fSAZ4BQVVfeXFMTnRzdWhQMFNseXBpV28zWFNWekdDdWVIZkxvVzBwVHZ5TnYzNTZTY2FBSTNHSnlkLTlmSTI0ekl5X1dCblhua21wU1Rrel9LNVUzTEFpN3VGa2Y0Q2p2LXRxZzF0Uk1FWUlfaG53bFNhVGJsOVJtTHBOa05RZUtkYTVrSEdHeXRxdFZFVVlyeTlfNXVaOTUxYzF0QldoT0E?oc=5"
+        },
+        {
+          "label": "대구일보",
+          "url": "https://www.idaegu.com/news/articleView.html?idxno=667978"
+        }
+      ]
+    },
+    {
+      "title": "대구·경북 상급종합병원 5곳 모두 재지정",
+      "links": [
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095704"
+        }
+      ]
+    },
+    {
+      "title": "경북도, 내년 저출생 대응에 4134억 편성",
+      "links": [
+        {
+          "label": "대구신문",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569555"
+        }
+      ]
+    },
+    {
+      "title": "올해 대구 무연고 사망자 462명, 조사 이래 최다",
+      "links": [
+        {
+          "label": "경상매일신문",
+          "url": "https://www.ksmnews.co.kr/news/view.php?idx=635001"
+        }
+      ]
+    },
+    {
+      "title": "문경, 경북 다섯 번째 국가지질공원 인증",
+      "links": [
+        {
+          "label": "대구신문",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569637"
+        },
+        {
+          "label": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026122719100993330"
+        },
+        {
+          "label": "OMATE 시니어",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96aXJVNjJodE1YajNGVnU3VFVrS3d2QUVLT2xfYms4aU55XzEwNTI4ZHc0aEIxOUY0eUVSV3NtVnZ1by16Y1c3amYzYUx2eUd2MVk5NzAtZ1Q4OVZzM0tvWWdfLU8?oc=5"
+        },
+        {
+          "label": "TBC",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOGVZdTBrbHR3UVJxR1pYQzAtWmNmbEJaZVhnQUl2empXV0R3WGw0Q2llQUc5eHVNTGhmQ1h2bFQ2Ykc4bnVDQWRUdlhKU3h3akRnSTlITFQwRWVubUJFNnBjSkNRQVlwaWc0Ml82bi16QXkzalJGMGFYRFFkeFZfSmh5cGV3dw?oc=5"
+        }
+      ]
+    }
+  ]
+}
