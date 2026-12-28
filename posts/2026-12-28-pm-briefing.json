@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-28-pm-briefing",
+  "kind": "briefing-pm",
+  "label": "저녁 뉴스",
+  "title": "12월 28일(월) 저녁 대구·경북 뉴스 5",
+  "date": "2026-12-28",
+  "createdAt": "2026-12-28T17:28:15+09:00",
+  "items": [
+    {
+      "title": "앞산순환대로 음주운전 15대 연쇄 추돌",
+      "links": [
+        {
+          "label": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026122814015917320"
+        },
+        {
+          "label": "대구신문",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569640"
+        },
+        {
+          "label": "경기일보",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91YnM0Q3Z6dnFDMUhMT1h3end3cHByNTVZYVB3OThXZjN1bHd3LWZJamJfX0h6UjlCNlg5cThZUXp5QTB1Ym9qZkxDMklqNFg2MDdZLUxybnpQTkE?oc=5"
+        },
+        {
+          "label": "국민일보",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1idktDY2hqallaWUVCU01lX3JrQU9qSDg3akluZmpSZDUxdGQ0UURpRmpKdGNtcm9ROXFUSVVfLU1BaUlHV0lDbUZ3dzNVUTNQbUpDNDdOcWs?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "경주시, 캄보디아 구금 공무원 석방 위해 총력",
+      "links": [
+        {
+          "label": "대구일보",
+          "url": "https://www.idaegu.com/news/articleView.html?idxno=667989"
+        }
+      ]
+    },
+    {
+      "title": "호미곶 해맞이축전, 악천후 예보로 전면 취소",
+      "links": [
+        {
+          "label": "대경일보",
+          "url": "https://www.dkilbo.com/news/articleView.html?idxno=566136"
+        },
+        {
+          "label": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261228_0003926337"
+        },
+        {
+          "label": "데일리대구경북뉴스",
+          "url": "https://www.dailydgnews.com/news/article.html?no=273884"
+        },
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=735690"
+        }
+      ]
+    },
+    {
+      "title": "추경호 대구시장, 내년 행정통합·신공항에 집중",
+      "links": [
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095808"
+        },
+        {
+          "label": "한국일보",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU3hWZEk1ZmdVQkhNVnlGcUFtWGI1YXZEeFJmdG1uODczeVpRRXlLWUlaSVNkY3M4V2kxdUNSTEFHcFdwaVZweFpLUklrRktTdVh4X3pwVjlXdURfZ0ttM3BMWVJwbzFPb2lPYk11bnd4VTRhU1BEX2ZuUHQtUExGUnBIVktWRUlnMGl0WHVR?oc=5"
+        },
+        {
+          "label": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CdXY4d1oxQTh6cXh3UEF2OGRLaGJlUjZyOXB1QkZIdElvRk1jYzVlR3pETGFaaFE3OGJoUlVFNVdOZHdoNmhOYUtDaHpFZ1lwNVY5d2ZnbUI4b2fSAWBBVV95cUxNWVpaQTE5ZEpwSC1heVY3MmtxUDdQUVJTVHc5NW1vT013ZWFCdUJsM0RIQXh1V0hOck1DWXBSbzBLcHlEdkVUS3ZlTFRtZXc0Q2s1OVBHLW1pRzdEMXEyemQ?oc=5"
+        },
+        {
+          "label": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQcVFhaTJ4UHZDQ0RUY1NmVVVjeTNVaW5xaDNXd255bDNfWC1aV180THdSSzdsaU9oNC1zbzJVQ3psZlQwYkJkTzJEVDhRMGlmaVE?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "풍수해·지진재해보험 보장한도 내년부터 상향",
+      "links": [
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095793"
+        }
+      ]
+    }
+  ]
+}
