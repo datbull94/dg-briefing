@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-29-am-briefing",
+  "kind": "briefing-am",
+  "label": "아침 뉴스",
+  "title": "12월 29일(화) 아침 대구·경북 뉴스 5",
+  "date": "2026-12-29",
+  "createdAt": "2026-12-29T07:26:50+09:00",
+  "items": [
+    {
+      "title": "경북대 12년 만의 학생총회, 탄핵소추 규탄안 가결",
+      "links": [
+        {
+          "label": "대경일보",
+          "url": "https://www.dkilbo.com/news/articleView.html?idxno=566188"
+        },
+        {
+          "label": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261229_0003926735"
+        },
+        {
+          "label": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlWlZTOTUtc21lVlFLaXBjWF9ZRGlDbVVmOEkxTnZJRkhnNHZadEY4dnlLNXEtZHpZTGhWYTNOYVdnemhFakkwalY0ZF9BZmpkSm9ENTFFRnRrMlnSAWBBVV95cUxNSy1zcXlQcGx4MFpJUm1FLWZueUZ3U29aZ1ozRERreVVJV0dVUXdlZUlJc2VGdjYyNDVydDQzb2pTenI0YjVsZzQ3eDFIaXNvWDJidUtPRTdnSU95T2pteF8?oc=5"
+        },
+        {
+          "label": "대구신문",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569762"
+        }
+      ]
+    },
+    {
+      "title": "캄보디아서 경주시 공무원 구금·기소",
+      "links": [
+        {
+          "label": "대구신문",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569752"
+        },
+        {
+          "label": "서울일보",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHZ0k1TkY3MW1SQW5VcWQ5dmV5aXBBbHU4VnoxdWNaU1hsOVlYcTI1cm8zMVpnY0RiSmdSZWpNWGVOVUp5TzdWSjk4ZGJzT2tXVmdDMERJdEswa3lhVm9xNEhuc1FlaHJwaDN30gFvQVVfeXFMUE1JNFJ4Mkc3LVFYMWliOTczMDEwdlNCby0wWkhkajNRSVhma1pNdW9LMnRaaFprT2NsVlV6QUdXbU5lWVV1S0Etb0FaUUxXOGh6TWNHQjBKT0t4NHVwS1NWbXNYUWpVUEpzckIzSmpv?oc=5"
+        },
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095850"
+        },
+        {
+          "label": "채널A",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wbGNCVWxlWHFpZm1IV3hNNkFvR0k4OU5jLXR3UlFrdVpCSkRVZ3JHdTNsaEZlV2xpVXpJNGlidzR5SzZCT1JXSENHbk5XVTk5ejB6V0w5SHQ4cnJIeVHSAWNBVV95cUxQSjVxUmlXN2FBUUMxYWtTMFdiblJ0b09mMkw0WGZud1d2Vi0zMkc5LWFELUV4MXZRUFhIWHhkZE9vdGRKVG1fQU90NFBtVDgtb3R6Y2puYmVSN0hmUVFLN0JOdUU?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "고령 돈사 불, 돼지 1천여 마리 폐사",
+      "links": [
+        {
+          "label": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261228_0003926657"
+        },
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=735749"
+        },
+        {
+          "label": "쿠키뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LaDJrWU5IT0ptS25wU0xuWTB2N0FMODk3M0VZOXptU1hzR3hBUVBqQmdkRFEwLVpfYno0Z1VheXRGaXlVQTJtdjhUQm5NSXZQZEJoVXJwS2ZhUUVRS04zckJVUQ?oc=5"
+        },
+        {
+          "label": "SBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4alFCUHFwYldLWmFTcjhjdjAtajNTYzRxV0ZMYl9lcHQzelBVdlZKc0l1Q1FZTGpwd09kVEgyNm51dHU5SHFMMU91YkR2Y2tidGhOeU5IV1l5UVdVV24yVlBiUUJITFpQeGc?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "울릉도 폭설·높은 파도에 교통 마비",
+      "links": [
+        {
+          "label": "대구신문",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569758"
+        }
+      ]
+    },
+    {
+      "title": "대구 3호선 선로 콘크리트 파편 도로로 추락",
+      "links": [
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=735720"
+        }
+      ]
+    }
+  ]
+}
