@@ -1,0 +1,115 @@
+{
+  "id": "2026-12-30-am-briefing",
+  "kind": "briefing-am",
+  "label": "아침 뉴스",
+  "title": "12월 30일(수) 아침 대구·경북 뉴스 5",
+  "date": "2026-12-30",
+  "createdAt": "2026-12-30T07:27:21+09:00",
+  "items": [
+    {
+      "title": "의성군, 법무부 신규 교정시설 부지로 선정",
+      "links": [
+        {
+          "label": "대구일보",
+          "url": "https://www.idaegu.com/news/articleView.html?idxno=668060"
+        },
+        {
+          "label": "아시아경제",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SVHlvRldNUUM4M3BZdEdQcG1ScWNTRzF3bWNJdkR5OWl0eC1CS3dxZm5icFJMOExjRXdlVmhWdDhBd1JkdGFoQzNSUE1YLVdmZ05NZFF5WmJld2pyZUs4Sg?oc=5"
+        },
+        {
+          "label": "경상매일신문",
+          "url": "https://www.ksmnews.co.kr/news/view.php?idx=635363"
+        },
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=735922"
+        }
+      ]
+    },
+    {
+      "title": "구미 초등학생 80여 명 집단 식중독 증상",
+      "links": [
+        {
+          "label": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229178900053"
+        },
+        {
+          "label": "KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DNjh1YmtpeUJ2VlNZbi11bWFUakFMMHRfQzNURGRrM0Y1di1UR3RDT2RiVnNaWmhIX2o3MFlNQnNHTHRVTVFPc1A3ejE2d3dHVWlnX2xZYWdEdFU?oc=5"
+        },
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096017"
+        },
+        {
+          "label": "중앙일보",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51MnMwRzM3blkycVprUWV5VEozMmlYY1k2bkVtMnJNbjFqMzFZVVJSckpYejBPT0Q1cUJMV2FudkRRYVpBOXFsdTAyTXhCRmh6Zm5TckZn?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "경찰, 영덕군청 압수수색",
+      "links": [
+        {
+          "label": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229178400053"
+        },
+        {
+          "label": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DSTBxQ090X3BRbzhLRmM3UlpiSHk1OUVpTVJOcDBQME9TckxXM3o3UTBMeThUOFpabmpwLTNNb2J3X0NkU202WExxbGhNWnIzcWFHTmVxLWNtQQ?oc=5"
+        },
+        {
+          "label": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261229_0003928459"
+        },
+        {
+          "label": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QY3lqZG5wNFdvVUFvNy1CYTNiS3lGVEZ6TVoxMFhEQXBkZ1BCcjdHTlVTYjRTeGFKMHVna0o2SXFUS0dybllQS2tJYWVaeGxwZ0JEZFR2MzVKTm9kYjlj?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "대구 공공배달앱, 1월 1일부터 ‘땡겨요’로 전환",
+      "links": [
+        {
+          "label": "데일리대구경북뉴스",
+          "url": "https://www.dailydgnews.com/news/article.html?no=274044"
+        },
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095911"
+        },
+        {
+          "label": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026122914494969068"
+        },
+        {
+          "label": "스포츠동아",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwN3dpWG5QN3RVUWNaMXFUY3o4ZkdZZzcxOWNnNlF3MHhOSVp3dmlESlFOelFWd0p6MTZlYWpCNTloUS0zUjFnX0x5NVZLUi1QVm9xUUdHaEJMQkFFbWYyNnBaWGxrbjhmdFAwUkk0MXd2QQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "경북 동해안 새해 해맞이 행사 잇단 취소",
+      "links": [
+        {
+          "label": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229152751053"
+        },
+        {
+          "label": "경북매일",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sYnJ6Zm5fODVpUFFiUUtZUGpnaUk0a0VGUmswelY2VDNud0xodzNoeHNfSnlaNVA5RnVQaDBnSHpsMWZnQjg4WkN3OTl6bG1yek5qRks3UC1vUQ?oc=5"
+        },
+        {
+          "label": "대경일보",
+          "url": "https://www.dkilbo.com/news/articleView.html?idxno=566381"
+        },
+        {
+          "label": "데일리대구경북뉴스",
+          "url": "https://www.dailydgnews.com/news/article.html?no=274041"
+        }
+      ]
+    }
+  ]
+}
