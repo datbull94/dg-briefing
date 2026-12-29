@@ -1,5 +1,13 @@
 [
   {
+    "id": "2026-12-29-housing",
+    "kind": "housing",
+    "label": "청약",
+    "title": "대구·경북 아파트 청약 일정 (12월 29일(화) 기준)",
+    "date": "2026-12-29",
+    "file": "2026-12-29-housing.json"
+  },
+  {
     "id": "2026-12-29-am-briefing",
     "kind": "briefing-am",
     "label": "아침 뉴스",
