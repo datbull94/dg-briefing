@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-30-traffic",
+  "kind": "traffic",
+  "label": "교통",
+  "title": "이번 주 대구·경북 교통 바뀌는 것 6가지",
+  "date": "2026-12-30",
+  "createdAt": "2026-12-30T12:42:33+09:00",
+  "items": [
+    {
+      "title": "군위~의성 국도 28호선 30일 전 구간 개통",
+      "links": [
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095645"
+        }
+      ]
+    },
+    {
+      "title": "영양군, 행복택시 개편안 다시 손질",
+      "links": [
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095863"
+        }
+      ]
+    },
+    {
+      "title": "영양 행복택시 개편에 오지 주민·학부모 철회 요구",
+      "links": [
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095580"
+        }
+      ]
+    },
+    {
+      "title": "대구 도시철도, 제야의 타종 맞춰 18회 증편…1호선 새벽 2시까지",
+      "links": [
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095914"
+        }
+      ]
+    },
+    {
+      "title": "대구·경북 개발공사, 신공항 편입지역 360세대에 방한용품 전달",
+      "links": [
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095568"
+        }
+      ]
+    },
+    {
+      "title": "대구 서남부권 화물차 주차난 숨통…달성 공영차고지 592면 개장",
+      "links": [
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=735914"
+        }
+      ]
+    }
+  ]
+}
