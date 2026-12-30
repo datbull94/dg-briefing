@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-31-am-briefing",
+  "kind": "briefing-am",
+  "label": "아침 뉴스",
+  "title": "12월 31일(목) 아침 대구·경북 뉴스 5",
+  "date": "2026-12-31",
+  "createdAt": "2026-12-31T07:26:53+09:00",
+  "items": [
+    {
+      "title": "대구·경북 대학 학생총회, 대법원장 탄핵 규탄 이어가",
+      "links": [
+        {
+          "label": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261230182100053"
+        },
+        {
+          "label": "매일신문",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4bFF3U2lZWGJLZjJyVWN3bjg5MllqbDRUWm9TbGV2NzJkT1l2NnZpdnByd3VKTkZrend3WV8xVXZOelh4blNsZEFabVh3bERSOHpCWUtVSk9nMi1tQkF1clF3?oc=5"
+        },
+        {
+          "label": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ERDVLWUV2cTNFRHR4eTdPeEd4dmFYUWNycXpPcXNLN3p2bUVZOTAwVUJSLUNtUWVfUV9oMUpMVGtRSGVJS3NYbzh5b0pILUwzc3d3bE1UR3pDbkhVbXRJ?oc=5"
+        },
+        {
+          "label": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mZk0wTE10Xzdua3JBWURTa3Q3eENXSnVMUUM0VkJvaUduTHhUSml1Zm13NjVra0NQYmlQR294QTNCZlhOM2ktQ0UzeC1XaFAxY1U4dDZvZE0yQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "포항시, 경북항운노조 운영 규약 없이 방치",
+      "links": [
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=736135"
+        }
+      ]
+    },
+    {
+      "title": "보행자 사망사고 났던 수성구 파동 횡단보도에 신호등 가동",
+      "links": [
+        {
+          "label": "대구신문",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=570039"
+        }
+      ]
+    },
+    {
+      "title": "청송 관광객·구미 초등생 식중독 의심 증상",
+      "links": [
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096163"
+        }
+      ]
+    },
+    {
+      "title": "경주시 공무원 등 3명 캄보디아서 기소, 시 대응 도마",
+      "links": [
+        {
+          "label": "경상매일신문",
+          "url": "https://www.ksmnews.co.kr/news/view.php?idx=635544"
+        }
+      ]
+    }
+  ]
+}
