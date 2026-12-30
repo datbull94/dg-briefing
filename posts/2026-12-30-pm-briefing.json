@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-30-pm-briefing",
+  "kind": "briefing-pm",
+  "label": "저녁 뉴스",
+  "title": "12월 30일(수) 저녁 대구·경북 뉴스 5",
+  "date": "2026-12-30",
+  "createdAt": "2026-12-30T17:27:51+09:00",
+  "items": [
+    {
+      "title": "대구 1호선, 영천 도심까지 연장 확정",
+      "links": [
+        {
+          "label": "대경일보",
+          "url": "https://www.dkilbo.com/news/articleView.html?idxno=566414"
+        },
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096035"
+        },
+        {
+          "label": "프레시안",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yWWJVV3lITmw3NXFmaW9nU2pyX1JfN1V5Zk5HV2k0a0dYRktsczB1bzFtVU9qdzB5VFhQaWMtUmxwU2ctXzlERzdLSkhoQjQ3dVhYWmpVSS0yRjdjYVdyaHpSVWtKVXlnNWdj?oc=5"
+        },
+        {
+          "label": "이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1md1dkZWpTUGkyVUNTaEV2Tmc1TG9YOVpkWlF1bGYtZ1JKOXpWbWF2VFBlaUlOaExqb2doMGVsMFFNUVRqU3BKTmNvSHZyTjljenFQVQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "경주~울산 광역전철, 국가철도망 계획에 포함",
+      "links": [
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096087"
+        },
+        {
+          "label": "대경일보",
+          "url": "https://www.dkilbo.com/news/articleView.html?idxno=566411"
+        },
+        {
+          "label": "매일일보",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBybHBXTXVkX1NfdHlZSEJQeUw2NnZNVEttUWVjZjFKaUNrTTBpSFgzT1BMMEtnOGw1eERmT2FtZF8yM2ZWQmh3VzkzRTZMWG10dVN3UWlDN3dWR0IyQnVucFNZRWs?oc=5"
+        },
+        {
+          "label": "울산종합일보",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tVnVXY29TZVJXVS1KVFlqX1gySjduT2NIQm9qMDV4QVhMdjZuWTI0ZzZwSElqWHBRU2d5OHRWYXU3dW8wZVVsd3NoTVJfeGFfa3pZVTcwSG4wcjYtbkVSeWtQaEUtcVY3a2N0b0JR?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "대구시, 대동 협력업체에 500억 원 특별보증",
+      "links": [
+        {
+          "label": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026123016390112542"
+        },
+        {
+          "label": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261230138751053"
+        }
+      ]
+    },
+    {
+      "title": "대구 전세사기 피해자들, 임대인 집단 고소",
+      "links": [
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096148"
+        }
+      ]
+    },
+    {
+      "title": "정부, 캄보디아 구금 경주 공무원 등 불구속 재판 요청",
+      "links": [
+        {
+          "label": "대구일보",
+          "url": "https://www.idaegu.com/news/articleView.html?idxno=668079"
+        }
+      ]
+    }
+  ]
+}
