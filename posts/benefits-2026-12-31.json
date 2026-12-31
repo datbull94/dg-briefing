@@ -1,0 +1,64 @@
+{
+  "id": "benefits-2026-12-31",
+  "kind": "benefits",
+  "label": "혜택",
+  "title": "12월 31일 대구·경북 신청 혜택 6",
+  "date": "2026-12-31",
+  "createdAt": "2026-12-31T10:46:05+09:00",
+  "items": [
+    {
+      "title": "포항시 출산장려금 지원",
+      "links": [
+        {
+          "label": "경상북도 포항시",
+          "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001972&bnefType=all&svcId=502000000209"
+        }
+      ]
+    },
+    {
+      "title": "대구 태아기형아 검사비 지원",
+      "links": [
+        {
+          "label": "대구광역시",
+          "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003736&bnefType=all&svcId=627000000137"
+        }
+      ]
+    },
+    {
+      "title": "포항사랑상품권 할인 구매",
+      "links": [
+        {
+          "label": "경상북도 포항시",
+          "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001992&bnefType=all&svcId=502000000212"
+        }
+      ]
+    },
+    {
+      "title": "경주사랑 장학금(전입 대학생 지원)",
+      "links": [
+        {
+          "label": "경상북도 경주시",
+          "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=810338&bnefType=all&svcId=505000000125"
+        }
+      ]
+    },
+    {
+      "title": "한우 축사 송풍기 지원",
+      "links": [
+        {
+          "label": "경상북도 김천시",
+          "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000587&bnefType=all&svcId=506000000103"
+        }
+      ]
+    },
+    {
+      "title": "달성군 농산물 판매 박스 지원",
+      "links": [
+        {
+          "label": "대구광역시 달성군",
+          "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005871&bnefType=all&svcId=348000000373"
+        }
+      ]
+    }
+  ]
+}
