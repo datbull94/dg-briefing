@@ -1,0 +1,111 @@
+{
+  "id": "2026-12-31-pm-briefing",
+  "kind": "briefing-pm",
+  "label": "저녁 뉴스",
+  "title": "12월 31일(목) 저녁 대구·경북 뉴스 5",
+  "date": "2026-12-31",
+  "createdAt": "2026-12-31T17:27:56+09:00",
+  "items": [
+    {
+      "title": "대구 돔구장 후보지 탈락, 시장 \"독자 건립\"",
+      "links": [
+        {
+          "label": "대구신문",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=570103"
+        },
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096202"
+        },
+        {
+          "label": "아주경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93XzBXVmR3WU0tZGxMcm1aanJSZUdDYmpXbm9UM2d0WXVZNTBQSlQ0eGtqTk9FZEM3ZjFtcUJUTFVDUXNfanlJRFlvbXI0YmpDbWxPYy1kQzRlQQ?oc=5"
+        },
+        {
+          "label": "연합뉴스TV",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DRmEwdE40WncyaWNGTHpYWEgxLUlCYWhRblhvWjdPSkNOMGZJbWRhYTVTZzJXMTJDTTQtXzhhUkJDRW1LWXNDQzlFclVnTS1lbVI4YXl5U3dYbG5xR3NPdHQ1WHNNWDg?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "철도 지하화 대구 제외 두고 대통령·시장 공방",
+      "links": [
+        {
+          "label": "JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tYkc3T3ltY29Sd2pNS2pyUllqRVhfWENWTEZWeVlhUnFQVzdDcGtUekI1RU1jdXV1M3ludUdSMGNJNlFzYmZvXy16NEpJVHRmb0J2ZA?oc=5"
+        },
+        {
+          "label": "중앙일보",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZOE1PdWVlN0ppYm5nR2tXdUtVUXl6TDhpSlVHcnc3VFZRU0txWUxJdk1KTlV0M0FzdHU4RWFNU0JnX0YzSXBGTVpMUlFJTUNZdGE3ZHVB?oc=5"
+        },
+        {
+          "label": "문화일보",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JWWViM1BUbFBnbW5MUks3clo3aTFndDhlbV9CdTlKal9mNkplb05RSTdpckhaWWU5STlRaHBqOUZfYXNzV3ZnTWdXOVFfLUlE?oc=5"
+        },
+        {
+          "label": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81eVhhWllxLUZTTzRWd05uWm55dG9CSmlXZF9GWUo3R0NkeHJmeERLeGFwaFMtTHB6MFEydTZmU2FlU2U5LXQ0Y0VseVdSRmxza0NNS3RPNWpuUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "경북 철도 신규사업 11개 국가계획 반영",
+      "links": [
+        {
+          "label": "경북신문",
+          "url": "https://www.kbsm.net/news/view.php?idx=548279"
+        },
+        {
+          "label": "대구신문",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=570106"
+        },
+        {
+          "label": "매일신문",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoOHJpSzlRbTh0WmcyeWl4T3NWalM0NTc0Mk9UOUVXT0ZBQnJXNXN3MF9pdDk3cUV1Tlp5SUpnd3NQc2cyTFNoR084UjRWX3MxaTdYTy1wYm1MS05iMFR3SnJB?oc=5"
+        },
+        {
+          "label": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VODluNllxTWQ5UXlGY2szRFM4STBndTVQQTI4RTRJampUQUhLX2ktR282SzhXOUlOb0dXdnBaSnBSR3FDeVVyU2NUQjlHVGVuS3pndXc5N2QzX0XSAWBBVV95cUxNUUZ6TlYxaHoxRzdnbE9SWFl4ZEkxRXpNbXhhWkd1X201YTZfTlRkcDNXclIwZkMtZk51NnE3RW5tZy03R01YaEhxcWxySTBUU2VyZTlrcVB6NlpJTE5NUTA?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "감사원, 형산강 마리나 사업서 위법·부당 4건 지적",
+      "links": [
+        {
+          "label": "데일리대구경북뉴스",
+          "url": "https://www.dailydgnews.com/news/article.html?no=274304"
+        },
+        {
+          "label": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15X21ITXhTOUhlR24xSzlnTUw3RjRXYzIzajZSellsaU1yYU1JLXBpMDhqZVFpOXNqVFd0dUM1UXVDS0Y4NUVvbEh1SEYxRm5wMXpiOUM3U09YdUHSAWBBVV95cUxOVHlHajdaeDd5OTRMLVVzNUJJSktzbGx0OVZjak1iYVEyUUVPbTNhWnNPS0xNekUtOVN2b3l1VDk1ZkR1TnhWUXpXaXExZHB1dGlLSkRMdGp0YXpCQVRXa2Q?oc=5"
+        },
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=736185"
+        },
+        {
+          "label": "브레이크뉴스",
+          "url": "http://dk.breaknews.com/sub_read.html?uid=216035"
+        }
+      ]
+    },
+    {
+      "title": "새해 한파 속 경북 한파특보, 동해안 연안 주의보",
+      "links": [
+        {
+          "label": "YTN 사이언스",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTndLdjJHRV81Wk1reW50X1pyTE0tLTFYeEgxLXM0UWl1OHk1cVVMcVNFT2prS1hmZTdpRi1YcnlYcklUTFVXX0ZxcHBvMWQ4cTFCVXV6Uy1qQzU2N1A1UDVMSWZEM2toN0ZjVFpvU0VoMTY4MndhUTZrT3FLcDZNRmN5UTliYTZ6RW5ReA?oc=5"
+        },
+        {
+          "label": "YTN",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xd1lQWkFFU2xqaVBIaGllUTZCUHptM3V6VFphNWJ1UEZoWWJ0U05JQWpHdmxKcWVXNTJ1OURaajl2NFhCZmw0bUdLOFRkd1lmTVp6V0tyTHlodnBuRFJMTXU1aHFNaF9YZm1wbmpaRQ?oc=5"
+        },
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=736194"
+        }
+      ]
+    }
+  ]
+}
