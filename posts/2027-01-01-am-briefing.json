@@ -1,0 +1,95 @@
+{
+  "id": "2027-01-01-am-briefing",
+  "kind": "briefing-am",
+  "label": "아침 뉴스",
+  "title": "1월 1일(금) 아침 대구·경북 뉴스 5",
+  "date": "2027-01-01",
+  "createdAt": "2027-01-01T07:27:05+09:00",
+  "items": [
+    {
+      "title": "캄보디아 구금 경주시 공무원·통역사 석방",
+      "links": [
+        {
+          "label": "경북신문",
+          "url": "https://www.kbsm.net/news/view.php?idx=548295"
+        },
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096207"
+        },
+        {
+          "label": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261231161851053"
+        },
+        {
+          "label": "경상매일신문",
+          "url": "https://www.ksmnews.co.kr/news/view.php?idx=635589"
+        }
+      ]
+    },
+    {
+      "title": "국가철도망 계획에 경북 철도사업 반영",
+      "links": [
+        {
+          "label": "TBC",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMlM2bURoLUg0S3BSYncyVEVUUnlDSmZlY01MdGU5bkpNcktZOWpWR1NDV0tMVVdJaGRDX2w3NjhtUEd3VnZpM18yOGdiTXAwUjhpdlcycFVFYXd5ajZ1bElmdjhjSTJnRWp2NDZZcUtfRUJQVmxRWkNyT05vYmdvcUt0ejI1UQ?oc=5"
+        },
+        {
+          "label": "광역행정신문",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1TbVc0NnFuQzB6RENOUGJfMjNuWXBHTENzeFpyM0NQbE1FTWJESXZSNTJqNGZNdEc1QkxMclB4dkJ1REF0?oc=5"
+        },
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096228"
+        }
+      ]
+    },
+    {
+      "title": "추경호 대구시장, 대통령 SNS 글에 반박",
+      "links": [
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096229"
+        },
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=736220"
+        },
+        {
+          "label": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UczI1b0RmbURnQVMtQU96NkN5UHZZZ1NOR2tNeWx1MkQwU0RWb3ROTU5BQWlDSjlXRzcyLXpYbklHM1BYZThZQXdvSDh2Z01MQTh5TjVTWlBTdw?oc=5"
+        },
+        {
+          "label": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRUY3NEgtWk9pRy14bnR1bGdReE93UkRJVFFhUU9EMDY0Z2ktUkVQMXdqQXhrMEZ3RGY2SGxJN1RkNFY1UmJpZHZ1aTBRMGhSMWNNTU00cVB2OVhOY3FYUERZSHdxQ3I0dm8tZFR0UUdNRlpPSVlPa3M3cGIxcGFnRmtmQzMwbU5iV2U4TjBrWWE?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "대구 돔구장 후보지 탈락에 정치권 반발",
+      "links": [
+        {
+          "label": "브레이크뉴스",
+          "url": "http://dk.breaknews.com/sub_read.html?uid=216060"
+        },
+        {
+          "label": "연합뉴스TV",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RTm5XRjhONUEyRFVJejVRT0d5Q2RHOWJ3NUlsQ2ZqN3VkeG1wamQtOVY5MkcxVlBfRF9fTU5WSHIzbk8zTkdHaFV3aTR4NHNGckdpTTBYN1dpUXZFU0Y2dFFtYTFRUDA?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "구미 상가 철거 현장서 부패한 시신 발견",
+      "links": [
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096222"
+        },
+        {
+          "label": "경북매일",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxdGRsZHNDN056NVc4UE1MMTVXX3ROeDdQaFBrek5vSTF2VVdlcmVtcVZtVGlfN3hqSTVNZ2RmeHViZ0hiZlg3Qk5TUld2MGhYU1NRVnA2WTRCdw?oc=5"
+        }
+      ]
+    }
+  ]
+}
