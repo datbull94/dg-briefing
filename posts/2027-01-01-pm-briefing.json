@@ -1,0 +1,67 @@
+{
+  "id": "2027-01-01-pm-briefing",
+  "kind": "briefing-pm",
+  "label": "저녁 뉴스",
+  "title": "1월 1일(금) 저녁 대구·경북 뉴스 5",
+  "date": "2027-01-01",
+  "createdAt": "2027-01-01T17:29:07+09:00",
+  "items": [
+    {
+      "title": "울릉도·독도 눈 특보, 경보에서 주의보로",
+      "links": [
+        {
+          "label": "대구신문",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=570131"
+        },
+        {
+          "label": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20270101034800527"
+        }
+      ]
+    },
+    {
+      "title": "칠곡 북삼읍 전신주 설비 파손, 700여 가구 정전",
+      "links": [
+        {
+          "label": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20270101044800053"
+        },
+        {
+          "label": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20270101_0003932350"
+        }
+      ]
+    },
+    {
+      "title": "대구 철도 지하화 두고 대통령 발언 논란",
+      "links": [
+        {
+          "label": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2027010110483950539"
+        },
+        {
+          "label": "브레이크뉴스",
+          "url": "http://dk.breaknews.com/sub_read.html?uid=216073"
+        }
+      ]
+    },
+    {
+      "title": "캄보디아 구금 경주시 공무원 18일 만에 석방",
+      "links": [
+        {
+          "label": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20270101_0003932366"
+        }
+      ]
+    },
+    {
+      "title": "대구 동구 평광동~백안삼거리 도로 개설 본궤도",
+      "links": [
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=736228"
+        }
+      ]
+    }
+  ]
+}
