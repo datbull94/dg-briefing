@@ -1,0 +1,1056 @@
+{
+  "date": "2027-01-01",
+  "slot": "pm",
+  "generatedAt": "2027-01-01T17:28:07+09:00",
+  "coverage": {
+    "from": "2027-01-01T00:14:26+09:00",
+    "to": "2027-01-01T17:25:56+09:00"
+  },
+  "headline": "울릉도·독도 대설 특보와 칠곡 북삼읍 정전, 대구 철도 지하화 발언 공방이 이번 회차 주요 소식",
+  "top": [
+    {
+      "title": "울릉도·독도 눈 특보, 경보에서 주의보로",
+      "summary": "기상청이 1일 오전 울릉도·독도에 대설경보를 내렸고, 오후 2시를 기해 대설주의보를 발효한다고 밝혔다. 봉화 산지의 한파경보는 유지된다.",
+      "category": "사건·사고",
+      "region": "경북",
+      "sources": [
+        {
+          "press": "대구신문",
+          "title": "경북 울릉도·독도에 대설경보…포항 등 3곳 건조주의보",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=570131"
+        },
+        {
+          "press": "연합뉴스",
+          "title": "경북 울릉도·독도에 대설경보…포항 등 3곳 건조주의보",
+          "url": "https://www.yna.co.kr/view/AKR20270101034800527"
+        }
+      ]
+    },
+    {
+      "title": "칠곡 북삼읍 전신주 설비 파손, 700여 가구 정전",
+      "summary": "1일 오전 11시 16분께 칠곡군 북삼읍 한 중학교 인근 전신주의 개폐기가 부서지면서 일대 700여 가구의 전기 공급이 약 1시간 끊겼다.",
+      "category": "사건·사고",
+      "region": "경북",
+      "sources": [
+        {
+          "press": "연합뉴스",
+          "title": "경북 칠곡군 북삼읍 일대 1시간 정전…700여 가구 '불편'",
+          "url": "https://www.yna.co.kr/view/AKR20270101044800053"
+        },
+        {
+          "press": "뉴시스",
+          "title": "새해 첫날 칠곡 북삼읍 일대 정전…전력설비 파손",
+          "url": "https://www.newsis.com/view/NISX20270101_0003932350"
+        }
+      ]
+    },
+    {
+      "title": "대구 철도 지하화 두고 대통령 발언 논란",
+      "summary": "최은석 의원이 대구 철도 지하화 사업과 관련한 이재명 대통령의 발언에 사과를 요구했다. 대통령이 신청하지 않아 제외됐다는 취지로 글을 올린 것을 두고 지역에서 반발이 이어진다.",
+      "category": "행정·정치",
+      "region": "대구",
+      "sources": [
+        {
+          "press": "매일신문",
+          "title": "최은석 \"평안감사 타령 말고 대구 챙겨라\"…李 대통령에 사과 촉구",
+          "url": "https://www.imaeil.com/page/view/2027010110483950539"
+        },
+        {
+          "press": "브레이크뉴스",
+          "title": "[ISSUE③]대통령·시장 SNS 설전하는 사이… 철길 옆 주민들은 여전히 굉음 속",
+          "url": "http://dk.breaknews.com/sub_read.html?uid=216073"
+        }
+      ]
+    },
+    {
+      "title": "캄보디아 구금 경주시 공무원 18일 만에 석방",
+      "summary": "캄보디아에 붙잡혀 있던 경주시 공무원이 18일 만에 풀려났다. 가족은 평생 가장 큰 선물을 받았다며 안도했다.",
+      "category": "사건·사고",
+      "region": "경북",
+      "sources": [
+        {
+          "press": "뉴시스",
+          "title": "풀려난 경주시 공무원 가족 \"생애 가장 큰 선물 빋았다\"",
+          "url": "https://www.newsis.com/view/NISX20270101_0003932366"
+        }
+      ]
+    },
+    {
+      "title": "대구 동구 평광동~백안삼거리 도로 개설 본궤도",
+      "summary": "국비 지원이 확보되면서 평광동에서 백안삼거리를 잇는 도로 개설 사업이 다시 속도를 내게 됐다. 주민들이 20년 가까이 요구해 온 사업이다.",
+      "category": "부동산·개발",
+      "region": "대구",
+      "sources": [
+        {
+          "press": "경북도민일보",
+          "title": "20년 숙원 대구 동구 평광동~백안삼거리 도로 뚫린다",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=736228"
+        }
+      ]
+    }
+  ],
+  "briefs": [],
+  "all": [
+    {
+      "title": "최유철 의성군수 신년사",
+      "press": "데일리대구경북뉴스",
+      "url": "https://www.dailydgnews.com/news/article.html?no=274366",
+      "more": [
+        "경북신문"
+      ],
+      "published": "2027-01-01T10:00:23+09:00",
+      "score": 7,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "대구·경북",
+      "city": "의성"
+    },
+    {
+      "title": "안병윤 예천군수 신년사",
+      "press": "데일리대구경북뉴스",
+      "url": "https://www.dailydgnews.com/news/article.html?no=274365",
+      "more": [
+        "경북신문"
+      ],
+      "published": "2027-01-01T09:51:29+09:00",
+      "score": 7,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "대구·경북",
+      "city": "예천"
+    },
+    {
+      "title": "김장호 구미시장, 신년사",
+      "press": "데일리대구경북뉴스",
+      "url": "https://www.dailydgnews.com/news/article.html?no=274353",
+      "more": [
+        "경북신문"
+      ],
+      "published": "2027-01-01T09:39:16+09:00",
+      "score": 7,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "대구·경북",
+      "city": "구미"
+    },
+    {
+      "title": "[신년사] 배낙호 김천시장",
+      "press": "경북신문",
+      "url": "https://www.kbsm.net/news/view.php?idx=548313",
+      "more": [
+        "데일리대구경북뉴스"
+      ],
+      "published": "2027-01-01T06:39:19+09:00",
+      "score": 7,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "김천"
+    },
+    {
+      "title": "[신년사] 김학홍 문경시장",
+      "press": "경북신문",
+      "url": "https://www.kbsm.net/news/view.php?idx=548309",
+      "more": [
+        "데일리대구경북뉴스"
+      ],
+      "published": "2027-01-01T06:28:02+09:00",
+      "score": 7,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "문경"
+    },
+    {
+      "title": "김진열 군위군수, 신년사",
+      "press": "데일리대구경북뉴스",
+      "url": "https://www.dailydgnews.com/news/article.html?no=274356",
+      "more": [
+        "경북신문"
+      ],
+      "published": "2027-01-01T03:33:39+09:00",
+      "score": 7,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "대구·경북",
+      "city": "군위군"
+    },
+    {
+      "title": "[신년사]이승훈 봉화군의회 의장, \"농번기 일손·어르신 의료 불편부터 챙기겠다\"",
+      "press": "매일신문",
+      "url": "https://www.imaeil.com/page/view/2027010115355345738",
+      "more": [],
+      "published": "2027-01-01T15:39:33+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "봉화"
+    },
+    {
+      "title": "강풍·대설특보 내려진 영광서 교회 첨탑 부러져",
+      "press": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20270101_0003932340",
+      "more": [],
+      "published": "2027-01-01T14:44:12+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "영주"
+    },
+    {
+      "title": "영천서 20대 산모, 119구급대 도움으로 자택서 셋째 아들 출산",
+      "press": "경북일보",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096254",
+      "more": [],
+      "published": "2027-01-01T14:16:14+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "영천"
+    },
+    {
+      "title": "[신년사] 지무진 의성군의회 의장 “신공항·교정시설로 지역 발전 뒷받침”",
+      "press": "경북일보",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096252",
+      "more": [],
+      "published": "2027-01-01T14:13:15+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "교통",
+      "region": "경북",
+      "city": "의성"
+    },
+    {
+      "title": "[신년사] 최유철 의성군수 “신공항·교정시설 중심 미래 성장동력 확충”",
+      "press": "경북일보",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096251",
+      "more": [],
+      "published": "2027-01-01T14:13:13+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "교통",
+      "region": "대구·경북",
+      "city": "의성"
+    },
+    {
+      "title": "새벽 여수 상가건물서 전기난로 추정 불…인명피해 없어",
+      "press": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20270101_0003932306",
+      "more": [],
+      "published": "2027-01-01T13:35:46+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "영주"
+    },
+    {
+      "title": "새해 첫날 무안 서해안고속도로서 6중 추돌",
+      "press": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20270101_0003932301",
+      "more": [],
+      "published": "2027-01-01T13:28:45+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "사건·사고",
+      "region": "경북",
+      "city": "영주"
+    },
+    {
+      "title": "대구 중부·경북 15곳 한파주의보 해제…봉화 산지는 유지",
+      "press": "대구신문",
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=570130",
+      "more": [],
+      "published": "2027-01-01T11:03:45+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구·경북",
+      "city": "포항"
+    },
+    {
+      "title": "[신년사] 임승필 울진군의회 의장",
+      "press": "브레이크뉴스",
+      "url": "http://dk.breaknews.com/sub_read.html?uid=216080",
+      "more": [],
+      "published": "2027-01-01T10:35:00+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "울진"
+    },
+    {
+      "title": "포항시, 강풍·한파 속 호미곶 해맞이객 1만8천명 안전관리에 최선 다했다",
+      "press": "브레이크뉴스",
+      "url": "http://dk.breaknews.com/sub_read.html?uid=216079",
+      "more": [],
+      "published": "2027-01-01T10:26:00+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "포항"
+    },
+    {
+      "title": "새해 첫 일출 보러 강풍·한파 뚫고 포항 호미곶으로",
+      "press": "경북도민일보",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=736224",
+      "more": [],
+      "published": "2027-01-01T10:17:00+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "교통",
+      "region": "경북",
+      "city": "포항"
+    },
+    {
+      "title": "택시기사 폭행하고 출동 경찰관까지 때린 40대 여성, 징역형 집유",
+      "press": "경북일보",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096248",
+      "more": [],
+      "published": "2027-01-01T10:15:47+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "사건·사고",
+      "region": "대구",
+      "city": null
+    },
+    {
+      "title": "새해 첫날 강추위, 대관령 -16도·서울 -11도…충청·전라·제주엔 폭설",
+      "press": "경북신문",
+      "url": "https://www.kbsm.net/news/view.php?idx=548323",
+      "more": [],
+      "published": "2027-01-01T07:14:56+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구·경북",
+      "city": null
+    },
+    {
+      "title": "새해 첫날 매서운 한파…충청·전라·제주엔 폭설",
+      "press": "매일신문",
+      "url": "https://www.imaeil.com/page/view/2027010106531466914",
+      "more": [],
+      "published": "2027-01-01T06:54:06+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구·경북",
+      "city": null
+    },
+    {
+      "title": "[신년사] 윤경희 청송군수",
+      "press": "경북신문",
+      "url": "https://www.kbsm.net/news/view.php?idx=548311",
+      "more": [],
+      "published": "2027-01-01T06:35:02+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "사건·사고",
+      "region": "경북",
+      "city": "청송"
+    },
+    {
+      "title": "김희수 경상북도의회의장 신년사",
+      "press": "데일리대구경북뉴스",
+      "url": "https://www.dailydgnews.com/news/article.html?no=274358",
+      "more": [],
+      "published": "2027-01-01T05:40:11+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "대구·경북",
+      "city": null
+    },
+    {
+      "title": "이재갑 안동시의회 의장 신년사",
+      "press": "데일리대구경북뉴스",
+      "url": "https://www.dailydgnews.com/news/article.html?no=274361",
+      "more": [],
+      "published": "2027-01-01T04:47:04+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "대구·경북",
+      "city": "안동"
+    },
+    {
+      "title": "'경찰의 별' 경무관 38명 승진...대구 박용문·경북 박준경",
+      "press": "경북신문",
+      "url": "https://www.kbsm.net/news/view.php?idx=548299",
+      "more": [],
+      "published": "2027-01-01T02:57:23+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "사건·사고",
+      "region": "대구·경북",
+      "city": null
+    },
+    {
+      "title": "문경시의회 서정식 의장, 신년사",
+      "press": "데일리대구경북뉴스",
+      "url": "https://www.dailydgnews.com/news/article.html?no=274355",
+      "more": [],
+      "published": "2027-01-01T02:31:21+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "대구·경북",
+      "city": "문경"
+    },
+    {
+      "title": "더불어민주당 경북도당위원장 오중기 신년사",
+      "press": "데일리대구경북뉴스",
+      "url": "https://www.dailydgnews.com/news/article.html?no=274351",
+      "more": [],
+      "published": "2027-01-01T02:21:14+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "대구·경북",
+      "city": null
+    },
+    {
+      "title": "[신년사] 임활 경주시의회 의장 “시민과의 약속 실천·책임 의정에 집중”",
+      "press": "경북일보",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096244",
+      "more": [],
+      "published": "2027-01-01T00:35:14+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "경주"
+    },
+    {
+      "title": "상주시, 전국 첫 경찰청 광역 표준 적용…긴급차량 우선신호 고도화",
+      "press": "경북일보",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096246",
+      "more": [],
+      "published": "2027-01-01T00:35:11+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "사건·사고",
+      "region": "경북",
+      "city": "상주"
+    },
+    {
+      "title": "의성군, 종량제봉투 가격 동결…물가관리 3년 만에 최고 등급",
+      "press": "경북일보",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096243",
+      "more": [],
+      "published": "2027-01-01T00:35:09+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "의성"
+    },
+    {
+      "title": "의성군 산불 피해 산주 지원사업, 경북 5개 시군으로 확대",
+      "press": "경북일보",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096242",
+      "more": [],
+      "published": "2027-01-01T00:35:07+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "사건·사고",
+      "region": "경북",
+      "city": "의성"
+    },
+    {
+      "title": "2027년 새해 필진이 바뀝니다",
+      "press": "매일신문",
+      "url": "https://www.imaeil.com/page/view/2026122211271546593",
+      "more": [],
+      "published": "2027-01-01T00:30:00+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "사건·사고",
+      "region": "대구·경북",
+      "city": null
+    },
+    {
+      "title": "[신년사] 이철우 경북도지사 “AI·민생·세계화로 경북 대도약”",
+      "press": "경북일보",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096239",
+      "more": [],
+      "published": "2027-01-01T00:23:29+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "교통",
+      "region": "대구·경북",
+      "city": null
+    },
+    {
+      "title": "[신년사] 서정식 문경시의회 의장 “현장 중심 의정·지역 현안 해결 주력”",
+      "press": "경북일보",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096240",
+      "more": [],
+      "published": "2027-01-01T00:23:27+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "문경"
+    },
+    {
+      "title": "[신년사] 주낙영 경주시장 “관광객 6000만·예산 3조 원 시대 열겠다”",
+      "press": "경북일보",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096241",
+      "more": [],
+      "published": "2027-01-01T00:23:26+09:00",
+      "score": 6,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "경주"
+    },
+    {
+      "title": "경북 앞바다 풍랑주의보…동해남부먼바다 등 4곳 풍랑경보 유지",
+      "press": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20270101056700527",
+      "more": [],
+      "published": "2027-01-01T17:00:38+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": null
+    },
+    {
+      "title": "의성군, 새해 군민의 안녕과 지역 발전 기원",
+      "press": "데일리대구경북뉴스",
+      "url": "https://www.dailydgnews.com/news/article.html?no=274373",
+      "more": [],
+      "published": "2027-01-01T15:06:53+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "대구·경북",
+      "city": "의성"
+    },
+    {
+      "title": "문경시, 새해의 희망 나누고 가족과 이웃의 건강과 소망 성취 기원!",
+      "press": "데일리대구경북뉴스",
+      "url": "https://www.dailydgnews.com/news/article.html?no=274372",
+      "more": [],
+      "published": "2027-01-01T15:04:08+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구·경북",
+      "city": "문경"
+    },
+    {
+      "title": "[신년 인터뷰] 최재훈 대구달성군수 “첨단산업부터 교육·복지까지···달성의 미래 성장판 키운다”",
+      "press": "경북신문",
+      "url": "https://www.kbsm.net/news/view.php?idx=548331",
+      "more": [],
+      "published": "2027-01-01T12:58:27+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "교통",
+      "region": "대구",
+      "city": "달성군"
+    },
+    {
+      "title": "안재민 상주시장 '2027년, 상주경제 새로운 도약 원년'…식품·관광·스포츠산업 집중 육성",
+      "press": "매일신문",
+      "url": "https://www.imaeil.com/page/view/2027010112442028228",
+      "more": [],
+      "published": "2027-01-01T12:45:20+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "경제·산업",
+      "region": "경북",
+      "city": "상주"
+    },
+    {
+      "title": "쌍산 김동욱 서예가, 포항 송도해변서 새해맞이 대형 서예 퍼포먼스",
+      "press": "경북신문",
+      "url": "https://www.kbsm.net/news/view.php?idx=548330",
+      "more": [],
+      "published": "2027-01-01T12:13:51+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "포항"
+    },
+    {
+      "title": "울릉청년단, 고향 후배들의 꿈 지원",
+      "press": "데일리대구경북뉴스",
+      "url": "https://www.dailydgnews.com/news/article.html?no=274371",
+      "more": [],
+      "published": "2027-01-01T10:19:07+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "교육",
+      "region": "대구·경북",
+      "city": "울릉"
+    },
+    {
+      "title": "KH한국건강관리협회, 직원 인사 발령",
+      "press": "데일리대구경북뉴스",
+      "url": "https://www.dailydgnews.com/news/article.html?no=274370",
+      "more": [],
+      "published": "2027-01-01T10:14:52+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구·경북",
+      "city": null
+    },
+    {
+      "title": "예천군, 2027년 해맞이 행사… 군민과 함께 새해 소망 나눠",
+      "press": "데일리대구경북뉴스",
+      "url": "https://www.dailydgnews.com/news/article.html?no=274368",
+      "more": [],
+      "published": "2027-01-01T10:04:56+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "대구·경북",
+      "city": "예천"
+    },
+    {
+      "title": "구미시(을) 국회의원 강명구 신년사",
+      "press": "데일리대구경북뉴스",
+      "url": "https://www.dailydgnews.com/news/article.html?no=274367",
+      "more": [],
+      "published": "2027-01-01T10:02:38+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "대구·경북",
+      "city": "구미"
+    },
+    {
+      "title": "“새해 첫 해 보며 소원 빌어요”…대구 동촌유원지 해맞이 인파",
+      "press": "대구신문",
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=570129",
+      "more": [],
+      "published": "2027-01-01T10:00:00+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구",
+      "city": "동구"
+    },
+    {
+      "title": "경북도, 2027년 ‘2·2·1 탄소제로’로 도민과 함께",
+      "press": "데일리대구경북뉴스",
+      "url": "https://www.dailydgnews.com/news/article.html?no=274364",
+      "more": [],
+      "published": "2027-01-01T09:46:23+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "대구·경북",
+      "city": null
+    },
+    {
+      "title": "새해 첫 종소리와 함께 ‘희망찬 경북’의 시작 알리다",
+      "press": "데일리대구경북뉴스",
+      "url": "https://www.dailydgnews.com/news/article.html?no=274363",
+      "more": [],
+      "published": "2027-01-01T09:42:45+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구·경북",
+      "city": null
+    },
+    {
+      "title": "추경호 \"다시, 대구가 울린다\"… 달구벌대종 소리로 연 정미년",
+      "press": "경북도민일보",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=736222",
+      "more": [],
+      "published": "2027-01-01T09:29:00+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구",
+      "city": null
+    },
+    {
+      "title": "[신년사] 조주홍 영덕군수",
+      "press": "경북신문",
+      "url": "https://www.kbsm.net/news/view.php?idx=548318",
+      "more": [],
+      "published": "2027-01-01T06:54:17+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "영덕"
+    },
+    {
+      "title": "[송년사] 오도창 영양군수",
+      "press": "경북신문",
+      "url": "https://www.kbsm.net/news/view.php?idx=548315",
+      "more": [],
+      "published": "2027-01-01T06:43:54+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "영양"
+    },
+    {
+      "title": "[신년사] 권기창 안동시장",
+      "press": "경북신문",
+      "url": "https://www.kbsm.net/news/view.php?idx=548314",
+      "more": [],
+      "published": "2027-01-01T06:41:06+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "안동"
+    },
+    {
+      "title": "[신년사] 최기영 봉화군수",
+      "press": "경북신문",
+      "url": "https://www.kbsm.net/news/view.php?idx=548312",
+      "more": [],
+      "published": "2027-01-01T06:37:15+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "봉화"
+    },
+    {
+      "title": "[신년사] 황병직 영주시장",
+      "press": "경북신문",
+      "url": "https://www.kbsm.net/news/view.php?idx=548310",
+      "more": [],
+      "published": "2027-01-01T06:31:06+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "영주"
+    },
+    {
+      "title": "포항 과메기, 겨울철 별미에서 900억원대 산업으로",
+      "press": "매일신문",
+      "url": "https://www.imaeil.com/page/view/2026122416542737865",
+      "more": [],
+      "published": "2027-01-01T06:30:00+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "경제·산업",
+      "region": "경북",
+      "city": "포항"
+    },
+    {
+      "title": "안동소주, 집에서 빚던 술에서 세계가 찾는 증류주로",
+      "press": "매일신문",
+      "url": "https://www.imaeil.com/page/view/2026122416252967483",
+      "more": [],
+      "published": "2027-01-01T06:30:00+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "안동"
+    },
+    {
+      "title": "대한민국 오미자의 메카 문경…가공식품·음료·식품산업으로 세계화 나서",
+      "press": "매일신문",
+      "url": "https://www.imaeil.com/page/view/2026122417144760116",
+      "more": [],
+      "published": "2027-01-01T06:30:00+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "경제·산업",
+      "region": "경북",
+      "city": "문경"
+    },
+    {
+      "title": "농산물 생산지에서 세계 식품산업 거점으로…경북의 대전환",
+      "press": "매일신문",
+      "url": "https://www.imaeil.com/page/view/2026122416030322227",
+      "more": [],
+      "published": "2027-01-01T06:30:00+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "경제·산업",
+      "region": "경북",
+      "city": null
+    },
+    {
+      "title": "구미, 전자산업 도시에서 K-라면 생산기지로",
+      "press": "매일신문",
+      "url": "https://www.imaeil.com/page/view/2026122314252656145",
+      "more": [],
+      "published": "2027-01-01T06:30:00+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "경제·산업",
+      "region": "경북",
+      "city": "구미"
+    },
+    {
+      "title": "500년을 이어온 경북의 맛, 세계가 주목하다",
+      "press": "매일신문",
+      "url": "https://www.imaeil.com/page/view/2026122116080563938",
+      "more": [],
+      "published": "2027-01-01T06:30:00+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": null
+    },
+    {
+      "title": "김남일 경북문화관광공사 사장 \"경북의 맛이 지역 소득·일자리로 이어지는 선순환 구조 중요\"",
+      "press": "매일신문",
+      "url": "https://www.imaeil.com/page/view/2026122315390194184",
+      "more": [],
+      "published": "2027-01-01T06:30:00+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "경제·산업",
+      "region": "경북",
+      "city": null
+    },
+    {
+      "title": "[신년사] 임종식 경북교육감",
+      "press": "경북신문",
+      "url": "https://www.kbsm.net/news/view.php?idx=548306",
+      "more": [],
+      "published": "2027-01-01T03:50:58+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "교육",
+      "region": "경북",
+      "city": null
+    },
+    {
+      "title": "임종식 경상북도교육감, 신년사",
+      "press": "데일리대구경북뉴스",
+      "url": "https://www.dailydgnews.com/news/article.html?no=274354",
+      "more": [],
+      "published": "2027-01-01T03:29:15+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "교육",
+      "region": "대구·경북",
+      "city": null
+    },
+    {
+      "title": "[신년사] 김병삼 영천시장",
+      "press": "경북신문",
+      "url": "https://www.kbsm.net/news/view.php?idx=548302",
+      "more": [],
+      "published": "2027-01-01T03:26:40+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "영천"
+    },
+    {
+      "title": "조현일 경산시장, 신년사",
+      "press": "데일리대구경북뉴스",
+      "url": "https://www.dailydgnews.com/news/article.html?no=274352",
+      "more": [],
+      "published": "2027-01-01T03:24:43+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "대구·경북",
+      "city": "경산"
+    },
+    {
+      "title": "황병직 영주시장 “정미년, 시민 삶이 최우선… 체감하는 변화 만들겠다”",
+      "press": "경북신문",
+      "url": "https://www.kbsm.net/news/view.php?idx=548301",
+      "more": [],
+      "published": "2027-01-01T03:18:39+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "영주"
+    },
+    {
+      "title": "제야의 종이 울린 거리, 대구의 새해를 여는 환경미화원들",
+      "press": "매일신문",
+      "url": "https://www.imaeil.com/page/view/2027010101541666341",
+      "more": [],
+      "published": "2027-01-01T01:55:02+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구",
+      "city": "중구"
+    },
+    {
+      "title": "기성용, 포항과 계약 만료… 서로에게 선물이었던 1년 반 동행 '마침표'",
+      "press": "대경일보",
+      "url": "https://www.dkilbo.com/news/articleView.html?idxno=566592",
+      "more": [],
+      "published": "2027-01-01T01:42:58+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "포항"
+    },
+    {
+      "title": "[신년사] 박용선 포항시장 “포항 바로 세우기 원년…민생경제 최우선”",
+      "press": "경북일보",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096247",
+      "more": [],
+      "published": "2027-01-01T00:41:12+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "경제·산업",
+      "region": "경북",
+      "city": "포항"
+    },
+    {
+      "title": "[ISSUE①]추경호 \"대구가 평양감사를 원했나....대통령 사실 관계 왜곡 깊은 유감\"",
+      "press": "브레이크뉴스",
+      "url": "http://dk.breaknews.com/sub_read.html?uid=216076",
+      "more": [],
+      "published": "2027-01-01T00:38:00+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "대구",
+      "city": null
+    },
+    {
+      "title": "구미시, 새해 생활폐기물 수거체계 개편…강서지역 격일 수거",
+      "press": "경북일보",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096245",
+      "more": [],
+      "published": "2027-01-01T00:35:05+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "구미"
+    },
+    {
+      "title": "경북 출신 화가 주목 받는데, 정작 고향은 조용…\"문화관광자산으로 키워야\"",
+      "press": "매일신문",
+      "url": "https://www.imaeil.com/page/view/2026122416145330203",
+      "more": [],
+      "published": "2027-01-01T00:30:00+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": null
+    },
+    {
+      "title": "\"경북 전체를 하나의 거대한 미술관처럼 연결해야\"",
+      "press": "매일신문",
+      "url": "https://www.imaeil.com/page/view/2026122416150299793",
+      "more": [],
+      "published": "2027-01-01T00:30:00+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "경북",
+      "city": "경주"
+    },
+    {
+      "title": "의성군, 농식품 수출 1200만 달러 목표…해외 판로 확대",
+      "press": "경북일보",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096234",
+      "more": [],
+      "published": "2027-01-01T00:23:39+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "경제·산업",
+      "region": "경북",
+      "city": "의성"
+    },
+    {
+      "title": "[신년사] 박윤경 대구상의 회장 “AI 전환·산업혁신으로 위기 극복”",
+      "press": "경북일보",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096236",
+      "more": [],
+      "published": "2027-01-01T00:23:37+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "경제·산업",
+      "region": "대구",
+      "city": null
+    },
+    {
+      "title": "[신년사] 최기영 봉화군수 “농어촌 기본소득·맞춤형 농자재 지원 본격화”",
+      "press": "경북일보",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096235",
+      "more": [],
+      "published": "2027-01-01T00:23:35+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "경제·산업",
+      "region": "경북",
+      "city": "봉화"
+    },
+    {
+      "title": "[신년사] 추경호 대구시장 “민생경제 회복·AI 기반 경제 대개조”",
+      "press": "경북일보",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096237",
+      "more": [],
+      "published": "2027-01-01T00:23:33+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "경제·산업",
+      "region": "대구",
+      "city": null
+    },
+    {
+      "title": "[신년사] 조현일 경산시장 “금석위개 정신으로 시민 체감 성과 창출”",
+      "press": "경북일보",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096238",
+      "more": [],
+      "published": "2027-01-01T00:23:31+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "교통",
+      "region": "경북",
+      "city": "경산"
+    },
+    {
+      "title": "김학홍 문경시장 '2027년은 실행과 도약의 해'선포…미래 100년 성장 기반구축 할 터…",
+      "press": "매일신문",
+      "url": "https://www.imaeil.com/page/view/2027010100204686597",
+      "more": [],
+      "published": "2027-01-01T00:22:42+09:00",
+      "score": 4,
+      "flag": null,
+      "category": "행정·정치",
+      "region": "경북",
+      "city": "문경"
+    },
+    {
+      "title": "[대구 제야의 종 타종행사 화보]추경호 \"대구의 울림 함께\"",
+      "press": "경북도민일보",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=736223",
+      "more": [],
+      "published": "2027-01-01T09:51:00+09:00",
+      "score": 3,
+      "flag": null,
+      "category": "문화·생활",
+      "region": "대구",
+      "city": null
+    }
+  ],
+  "national": []
+}
