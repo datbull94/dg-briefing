@@ -1,0 +1,71 @@
+{
+  "id": "2027-01-02-am-briefing",
+  "kind": "briefing-am",
+  "label": "아침 뉴스",
+  "title": "1월 2일(토) 아침 대구·경북 뉴스 5",
+  "date": "2027-01-02",
+  "createdAt": "2027-01-02T07:27:11+09:00",
+  "items": [
+    {
+      "title": "새해 첫날 한파 속 대구·경북 잇단 정전",
+      "links": [
+        {
+          "label": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20270101044851053"
+        },
+        {
+          "label": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vSzVGZkdUZ3NQQ0pJSDF5NkdVeURRTmd2dTNlR2tSR2F0X1h6d09EN1FORGc5WXVMQU5IV211anBya3VmN2pGTnc3UktWZWhlTEE?oc=5"
+        },
+        {
+          "label": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKYnlmQkt4eUFXWEJYWUtqOVJhNnI5UFV3N1g3VVBkS1lOTkhlLXg4dkFTa1Q3X3dtby1ZVjZwN2Z5UmtDR2oyRTZHNzdPek5xbWY1WUlrNHlRZw?oc=5"
+        },
+        {
+          "label": "대구MBC",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5vTDczMG9SNlg2YXlLc19SUVY4eWxTM2VqYklWNF9IbUR5T204TUk0Xy0yOEZmZnFpejFRbjlDXzJEajhaR3Nubk1QLUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "홈플러스 대구·경북 9개 점포 10일 폐쇄 위기",
+      "links": [
+        {
+          "label": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HWWlxdmxMeE5EcE9CUk5idk5jYmdQZG5NRWx4UVNJNjZSblpBM3Y0NWtDbTAxLUVjM3JqclhJUXRHbHZ0ekdWVl9YbkI4ZUpBbmJKTk44VUlzcjNhUnhR?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "2027년부터 대구 출생아에 최대 2000만 원 지원",
+      "links": [
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096261"
+        },
+        {
+          "label": "KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSVG1ZQXg2ak16V3VEVlc3V0twckt3ZkpPd214R0x6ZS02cHhWOUFENmhZWDZheWtTUmJaWnBnS3I4TjJORzlVZDdJcnlCRVdUdk1DVXRtcGJsY0xKVDc0WW1mTEswUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "경북 신규 철도사업 11개 국가철도망 계획에 반영",
+      "links": [
+        {
+          "label": "경북구미신문",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jWUJtTEJTbkRRQndZb28wWTJWY0c1RkJ1NWw0REdHcGVQcUFjdzdsNGpVdlJqUkJFTmxRel83cDAySTJabEZmanJDR3RMRUVRLVlXU3EwbWhKU0ZYMmllTWYzazRkV2FOY3c?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "친환경차 세제 혜택 축소, 대구·경북 부품산업 영향 우려",
+      "links": [
+        {
+          "label": "경북매일",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oRnRVQzNqWVltUkVEeDBCeUZ2Sm43aTR2eXRhZDBkWWJESjRSbVVqWVpfYUsxdDYtWUhhdFk3bHo0c3RHRWFZdUVpT1dVcjVXUU5nZHNlM2lxdw?oc=5"
+        }
+      ]
+    }
+  ]
+}
