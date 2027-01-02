@@ -1,0 +1,75 @@
+{
+  "id": "2027-01-02-pm-briefing",
+  "kind": "briefing-pm",
+  "label": "저녁 뉴스",
+  "title": "1월 2일(토) 저녁 대구·경북 뉴스 5",
+  "date": "2027-01-02",
+  "createdAt": "2027-01-02T17:27:57+09:00",
+  "items": [
+    {
+      "title": "새해 첫날 한파 속 대구·경북 정전 잇따라",
+      "links": [
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=736249"
+        },
+        {
+          "label": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TcVh5V1FqOS1VeFJDWjhGRk5PX1lFazVRektuLVVmdUdmZXQzcDF6TnlFQkZqcDc1QWE2NlNEbWtWMWpEU0pTQnl5elpNUHlzaTVnZzNYWTlhMkFxcEk2ZWVB?oc=5"
+        },
+        {
+          "label": "경북매일",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9udFZUZmw1YnJZUmhCNmVEaEFYbHZkNjhKUTdweWRrSHJvSkVkN0tfOTlHVVJxQy1pMWNWMHhGclAxX01TMnZvRDNET0NxRTNwTXNwYUxmMWtlZw?oc=5"
+        },
+        {
+          "label": "메디컬투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VRTRLc3VRLUFYR2dKNGlELWpJOGplS3liV0NCYXE4Y25yd1k0Vm1jNjdmejBjN2NvNE9wenk1am1rQm82Q0o0dTNFUVdtUVh3MW5DZ1d5SUY4SE1yYU9ydUxsNzdTTW5pZkkxQw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "경북 철도 신규 11개 사업, 국가계획에 반영",
+      "links": [
+        {
+          "label": "경상매일신문",
+          "url": "https://www.ksmnews.co.kr/news/view.php?idx=635624"
+        },
+        {
+          "label": "OMATE 시니어",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPcVhwRDE1SFlNZDN4LWpvUTNrYm5KckdsMWlWT2NPMlpFWXhIQWZYXzJ0ODdRTEhTZnc4ZV85dEJwTV9xbUdSZC1SLTZOSjZNZXZaUDloMU1HejQxRmRwOHQxRW0?oc=5"
+        },
+        {
+          "label": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096274"
+        }
+      ]
+    },
+    {
+      "title": "대구 국힘, 법정관리 '대동' 협력업체 피해 대책 논의",
+      "links": [
+        {
+          "label": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20270102_0003932750"
+        }
+      ]
+    },
+    {
+      "title": "울진 동서트레일서 산악회원 18명 고립됐다 구조",
+      "links": [
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=736247"
+        }
+      ]
+    },
+    {
+      "title": "대구 음주운전 차량 압수 1년 새 11.8배로",
+      "links": [
+        {
+          "label": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=736265"
+        }
+      ]
+    }
+  ]
+}
